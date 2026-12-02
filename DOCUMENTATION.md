@@ -15,7 +15,7 @@ Built for the AmpleLogic technical assessment · Demo customer: **XYZ Pharma Ltd
 | **Why it can be trusted** | Every fact comes from the database or a cited document. AI-written text is checked, and anything unsupported is removed |
 | **Where it runs** | 100% on the customer's own hardware: local AI model (Qwen3-4B via Ollama), SQLite and local search |
 | **Proof** | 167 automated tests. Document-search accuracy measured and improved from 83% to 94% |
-| **How to start** | `git clone` → `start.bat`. One click sets up everything |
+| **How to start** | `git clone` → `.\start.bat`. One click sets up everything |
 
 ---
 
@@ -72,13 +72,64 @@ Within about 30 seconds the copilot answers in plain language:
 
 ## 3. How it works
 
+The system has three flows:
+- A **build pipeline** creates the knowledge base once. Its output ships with the repository.
+- The **question-answering flow** runs for every question.
+- An **import flow** adds new data from inside the app.
+
 ### The core idea: the AI understands, the database answers
 
-A small local AI model is good at **understanding** a question but cannot be trusted to **state facts** or do arithmetic. So every question follows the same four steps:
-- **Step 1, understand:** the AI reads the question and picks the right tool, for example "maintenance history for machine X". This takes about 2 seconds.
-- **Step 2, fetch evidence:** the tool gets the facts from SQL, or searches incidents and documents.
-- **Step 3, explain:** the AI turns the evidence into plain language.
-- **Step 4, verify:** every citation and number is checked against the source before the user sees it.
+A small local AI model is good at **understanding** a question but cannot be trusted to **state facts** or do arithmetic. So the AI only chooses the tool and writes the words. Every fact comes from the database or a cited document, and everything is checked before the user sees it.
+
+### 3.1 Building the knowledge base (once)
+
+```mermaid
+flowchart TD
+    A["<b>Plant sources (synthetic for the demo)</b><br/>maintenance logs · incidents and CAPA · sensor readings · production shifts · batches · complaints · manuals and SOPs"]:::src
+    B["<b>1. Generate plant data</b><br/>3 years, 8 machines, one consistent fault story → copilot.db (18 tables) + medicines.db (data_generation/)"]:::step
+    C["<b>2. Generate documents</b><br/>25 controlled PDFs: machine manuals, SOPs, work instructions (reportlab)"]:::step
+    D["<b>3. Chunk documents</b><br/>pdfplumber → one chunk per numbered section, tables kept as rows, page references → about 370 sections"]:::step
+    E["<b>4. Embed and index</b><br/>nomic-embed-text vectors → .npy + .json for documents, incidents, complaints · keyword index → BM25"]:::step
+    F["<b>Knowledge base ready</b><br/>data/copilot.db · data/medicines.db · data/index/ (vectors + metadata)"]:::done
+    A --> B --> C --> D --> E --> F
+    classDef src fill:#E2EFDA,stroke:#70AD47,color:#1F3864
+    classDef step fill:#DEEAF6,stroke:#5B9BD5,color:#1F3864
+    classDef done fill:#E2EFDA,stroke:#70AD47,color:#1F3864
+```
+
+### 3.2 Answering a question (every question)
+
+```mermaid
+flowchart TD
+    A["<b>Engineer asks in plain English</b><br/>e.g. Sachet Packing Machine 4 is overheating and vibrating, please investigate"]:::src
+    B["<b>1. Understand</b><br/>Qwen3-4B picks ONE of 19 tools (JSON schema, about 2 s) · unknown machine → refused · greetings → friendly, fact-free reply"]:::step
+    C["<b>2. Fetch evidence</b><br/>SQL on SQLite: maintenance, sensors, production, incidents · hybrid search: BM25 + vectors merged with RRF · documents: de-duplicate → MiniLM rerank"]:::step
+    D["<b>3. Reason over evidence</b><br/>investigation rules: recurrence, skipped PM, overdue tasks, sensor trends · a cause is listed only if records support it"]:::step
+    E["<b>4. Explain</b><br/>Qwen3-4B writes plain language from the evidence only"]:::step
+    F["<b>5. Verify</b><br/>citations must exist · numbers must appear in the source · root-cause claims removed · unknown record IDs rejected"]:::step
+    G["<b>Answer shown</b><br/>plain words + tables and charts + numbered sources · optional 14-section Word/PDF report for sign-off"]:::done
+    A --> B --> C --> D --> E --> F --> G
+    classDef src fill:#E2EFDA,stroke:#70AD47,color:#1F3864
+    classDef step fill:#DEEAF6,stroke:#5B9BD5,color:#1F3864
+    classDef done fill:#E2EFDA,stroke:#70AD47,color:#1F3864
+```
+
+### 3.3 Adding new data (from the app)
+
+```mermaid
+flowchart TD
+    A["<b>CSV file or document upload</b><br/>sensors · production · incidents · complaints · medicines · PDF / Word / TXT / MD"]:::src
+    B["<b>1. Validate and preview</b><br/>every row checked · rejected rows shown with a reason"]:::step
+    C["<b>2. Save</b><br/>upsert into SQLite (no duplicates) · entry written to the import_log audit table"]:::step
+    D["<b>3. Index live</b><br/>new incidents, complaints and document sections embedded and added to search"]:::step
+    E["<b>Searchable right away</b><br/>no rebuild, no restart"]:::done
+    A --> B --> C --> D --> E
+    classDef src fill:#E2EFDA,stroke:#70AD47,color:#1F3864
+    classDef step fill:#DEEAF6,stroke:#5B9BD5,color:#1F3864
+    classDef done fill:#E2EFDA,stroke:#70AD47,color:#1F3864
+```
+
+### 3.4 Who does which job
 
 | Job | Who does it |
 |---|---|
@@ -88,32 +139,14 @@ A small local AI model is good at **understanding** a question but cannot be tru
 | Possible causes in an investigation | **Rules over evidence.** A cause is listed only if records support it |
 | Readable explanations and procedure answers | **AI model, then verified** |
 
-### Architecture
+### 3.5 Where everything runs
 
-```
-                 Streamlit web app (localhost) - 2 assistants · chat history · data import
-                                         │
-                 ┌───────────────────────┴────────────────────────┐
-                 ▼                                                ▼
-         Plant Copilot agent                              Medicines Inquiry agent
-   AI picks one of 19 tools (JSON)                ready-made SQL tools + guarded
-   unknown machine → refused                      read-only custom SQL (shown to user)
-   greetings → friendly, fact-free reply
-                 │
-     ┌───────────┼────────────────────┬──────────────────────────┐
-     ▼           ▼                    ▼                          ▼
- SQL services  Hybrid search        Document Q&A               Investigation
- maintenance,  BM25 + vectors       search → de-duplicate →    evidence-based causes +
- production,   over incidents and   rerank → answer →          verified summary +
- sensors       complaints           verify citations           Word/PDF report
-     │           │                    │                          │
-     ▼           ▼                    ▼                          ▼
-  SQLite: copilot.db (18 tables) · medicines.db · vector index · 25 PDFs + uploads
-                                         │
-        Ollama (local): Qwen3-4B (GPU) · nomic-embed-text (CPU) · MiniLM reranker (CPU)
-```
+All of it runs on one machine, with no internet:
+- **Interface:** the Streamlit web app at localhost.
+- **AI models:** Ollama runs Qwen3-4B on the GPU, and nomic-embed-text and the MiniLM reranker on the CPU.
+- **Data:** SQLite files and the local vector index.
 
-### The trust layer: how it avoids making things up
+### 3.6 The trust layer: how it avoids making things up
 - **Facts come only from the database.** Every record ID shown links to a real record, and this is tested for every machine.
 - **Procedure answers** may use only the retrieved document sections:
   - Lines without a valid citation are removed.
@@ -125,7 +158,7 @@ A small local AI model is good at **understanding** a question but cannot be tru
 - **AI-written SQL is fenced in:** a read-only connection, SELECT statements only, a 5-second limit, and the query is always shown.
 - **Humans stay in control:** reports are drafts, every line has a source tag, edits are logged, and approval needs three named reviewers.
 
-### The data behind the demo
+### 3.7 The data behind the demo
 - **Synthetic but consistent:** 3 years of history.
   - About 210 incidents, 470 corrective actions and 490 work orders.
   - 5,000 daily sensor readings and 19,700 production shift records.
@@ -156,17 +189,17 @@ Every component is free, runs offline and fits on a laptop with a 4 GB GPU.
 ```powershell
 git clone https://github.com/Khanjan21/industrial-intelligence-copilot.git
 cd industrial-intelligence-copilot
-start.bat
+.\start.bat
 ```
 
-**That's it.** `start.bat` prepares everything and skips whatever is already done:
+**That's it.** `.\start.bat` prepares everything and skips whatever is already done:
 - **Step 1:** creates the Python environment and installs the packages.
 - **Step 2:** starts Ollama, tuned for small GPUs.
 - **Step 3:** downloads the AI models and the reranker. This is one-time, about 3 GB.
 - **Step 4:** checks the data, which ships with the repository.
 - **Step 5:** opens the app in your browser at http://localhost:8501.
 
-The first run takes about 10–15 minutes. After that it starts in seconds, fully offline. On macOS/Linux, use `./start.sh`. Folder paths with spaces are fine.
+The first run takes about 10–15 minutes. After that it starts in seconds, fully offline. In Command Prompt, plain `start.bat` also works. On macOS/Linux, use `./start.sh`. Folder paths with spaces are fine.
 
 **Try this first:**
 - Ask *"Which machine needs attention today?"*

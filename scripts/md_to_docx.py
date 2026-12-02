@@ -9,7 +9,10 @@ from pathlib import Path
 
 from docx import Document
 from docx.enum.table import WD_TABLE_ALIGNMENT
-from docx.shared import Pt, RGBColor
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.shared import Cm, Pt, RGBColor
 
 INLINE = re.compile(r"\*\*(.+?)\*\*|(?<![\w*])\*(.+?)\*(?!\w)|`(.+?)`")
 
@@ -31,6 +34,58 @@ def runs(par, text: str):
         par.add_run(text[pos:])
 
 
+NODE = re.compile(r'^\s*\w+\["(.*)"\](?::::(\w+))?\s*$')
+COLOURS = {"src": ("E2EFDA", "70AD47"), "done": ("E2EFDA", "70AD47"), "step": ("DEEAF6", "5B9BD5")}
+
+
+def _cell_style(cell, fill: str, border: str):
+    tc_pr = cell._tc.get_or_add_tcPr()
+    shd = OxmlElement("w:shd")
+    shd.set(qn("w:val"), "clear"), shd.set(qn("w:color"), "auto"), shd.set(qn("w:fill"), fill)
+    tc_pr.append(shd)
+    borders = OxmlElement("w:tcBorders")
+    for side in ("top", "left", "bottom", "right"):
+        b = OxmlElement(f"w:{side}")
+        for k, v in (("val", "single"), ("sz", "6"), ("space", "0"), ("color", border)):
+            b.set(qn(f"w:{k}"), v)
+        borders.append(b)
+    tc_pr.append(borders)
+
+
+def flow(doc, block: list[str]):
+    """Render a linear Mermaid flowchart (nodes in order, ':::src/step/done' classes) as stacked boxes."""
+    nodes = [m for m in (NODE.match(l) for l in block) if m]
+    for n, m in enumerate(nodes):
+        label, kind = m.group(1), m.group(2) or "step"
+        parts = re.split(r"<br\s*/?>", label)
+        title = re.sub(r"</?b>", "", parts[0])
+        fill, border = COLOURS.get(kind, COLOURS["step"])
+        t = doc.add_table(rows=1, cols=1)
+        t.alignment = WD_TABLE_ALIGNMENT.CENTER
+        cell = t.cell(0, 0)
+        cell.width = Cm(15)
+        _cell_style(cell, fill, border)
+        p = cell.paragraphs[0]
+        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        r = p.add_run(title)
+        r.bold, r.font.size, r.font.color.rgb = True, Pt(10.5), RGBColor(0x1F, 0x38, 0x64)
+        for line in parts[1:]:
+            q = cell.add_paragraph()
+            q.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            q.paragraph_format.space_after = Pt(0)
+            q.add_run(re.sub(r"</?b>", "", line)).font.size = Pt(9)
+        p.paragraph_format.space_before = Pt(3)
+        p.paragraph_format.space_after = Pt(1)
+        cell.paragraphs[-1].paragraph_format.space_after = Pt(4)
+        if n < len(nodes) - 1:
+            a = doc.add_paragraph()
+            a.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            a.paragraph_format.space_before = a.paragraph_format.space_after = Pt(0)
+            ar = a.add_run("▼")
+            ar.font.size, ar.font.color.rgb = Pt(10), RGBColor(0x80, 0x80, 0x80)
+    doc.add_paragraph()
+
+
 def convert(md_path: Path, out_path: Path):
     doc = Document()
     doc.styles["Normal"].font.name = "Calibri"
@@ -40,7 +95,14 @@ def convert(md_path: Path, out_path: Path):
     while i < len(lines):
         line = lines[i]
         s = line.strip()
-        if s.startswith("```"):                                   # code block
+        if s.startswith("```mermaid"):                            # flow diagram -> boxes
+            block = []
+            i += 1
+            while i < len(lines) and not lines[i].strip().startswith("```"):
+                block.append(lines[i])
+                i += 1
+            flow(doc, block)
+        elif s.startswith("```"):                                 # code block
             code = []
             i += 1
             while i < len(lines) and not lines[i].strip().startswith("```"):
