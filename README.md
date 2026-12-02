@@ -1,175 +1,29 @@
-# Industrial Intelligence Copilot
+# 🏭 Industrial Intelligence Copilot
 
-A chat assistant for **maintenance, quality and production** teams that **runs fully offline on a laptop**.
+**An offline AI assistant that helps plant engineers find out *why* a machine is failing in seconds instead of hours, without inventing a single fact.**
 
-Ask it things like:
-- *How many medicine packs did we make yesterday?*
-- *When was Sachet Packing Machine 4 last maintained?*
-- *Has this problem happened before, and what fixed it?*
-- *How do I operate the blister machine?*
+Ask it in plain English. It pulls the answer from maintenance records, sensors, incidents, complaints, production data and SOPs, explains it in simple words with sources, and can draft a full investigation report for human sign-off. It runs **100% on a laptop**: no internet, no cloud, no data leaving the plant.
 
-Every number and table comes straight from the plant database. Every procedure comes from the controlled manuals and SOPs, with its source. Describe a machine problem and it builds an **investigation overview**, then a **Word/PDF report** for human review. It never invents data, and it never decides a root cause.
+Built for the AmpleLogic technical assessment · Demo customer: **XYZ Pharma Ltd.** (fictitious pharma manufacturer, 2 plants, 8 machines)
 
-📄 **Project documentation** (business problem, architecture, technology stack, execution, limitations, improvements): [DOCUMENTATION.md](DOCUMENTATION.md) (also available as [DOCUMENTATION.docx](DOCUMENTATION.docx)).
-
-### Deployment model (B2B)
-
-```
-Software vendor  ──deploys──▶  Customer: XYZ Pharma Ltd. (fictitious pharma manufacturer)
-                                ├─ Hyderabad plant:  Blister Packing, Cartoning, Tablet Press, Capsule Filling, Air Compressor
-                                └─ Visakhapatnam plant: Sachet Packing Machines 1, 2, 4
-```
-
-- **One installation per customer.** It runs on the customer's own hardware, with only that customer's records and documents. Data is never shared between customers.
-- **Fully offline**, which suits pharma companies that can't send GMP data outside their network.
-- **The customer name is a single setting:** `COMPANY_NAME` in `copilot/config.py`. It flows into the database, the document headers, the chat and the reports.
+📄 Full project documentation (problem, architecture, stack, limitations, roadmap): **[DOCUMENTATION.md](DOCUMENTATION.md)** · [Word version](DOCUMENTATION.docx)
 
 ---
 
-## 1. What you see
+## ✨ Highlights
 
-The sidebar has **two assistants**:
-
-| Section | For | Data |
-|---|---|---|
-| **🏭 Plant Copilot** | Machines, maintenance, sensors, incidents, quality complaints, corrective actions, manuals/SOPs, investigations and reports, machine-level production | `data/copilot.db` + 25 PDF documents |
-| **💊 Medicines Inquiry** | The medicines we make: catalogue, packs produced vs target, batches, expiry, QC status, plus any other question about this data | Its own database, `data/medicines.db` |
-
-In both:
-- **Recommended questions** are shown as soon as the page opens. Click one, or type your own.
-- **Answers are in plain language.** Tables and charts come directly from the records. Procedures show numbered sources such as *"[1] Manual for Blister Packing Machine 1 – Section 5.2 Starting the machine (page 2)"*.
-- **Suggested follow-up questions** appear after every answer, so the conversation keeps going.
-- **Report downloads** (Word, PDF, Markdown) appear inside the Plant Copilot chat.
-- **💬 Saved chat history (30 days):** every conversation is saved automatically in `data/chat_history.db` (plain JSON), including tables, charts and report files. Past chats are listed in the sidebar, where you can reopen or delete them. Conversations not touched for 30 days are deleted automatically.
-- **💬 Natural conversation:** greetings, "thanks" and "what can you do?" get a short, friendly reply, and off-topic questions get a polite decline. These replies are checked so they can never contain plant facts.
-- **⬆️ Import new data (CSV):** a sidebar panel in each assistant.
-  - **Plant:** sensor readings, production shift records, incidents and quality complaints. **Medicines:** daily production vs target and batches.
-  - **Steps:** download the CSV template, upload, preview the valid and rejected rows (each rejection has a reason, e.g. unknown machine, bad date, negative number), then import.
-  - **Automatic fill-in:** incidents and complaints get the next ID, symptoms are recognised from the text, and a complaint's machine is filled in from its batch.
-  - **Search updates live:** new incidents and complaints are added to the search index straight away.
-  - **No duplicates:** re-importing the same key updates the row.
-  - **Audit trail:** every import is written to an `import_log` table (who, when, file, rows).
-  - **"Data as of" moves forward** when the imported data is newer.
-- **📄 Upload a document** (Plant Copilot): **PDF, Word (.docx), .txt or .md**.
-  - It's split into sections automatically, using numbered headings or Word heading styles. PDFs without headings are split per page, and tables are kept as rows.
-  - The sections are embedded and added to the document search, so procedure answers cite them immediately.
-  - Scanned PDFs without text are rejected ("needs OCR").
-  - Uploaded documents can be deleted, which removes them from the search too.
-  - In production, imports and uploads would be fed automatically by connectors to the historian, CMMS, MES and DMS.
-- **Compact layout:** small, ChatGPT-like text. Suggestion buttons wrap, so the full question is visible.
-
-### Medicines Inquiry (separate assistant and database)
-
-`data/medicines.db` holds four main tables:
-- **medicines:** 10 medicines (brand, generic name, strength, form, pack, category, Rx/OTC, storage, shelf life)
-- **daily_production:** packs produced per medicine per day, with the **target** and achievement
-- **monthly_plan:** monthly targets
-- **batches:** batch number, manufacturing and expiry dates, yield, QC status, release date
-
-It is built from the plant's production and batch records, so "yesterday" matches across both assistants.
-
-- **Window:** it keeps a **rolling 30-day window** (`WINDOW_DAYS` in `data_generation/build_medicines.py`). Questions about older dates get a clear "only the last 30 days" message that points to the Plant Copilot, which keeps the full history.
-- **Answers:** they explain the result in words (counts, which medicines, what expires first, what was rejected). Tables are available underneath with one click.
-- **Dates:** `01-12-2026`, `01/12/2026`, `2026-12-01`, `1 Dec`, `yesterday` and `last week` are all understood.
-
-**Why the medicines data isn't in the vector index:** `medicines.db` is a normal SQLite database. Questions about medicines are about numbers (how many, totals, targets, dates), and SQL answers those exactly. Vector search finds text with a *similar meaning*; it can't add, count or filter by date. The vector index (`data/index/*.npy` + `*.json`) is only used for free text in the Plant Copilot: manual and SOP sections, incident descriptions and complaint texts.
-
-| You ask | How it's answered |
+| | |
 |---|---|
-| "What all types of medicines do we produce?" / "Which need a prescription?" | Catalogue tool |
-| "How many packs did we produce yesterday and what was the target?" | ✅/❌ per medicine, shortfall, total vs target (SQL) |
-| "Which medicine missed its target the most this month?" / "Which category produced most in November?" | Ranking (SQL) |
-| "Show daily production vs target of ORS Kids for the last 14 days" | Daily table and chart |
-| "Which batches were rejected last month?" / "…expire in the next 6 months?" | Batch tool |
-| Anything else, e.g. "average yield per medicine in 2026" | The local AI writes a **read-only SQL query**. It runs on a read-only connection (only SELECT allowed, 5 s limit), and the **SQL is shown with the answer** |
+| 🔍 **Investigates machine problems** | Describe the symptoms. You get what's happening now, possible causes backed by evidence, the fix steps from SOPs, and a 14-section Word/PDF report |
+| 🛡️ **Never makes things up** | Facts come only from SQL. Procedure answers are citation- and number-checked. Root causes are never claimed |
+| 🔒 **Fully offline** | Local AI (Qwen3-4B via Ollama), SQLite and local search. Built for GMP plants that can't use cloud AI |
+| 💬 **Two assistants** | **Plant Copilot** for machines, maintenance, quality and production. **Medicines Inquiry** for packs vs target, batches and expiry |
+| 📈 **Measured, not guessed** | 167 automated tests. A reranker raised document-search accuracy (right section in the top 3) from 83% to 94% |
+| 🚀 **One-click start** | `git clone` → `start.bat`. It sets up everything and opens the browser |
 
-Production totals and targets always go to the ready-made SQL tools, never to AI-written SQL.
+---
 
-## 2. How it works
-
-```
-  You type a question
-        │
-        ▼
-  Router: the local LLM (Qwen3-4B) picks ONE tool          ← it never answers by itself
-        │  (shortcuts for record ids / "generate report"; keyword fallback; unknown machine → refused;
-        │   greetings / off-topic → short conversational reply that may not contain any facts)
-        ▼
-  Tool runs against the data                               ← answers come only from here
-   ├─ SQLite records      → tables: production, maintenance, schedule, parts, sensors, incidents, complaints, actions
-   ├─ Search index        → similar incidents / complaints, with the reason each one matched
-   ├─ Manuals & SOPs      → plain-language answer written only from cited sections, then verified
-   └─ Investigation       → evidence-ranked investigation areas + verified summary → Word/PDF report
-```
-
-**Why it's built this way:** a small local model is good at *understanding* a question, but it can't be trusted to *state* facts or do arithmetic. So:
-
-- **Production numbers:** the question is turned into a small query (period, metric, grouping, machine, product, comparison, target), and **SQL computes every number**. Different units (sachets, blister strips, tablets…) are never added together.
-- **Procedure answers:** every line must cite a section, and every number must appear in that section, or the line is removed.
-- **Investigation summary:** every record ID must exist in the evidence, and statements claiming a cause for the current problem are removed.
-
-## 3. What you can ask
-
-| Topic | Example | You get |
-|---|---|---|
-| **Production** | "How many medicine packs did we produce yesterday?" | Totals per unit, packs = sachets + blister strips |
-| | "Did we pack more than 70000 sachets yesterday?" | ✅ Yes / ❌ No, with the difference |
-| | "Compare the output of all machines last week" | One line per machine, a bar chart and a table |
-| | "Show the daily output of Sachet Packing Machine 4 for the last 14 days" | Daily trend chart, plus the incidents and maintenance that explain any dips |
-| | "Which machine had the most downtime last month?" | Ranking with the answer stated |
-| | "What was the OEE of the tablet press last month?" | OEE = availability × performance × quality |
-| | "How much did we produce this week compared to last week?" | Change against the same weekdays last week |
-| **Maintenance** | "When was Sachet Packing Machine 4 last maintained?" | Date, tasks done and **not done**, parts, technician notes |
-| | "What maintenance is overdue in the plant?" | Overdue tasks across all machines |
-| | "Show the sensor readings of Sachet Packing Machine 4" | Vibration and temperature against documented limits, with charts |
-| **Investigate** | "Sachet Packing Machine 4 is overheating, vibrating… please investigate" | Summary, ranked investigation areas with evidence and procedures, similar incidents, complaints, limitations |
-| | "What did we do to fix bearing problems, and did it work?" | Past actions, whether they worked, recurrence within 90 days |
-| | "Generate the investigation report" | 14-section, source-tagged report as Word, PDF or Markdown |
-| **Manuals & SOPs** | "How do I operate Blister Packing Machine 1?" | Before start / starting / while running / stopping / when to stop, in simple steps with sources |
-| | "How should a bearing be inspected?" | Steps from SOP-MNT-004, with limits checked against the source |
-| | "How do I upgrade the PLC firmware?" | "Not found in the available documents" |
-| **Plant-wide** | "Which machine needs attention today?" / "Which machine has the most breakdowns?" | All machines compared: vibration zone, temperature, overdue PM, open incidents, rejects |
-| **Conversation** | "Hello" / "What can you do?" | A short, friendly reply with suggestions |
-| Off-topic | "Tell me a joke" / "Capital of France?" | A polite "I can only help with XYZ Pharma Ltd.'s plant…" |
-| Trust check | "When was PKG-999 last maintained?" | "There is no machine PKG-999…" (never another machine's data) |
-
-Follow-up questions work ("show *its* sensor readings"). Machines can be named in everyday words: "packing machine 4", "pkg 204", "the tablet press", "the compressor".
-
-### Search quality: de-duplication and a reranker (measured)
-
-Document search works in three steps:
-1. **Hybrid search** (keywords + vectors) retrieves 15 candidate sections.
-2. **De-duplication:** identical generic sections from different machine manuals (e.g. "Safety Instructions") are kept only once.
-3. **Cross-encoder reranker** (`ms-marco-MiniLM-L-12-v2`, 129 MB, ONNX on the CPU): reads each candidate *together with the question* and re-orders them.
-
-Measured on 18 document questions with known correct sections (`python -m scripts.eval_reranker`):
-
-| Setup | Hit@1 | Hit@3 | MRR | Extra time |
-|---|---|---|---|---|
-| Hybrid search only | 61% | 83% | 0.71 | – |
-| + de-duplication | 61% | 83% | 0.74 | – |
-| **+ de-duplication + reranker (used)** | **67%** | **94%** | **0.78** | about 1.5 s |
-
-Two other rerankers were tested and rejected: MiniLM-L6 gave no gain, and jina-turbo made results worse. The model is stored in `data/models` and loads offline. If it's missing, search falls back to the hybrid order.
-
-## 4. Model choice (offline, 4 GB GPU)
-
-| Role | Model | Why |
-|---|---|---|
-| Understanding and writing | **Qwen3-4B** (Q4, 2.5 GB) via Ollama | Best quality that fits a 4 GB GPU. JSON-schema output for reliable tool choice (about 2 s) |
-| Search embeddings | **nomic-embed-text** (274 MB) on CPU | Keeps the GPU free for the LLM, so models don't swap |
-| Reranker | **ms-marco-MiniLM-L-12-v2** (129 MB) on CPU via fastembed | +11 points Hit@3 on document search, about 1.5 s |
-
-Settings: context window 4096, `OLLAMA_FLASH_ATTENTION=1`, `OLLAMA_KV_CACHE_TYPE=q8_0`. That gives about 19 tokens/s on an RTX 2050 laptop.
-
-Typical response times:
-- record and production questions: 2–4 s
-- procedure answers: 10–30 s
-- investigation: about 20 s
-
-## 5. Setup and run
-
-### Quick start (Windows, recommended)
+## 🚀 Quick start
 
 ```powershell
 git clone https://github.com/Khanjan21/industrial-intelligence-copilot.git
@@ -177,22 +31,23 @@ cd industrial-intelligence-copilot
 start.bat
 ```
 
-**`start.bat` does everything automatically**, and skips each step that is already done:
-1. Creates the Python environment and installs the packages.
-2. Starts **Ollama** if it isn't running, with the memory settings for small GPUs.
-3. Downloads the AI models (`qwen3:4b`, `nomic-embed-text`) and the reranker if they're missing.
-4. Checks the data. The databases, 25 PDFs and search index are **included in the repository**, so this is normally skipped.
-5. Starts the app and **opens it in your browser** at http://localhost:8501.
+**That's all.** `start.bat` handles everything and skips whatever is already done:
+- **Step 1:** creates the Python environment and installs the packages.
+- **Step 2:** starts **Ollama**, tuned for small GPUs.
+- **Step 3:** downloads the AI models (`qwen3:4b`, `nomic-embed-text`) and the reranker. This is one-time, about 3 GB.
+- **Step 4:** checks the data. The databases, 25 PDFs and the search index **ship with the repo**.
+- **Step 5:** opens the app at **http://localhost:8501**.
 
-The first run needs internet and takes about 10–15 minutes, mostly the 3 GB model download. After that, **everything runs offline** and `start.bat` starts the app in a few seconds. On macOS/Linux, use `./start.sh`.
+The first run takes about 10–15 minutes and needs internet. After that it **starts in seconds, fully offline**. On macOS/Linux, use `./start.sh`. Folder paths with spaces are fine.
 
-**Before the first run, install these two things:**
-- **Python 3.12** from https://www.python.org/downloads/ (tick "Add to PATH")
-- **Ollama**: `winget install Ollama.Ollama`, or https://ollama.com
+**Install once beforehand:**
+- **Python 3.12** from [python.org](https://www.python.org/downloads/). Tick "Add to PATH".
+- **Ollama**: run `winget install Ollama.Ollama`, or get it from [ollama.com](https://ollama.com).
 
 **Hardware:** an NVIDIA GPU with 4 GB is recommended; CPU-only works, just slower. You need about 4 GB of free disk.
 
-### Manual setup (same result, step by step)
+<details>
+<summary><b>Manual setup (step by step)</b></summary>
 
 ```powershell
 git clone https://github.com/Khanjan21/industrial-intelligence-copilot.git
@@ -208,82 +63,248 @@ setx OLLAMA_KV_CACHE_TYPE q8_0                            # then restart Ollama
 .venv\Scripts\python -m pytest                            # 167 trust tests (optional)
 ```
 
-To **regenerate the data from scratch**, for example with today's date, run `python -m data_generation.build_dataset` and then `python -m copilot.indexing.build_index`.
+- **Regenerate all data:** run `python -m data_generation.build_dataset`, then `python -m copilot.indexing.build_index`.
+- **Fixed "data as of" date:** the dataset is a snapshot with a fixed date, shown in the sidebar. "Yesterday" always means the same day, so the demo behaves the same whenever you run it.
 
-The dataset is a snapshot with a fixed **"data as of"** date, stored in the database and shown in the sidebar. "Yesterday" and "18 days ago" are relative to that date, so the demo behaves the same whenever you run it.
+</details>
 
-### Why it isn't deployed to Streamlit Cloud
+---
 
-The app is designed to run **on the customer's own hardware**, and this is deliberate:
-- Hosted platforms like Streamlit Community Cloud give about 1 GB of RAM and no GPU, so the local LLM, embeddings and reranker can't run there.
-- A public cloud demo would also contradict the core requirement that GMP data never leaves the plant.
-- To evaluate the app, clone the repository and run `start.bat`.
+## 🎬 Try it: a 6-minute demo
 
-## 6. Demo script (about 6 minutes)
+1. **Plant Copilot opens with recommended questions.** Click **"Show the sensor readings of Sachet Packing Machine 4"**. Vibration is in the alert zone and the temperature is rising.
+2. **Click the *investigate* question.** You get a plain-language summary and ranked areas to check: bearing, calibration, lubrication, sealing jaws and product impact, each with evidence and procedures.
+3. **Ask "Show the daily output and rejects of Sachet Packing Machine 4 for the last 14 days".** Output drops and rejects jump from about 1% to about 5%. The same fault shows up in production.
+4. **Ask "What did we do to fix bearing problems, and did it work?"** The bearing replacement was **not effective**; the problem came back every time.
+5. **Ask "How do I operate Blister Packing Machine 1?"** You get simple steps with numbered sources. Then ask **"How do I upgrade the PLC firmware?"** and it honestly answers "not found".
+6. **Ask "How many medicine packs did we produce yesterday?"**, then **"Compare the output of all machines last week"**.
+7. **Ask "Generate the investigation report".** Download a Word or PDF draft with source-tagged lines and a sign-off table.
+8. **Turn on "Show how each answer was produced"** in the sidebar. You see the tool and records behind every answer.
+9. **Switch to 💊 Medicines Inquiry:**
+   - **"How many packs did we produce yesterday and what was the target?"** ORS Kids is at about 80% of target, because it's made on the faulty Sachet Packing Machine 4. The story connects across both assistants.
+   - Then ask **"What is the average yield per medicine in 2026?"** to see the AI write a read-only SQL query.
 
-1. **Open the app (🏭 Plant Copilot).** Recommended questions are shown. Click **"Show the sensor readings of Sachet Packing Machine 4"**: vibration is in the alert zone and the temperature is rising.
-2. Click the **investigate** question. You get the summary, ranked areas (bearing, calibration, lubrication, sealing jaws, product impact) with evidence and procedures.
-3. **"Show the daily output and rejects of Sachet Packing Machine 4 for the last 14 days"** Output falls and rejects jump from about 1% to about 5%. The same problem now shows up in the production data.
-4. **"What did we do to fix bearing problems…, and did it work?"** Bearing replacement was **not effective**; it recurred every time.
-5. **"How do I operate Blister Packing Machine 1?"** Simple steps with numbered sources. Then try **"How do I upgrade the PLC firmware?"** and get "not found".
-6. **"How many medicine packs did we produce yesterday?"** Then **"Compare the output of all machines last week"**.
-7. **"Generate the investigation report"** Download the Word or PDF draft, with source-tagged lines and a sign-off table.
-8. Turn on **"Show how each answer was produced"** in the sidebar to show the tool and the records behind any answer.
-9. Switch to **💊 Medicines Inquiry**:
-   - Ask **"How many packs did we produce yesterday and what was the target?"** ORS Kids is at about 80% of target, because Sachet Packing Machine 4 has the fault, so the story connects.
-   - Ask **"Which medicines need a prescription?"**
-   - Ask a free question such as **"What is the average yield per medicine in 2026?"** to show the AI-written, read-only SQL.
+---
 
-## 7. Trust and safety
+## 💬 What you can ask
 
-| Requirement in the brief | How it's enforced | Tested in |
+### 🏭 Plant Copilot
+
+| Topic | Example | You get |
 |---|---|---|
-| Never invent dates, activities, incidents or complaints | Facts and tables only from SQL. Every shown reference must resolve to a real record | `test_records_trust.py`, `test_chat.py` |
-| Correct production numbers | Deterministic parsing, SQL aggregation, units never mixed. Results checked against direct SQL | `test_production.py`, `test_medicines.py` |
-| Custom questions can't change data | Read-only connection, SELECT-only authorizer, 5 s limit, SQL shown to the user | `test_medicines.py` |
-| Never invent procedures | Citation and number verifier. Out-of-scope questions are refused | `test_verifiers.py`, `test_llm_grounding.py` |
-| No unsupported causation | Causal-claim filter. Patterns labelled "not proof". Past root causes labelled as history | `test_verifiers.py` |
-| Identify missing information | ⚠️ Missing items, honest "no data" / "not found" messages, limitations section | several |
-| LLM never answers by itself | Router only picks tools. Conversational replies are rejected if they contain any number, record ID or reasoning text. Unknown machines are refused | `test_chat.py` |
-| Imports are safe and traceable | Validation with reasons, preview before saving, upsert instead of duplicates, `import_log` audit trail | `test_importer.py` |
-| Human control and traceability | Report is a draft. Every line has a source tag. Approval requires three named reviewers | `test_investigation_report.py` |
+| **Investigate** | "Sachet Packing Machine 4 is overheating, vibrating… please investigate" | Current state, ranked causes with evidence, fix steps, similar incidents, complaints, limitations |
+| | "Generate the investigation report" | 14-section, source-tagged Word / PDF / Markdown report |
+| | "What did we do to fix bearing problems, and did it work?" | Past actions, whether each worked, recurrence within 90 days |
+| **Maintenance** | "When was Sachet Packing Machine 4 last maintained?" | Date, tasks done and **not done**, parts, technician notes |
+| | "What maintenance is overdue in the plant?" | Overdue tasks across all machines |
+| | "Show the sensor readings of Sachet Packing Machine 4" | Vibration and temperature against documented limits, with charts |
+| **Production** | "How many medicine packs did we produce yesterday?" | Totals per unit (packs = sachets + blister strips) |
+| | "Did we pack more than 70000 sachets yesterday?" | ✅ Yes / ❌ No, with the difference |
+| | "Compare the output of all machines last week" | One line per machine, a bar chart and a table |
+| | "Which machine had the most downtime last month?" | Ranking with the answer stated |
+| | "What was the OEE of the tablet press last month?" | OEE = availability × performance × quality |
+| | "How much did we produce this week compared to last week?" | Change against the same weekdays last week |
+| **Manuals & SOPs** | "How do I operate Blister Packing Machine 1?" | Before start / starting / running / stopping, in simple steps with sources |
+| | "How should a bearing be inspected?" | Steps from SOP-MNT-004, with limits checked against the source |
+| | "How do I upgrade the PLC firmware?" | "Not found in the available documents" |
+| **Plant-wide** | "Which machine needs attention today?" | All machines compared: vibration, temperature, overdue PM, open incidents, rejects |
+| **Trust check** | "When was PKG-999 last maintained?" | "There is no machine PKG-999…" (never another machine's data) |
+| **Small talk** | "Hello" / "What can you do?" / "Tell me a joke" | A friendly reply, or a polite "I can only help with the plant…" |
 
-## 8. Data
+Follow-ups work, for example "show *its* sensor readings". Machines can be named casually: "packing machine 4", "pkg 204", "the tablet press", "the compressor".
 
-The synthetic plant has 8 machines and 3 years of history:
-- **production:** about 19,700 shift records (output, rejects, downtime, OEE inputs)
-- **maintenance:** about 210 incidents and 490 work orders
-- **sensors and quality:** about 5,000 sensor readings and 230 complaints
-- **documents:** 25 PDF manuals, SOPs and work instructions, including machine-specific operating instructions
+### 💊 Medicines Inquiry
 
-All domains are consistent with each other. Incident days lose production time, defect-related incidents raise rejects, and the developing fault on Sachet Packing Machine 4 shows in its sensors, output and complaints. See [data/DATASET.md](data/DATASET.md).
+| You ask | How it's answered |
+|---|---|
+| "What types of medicines do we produce?" / "Which need a prescription?" | Catalogue tool |
+| "How many packs did we produce yesterday and what was the target?" | ✅/❌ per medicine, the shortfall, and the total against target (SQL) |
+| "Which medicine missed its target the most this month?" | Ranking (SQL) |
+| "Show daily production vs target of ORS Kids for the last 14 days" | Daily table and chart |
+| "Which batches were rejected last month?" / "…expire in the next 6 months?" | Batch tool |
+| Anything else, e.g. "average yield per medicine in 2026" | The AI writes a **read-only SQL query** (only SELECT allowed, 5 s limit), and the **SQL is shown** with the answer |
 
-## 9. Limitations and next steps
+How it handles data and dates:
+- **Own database, last 30 days:** it uses its own database (`data/medicines.db`) and keeps a **rolling 30-day window**. Older dates get a clear message pointing to Plant Copilot, which keeps the full history.
+- **Matching numbers:** the data is derived from the plant records, so the numbers match across both assistants.
+- **Production totals and targets** always use the ready-made SQL tools, never AI-written SQL.
+- **Flexible dates:** `01-12-2026`, `1 Dec`, `yesterday` and `last week` are all understood.
 
-- **Answer quality.** A 4B model is sometimes incomplete or picks the wrong tool. Everything it says is verified, and the "how it was answered" panel makes the tool choice visible.
-- **Production questions.** They follow common phrasings (periods, metrics, groupings). Unusual questions fall back to a 7-day summary.
-- **Next steps:**
-  - Connect real systems: CMMS, QMS, MES/production, sensor historian.
-  - Add user login and e-signatures for approvals (21 CFR Part 11).
-  - Add a larger model on a server for richer language.
+---
 
-## 10. Project structure
+## ⚙️ How it works
+
+### The core idea: the AI understands, the database answers
+
+A small local model is great at **understanding** a question but can't be trusted to **state facts** or do arithmetic. So it never answers on its own:
 
 ```
+  You type a question
+        │
+        ▼
+  1. UNDERSTAND   The local AI (Qwen3-4B) picks ONE of 19 tools       ← never answers by itself
+        │         unknown machine → refused · greetings → fact-free friendly reply
+        ▼
+  2. FETCH        The tool gets the evidence                          ← facts come only from here
+        │          ├─ SQLite records  → production, maintenance, sensors, incidents, complaints
+        │          ├─ Hybrid search   → similar past incidents / complaints, with match reasons
+        │          ├─ Manuals & SOPs  → relevant sections (search → de-duplicate → rerank)
+        │          └─ Investigation   → evidence-ranked causes + Word/PDF report
+        ▼
+  3. EXPLAIN      The AI writes plain language from that evidence only
+        ▼
+  4. VERIFY       Every citation, number and record ID is checked → unsupported lines removed
+```
+
+Three examples of this in practice:
+- **Production numbers:** the question becomes a small structured query (period, metric, machine, product, comparison), and **SQL computes every number**. Different units such as sachets and tablets are never added together.
+- **Procedure answers:** every line must cite a section, and every number must appear in that section. Otherwise the line is removed.
+- **Investigations:** every record ID must exist, and any claim about the *current* problem's root cause is removed. Patterns are labelled "not proof".
+
+### 🛡️ Trust and safety: every rule is tested
+
+| Requirement | How it's enforced | Tested in |
+|---|---|---|
+| Never invent dates, activities, incidents or complaints | Facts only from SQL; every reference resolves to a real record | `test_records_trust.py`, `test_chat.py` |
+| Correct production numbers | Deterministic parsing and SQL aggregation, checked against direct SQL | `test_production.py`, `test_medicines.py` |
+| Custom questions can't change data | Read-only connection, SELECT-only authorizer, 5 s limit, SQL shown | `test_medicines.py` |
+| Never invent procedures | Citation and number verifier; out-of-scope questions refused | `test_verifiers.py`, `test_llm_grounding.py` |
+| No unsupported root causes | Causal-claim filter; patterns marked "not proof"; past causes labelled as history | `test_verifiers.py` |
+| Admit missing information | ⚠️ Missing items listed; honest "no data" / "not found" messages | several |
+| AI never answers alone | It only picks tools. Small-talk replies containing numbers or record IDs are rejected | `test_chat.py` |
+| Safe, traceable imports | Validation with reasons, preview, upsert, `import_log` audit trail | `test_importer.py` |
+| Humans decide | Reports are drafts, every line is source-tagged, three named approvers | `test_investigation_report.py` |
+
+### 🔎 Search quality: measured before and after
+
+Document search runs in three steps:
+- **Step 1, hybrid search:** keywords + vectors retrieve 15 candidate sections.
+- **Step 2, de-duplication:** identical generic sections, such as the same "Safety Instructions" in every manual, are kept once.
+- **Step 3, cross-encoder reranker:** `ms-marco-MiniLM-L-12-v2` (129 MB, on the CPU) reads each candidate *together with the question* and re-orders them.
+
+Measured on 18 questions with known correct sections (`python -m scripts.eval_reranker`):
+
+| Setup | Hit@1 | Hit@3 | MRR | Extra time |
+|---|---|---|---|---|
+| Hybrid search only | 61% | 83% | 0.71 | – |
+| + de-duplication | 61% | 83% | 0.74 | – |
+| **+ de-duplication + reranker (used)** | **67%** | **94%** | **0.78** | about 1.5 s |
+
+Notes on the reranker:
+- **Hit@1 / Hit@3:** the share of questions where the right section was ranked first, or in the top 3.
+- **MRR:** an average score for how high the right section is ranked (1.0 = always first).
+- **Rejected alternatives:** MiniLM-L6 gave no gain, and jina-turbo made results worse.
+- **Offline fallback:** the model loads offline from `data/models`. If it's missing, search falls back to the hybrid order.
+
+---
+
+## 🧰 Built for daily use
+
+- **Answers explained in words,** with tables and charts underneath, numbered sources, and dates in dd-mm-yyyy.
+- **Suggested follow-ups** after every answer, and **follow-up memory** ("what about last time?").
+- **💬 30-day chat history** for each assistant, including tables, charts and report files. Chats can be reopened or deleted, and old ones are removed automatically.
+- **⬆️ CSV import:**
+  - **Plant:** sensors, production, incidents and complaints. **Medicines:** daily production and batches.
+  - **Workflow:** download the template, upload, preview the valid and rejected rows (each with a reason), then import.
+  - **Automatic fill-in:** new IDs are assigned and symptoms are detected automatically.
+  - **Live search:** new incidents and complaints are searchable immediately.
+  - **Audit trail:** re-imports update rows instead of duplicating them, and every import is logged.
+- **📄 Document upload (PDF / Word / .txt / .md):**
+  - **Automatic sections:** split by headings, or by page if there are none, with tables kept as rows.
+  - **Instant citations:** sections are indexed and cited right away.
+  - **Scanned PDFs** are rejected with a "needs OCR" message.
+  - **Delete:** removing a document also removes it from search.
+- **Compact, ChatGPT-like layout:** small text, and suggestion buttons that show the full question.
+
+---
+
+## 🧠 Models and technology
+
+| Role | Model / tool | Why |
+|---|---|---|
+| Understanding and writing | **Qwen3-4B** (Q4, 2.5 GB) via Ollama | Best quality that fits a 4 GB GPU. JSON-schema output gives reliable tool choice (about 2 s) |
+| Search embeddings | **nomic-embed-text** (274 MB, CPU) | Keeps the GPU free for the AI model, so there's no model swapping |
+| Reranker | **ms-marco-MiniLM-L-12-v2** (129 MB, CPU, ONNX) | +11 points on Hit@3, about 1.5 s |
+| Keyword search / vectors | rank-bm25 + NumPy | Exact IDs and SOP numbers; about 800 items searched in milliseconds |
+| App and storage | Streamlit, Altair, SQLite | Local web app, charts, zero-setup databases |
+| Documents | pdfplumber, python-docx, reportlab | Read PDFs and Word files; write Word/PDF reports |
+
+**Settings:** context window 4096, `OLLAMA_FLASH_ATTENTION=1`, `OLLAMA_KV_CACHE_TYPE=q8_0`. That gives about 19 tokens/s on an RTX 2050 laptop GPU.
+
+**Typical speed:**
+- Record and production questions: 2–4 s.
+- Procedure answers: 10–30 s.
+- Investigations: about 20 s.
+
+---
+
+## 🏢 Deployment model
+
+```
+Software vendor  ──deploys──▶  Customer: XYZ Pharma Ltd.
+                                ├─ Hyderabad plant:      Blister Packing, Cartoning, Tablet Press, Capsule Filling, Air Compressor
+                                └─ Visakhapatnam plant:  Sachet Packing Machines 1, 2, 4
+```
+
+- **One installation per customer.** It runs on the customer's own hardware, with only their records. No data is shared between customers.
+- **The customer name is one setting:** `COMPANY_NAME` in `copilot/config.py`. It flows into the data, documents, chat and reports.
+- **Why it isn't on Streamlit Cloud:**
+  - Free hosting has no GPU and about 1 GB of RAM, which is too little for local AI.
+  - A public cloud copy would break the promise that **GMP data never leaves the plant**.
+
+---
+
+## 📊 The data
+
+A synthetic but fully consistent plant: **8 machines, 3 years of history.**
+- **Production:** about 19,700 shift records (output, rejects, downtime, OEE inputs).
+- **Maintenance:** about 210 incidents, 470 corrective actions and 490 work orders.
+- **Sensors and quality:** about 5,000 daily sensor readings, 2,400 batches and 230 complaints.
+- **Documents:** 25 PDF manuals, SOPs and work instructions, including operating instructions for every machine.
+
+**One realistic fault runs through everything.** Sachet Packing Machine 4 is developing a bearing and lubrication problem. It shows in its sensors, maintenance gaps, rejects, complaints and missed medicine targets. Details are in [data/DATASET.md](data/DATASET.md).
+
+**Why medicines data isn't in the vector index:**
+- Medicine questions are about numbers (how many, totals, targets, dates), and SQL answers those exactly.
+- Vector search finds *similar text*; it can't count or filter by date.
+- So the vector index covers only free text: SOP sections, incident descriptions and complaint texts.
+
+---
+
+## ⚠️ Limitations and next steps
+
+**Current limitations:**
+- **Small model:** a 4B model sometimes gives an incomplete answer or picks the wrong tool. Its claims are always verified, and the "how it was answered" panel shows the tool used.
+- **Phrasing coverage:** production questions follow common wording. Unusual phrasing falls back to a 7-day summary.
+- **Prototype, not GxP-validated:** there is no login, no e-signatures and no formal validation. The data is synthetic.
+
+**Next steps:**
+- Live connectors to CMMS, QMS, MES and historians.
+- User roles and 21 CFR Part 11 e-signatures.
+- A larger on-premise model.
+- Predictive maintenance alerts.
+
+The full lists are in [DOCUMENTATION.md](DOCUMENTATION.md#6-limitations).
+
+---
+
+## 📁 Project structure
+
+```
+start.bat / start.sh     one-click start: environment, Ollama, models, data, app
+scripts/launch.py        the launcher used by start.bat / start.sh
 app/streamlit_app.py     entry point: sidebar with the two assistants
-app/views/                plant_chat.py (Plant Copilot) and medicines_chat.py (Medicines Inquiry)
-DOCUMENTATION.md / .docx  problem, architecture, tech stack, execution, limitations, improvements
-copilot/chat/            agent.py (routing) + tools.py (19 tools -> tables / answers / reports / conversation)
-copilot/chat_history.py  saved conversations (30-day retention)
-copilot/importer.py      CSV import: validate, preview, save, audit log
-copilot/medicines.py     Medicines Inquiry: catalogue, production vs target, batches, read-only custom SQL
+app/views/               plant_chat.py (Plant Copilot) and medicines_chat.py (Medicines Inquiry)
+copilot/chat/            agent.py (routing) + tools.py (19 tools -> answers / tables / reports / conversation)
 copilot/services/        production, machine, incident, complaint, cross_domain, doc_qa, investigation, report
 copilot/retrieval/       hybrid search (keywords + vectors) + cross-encoder reranker
+copilot/indexing/        PDF/Word/text chunking, full index build, live index updates
+copilot/medicines.py     Medicines Inquiry: catalogue, production vs target, batches, read-only custom SQL
+copilot/importer.py      CSV import: validate, preview, save, audit log
+copilot/chat_history.py  saved conversations (30-day retention)
+data_generation/         synthetic plant, production records, PDF manuals and SOPs
+data/                    copilot.db, medicines.db, csv/, documents/, index/
 scripts/eval_reranker.py before/after measurement of the reranker
-scripts/launch.py        one-click launcher used by start.bat / start.sh
-start.bat / start.sh     one-click start: environment, Ollama, models, data, app
-copilot/indexing/        PDF/Word/text chunking (tables kept as rows), full index build, live index updates
-data_generation/         synthetic plant, production records, PDF manuals/SOPs (incl. operating instructions)
-data/                    copilot.db, medicines.db, csv/, documents/, index/, reports/
 tests/                   167 trust tests
+DOCUMENTATION.md / .docx full project documentation
 ```
