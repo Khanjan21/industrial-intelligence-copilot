@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="445" viewBox="0 0 820 445" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="20.0" y="4" width="780" height="47" rx="4" fill="#E2EFDA" stroke="#70AD47" stroke-width="1.2"/>
+<text x="410.0" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3864">Engineer asks in plain English</text>
+<text x="410.0" y="42" text-anchor="middle" font-size="12.5" fill="#24292F">e.g. “Sachet Packing Machine 4 is overheating and vibrating, please investigate”</text>
+<path d="M404.0 56 L416.0 56 L410.0 64 Z" fill="#8C959F"/>
+<rect x="20.0" y="69" width="780" height="47" rx="4" fill="#DEEAF6" stroke="#5B9BD5" stroke-width="1.2"/>
+<text x="410.0" y="89" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3864">1. Understand</text>
+<text x="410.0" y="107" text-anchor="middle" font-size="12.5" fill="#24292F">Qwen3-4B picks ONE of 19 tools (JSON schema, about 2 s) · unknown machine → refused · greetings → friendly reply</text>
+<path d="M404.0 121 L416.0 121 L410.0 129 Z" fill="#8C959F"/>
+<rect x="20.0" y="134" width="780" height="47" rx="4" fill="#DEEAF6" stroke="#5B9BD5" stroke-width="1.2"/>
+<text x="410.0" y="154" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3864">2. Fetch evidence</text>
+<text x="410.0" y="172" text-anchor="middle" font-size="12.5" fill="#24292F">SQL on SQLite (maintenance, sensors, production, incidents) · hybrid search: BM25 + vectors (RRF) · MiniLM rerank</text>
+<path d="M404.0 186 L416.0 186 L410.0 194 Z" fill="#8C959F"/>
+<rect x="20.0" y="199" width="780" height="47" rx="4" fill="#DEEAF6" stroke="#5B9BD5" stroke-width="1.2"/>
+<text x="410.0" y="219" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3864">3. Reason over evidence</text>
+<text x="410.0" y="237" text-anchor="middle" font-size="12.5" fill="#24292F">rules: recurrence, skipped PM, overdue tasks, sensor trends · a cause is listed only if records support it</text>
+<path d="M404.0 251 L416.0 251 L410.0 259 Z" fill="#8C959F"/>
+<rect x="20.0" y="264" width="780" height="47" rx="4" fill="#DEEAF6" stroke="#5B9BD5" stroke-width="1.2"/>
+<text x="410.0" y="284" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3864">4. Explain</text>
+<text x="410.0" y="302" text-anchor="middle" font-size="12.5" fill="#24292F">Qwen3-4B writes plain language from the evidence only</text>
+<path d="M404.0 316 L416.0 316 L410.0 324 Z" fill="#8C959F"/>
+<rect x="20.0" y="329" width="780" height="47" rx="4" fill="#DEEAF6" stroke="#5B9BD5" stroke-width="1.2"/>
+<text x="410.0" y="349" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3864">5. Verify</text>
+<text x="410.0" y="367" text-anchor="middle" font-size="12.5" fill="#24292F">citations must exist · numbers must appear in the source · root-cause claims removed · unknown IDs rejected</text>
+<path d="M404.0 381 L416.0 381 L410.0 389 Z" fill="#8C959F"/>
+<rect x="20.0" y="394" width="780" height="47" rx="4" fill="#E2EFDA" stroke="#70AD47" stroke-width="1.2"/>
+<text x="410.0" y="414" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3864">Answer shown</text>
+<text x="410.0" y="432" text-anchor="middle" font-size="12.5" fill="#24292F">plain words + tables and charts + numbered sources · optional 14-section Word/PDF report for sign-off</text>
+</svg>

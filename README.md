@@ -140,36 +140,11 @@ A small local model is great at **understanding** a question but can't be truste
 
 **Once,** a build pipeline creates the knowledge base, which ships with the repo:
 
-```mermaid
-flowchart TD
-    A["<b>Plant sources (synthetic for the demo)</b><br/>maintenance logs · incidents and CAPA · sensor readings · production shifts · batches · complaints · manuals and SOPs"]:::src
-    B["<b>1. Generate plant data</b><br/>3 years, 8 machines, one consistent fault story → copilot.db (18 tables) + medicines.db (data_generation/)"]:::step
-    C["<b>2. Generate documents</b><br/>25 controlled PDFs: machine manuals, SOPs, work instructions (reportlab)"]:::step
-    D["<b>3. Chunk documents</b><br/>pdfplumber → one chunk per numbered section, tables kept as rows, page references → about 370 sections"]:::step
-    E["<b>4. Embed and index</b><br/>nomic-embed-text vectors → .npy + .json for documents, incidents, complaints · keyword index → BM25"]:::step
-    F["<b>Knowledge base ready</b><br/>data/copilot.db · data/medicines.db · data/index/ (vectors + metadata)"]:::done
-    A --> B --> C --> D --> E --> F
-    classDef src fill:#E2EFDA,stroke:#70AD47,color:#1F3864
-    classDef step fill:#DEEAF6,stroke:#5B9BD5,color:#1F3864
-    classDef done fill:#E2EFDA,stroke:#70AD47,color:#1F3864
-```
+![Building the knowledge base](docs/images/flow-build.svg)
 
 **Every question** goes through five steps:
 
-```mermaid
-flowchart TD
-    A["<b>Engineer asks in plain English</b><br/>e.g. Sachet Packing Machine 4 is overheating and vibrating, please investigate"]:::src
-    B["<b>1. Understand</b><br/>Qwen3-4B picks ONE of 19 tools (JSON schema, about 2 s) · unknown machine → refused · greetings → friendly, fact-free reply"]:::step
-    C["<b>2. Fetch evidence</b><br/>SQL on SQLite: maintenance, sensors, production, incidents · hybrid search: BM25 + vectors merged with RRF · documents: de-duplicate → MiniLM rerank"]:::step
-    D["<b>3. Reason over evidence</b><br/>investigation rules: recurrence, skipped PM, overdue tasks, sensor trends · a cause is listed only if records support it"]:::step
-    E["<b>4. Explain</b><br/>Qwen3-4B writes plain language from the evidence only"]:::step
-    F["<b>5. Verify</b><br/>citations must exist · numbers must appear in the source · root-cause claims removed · unknown record IDs rejected"]:::step
-    G["<b>Answer shown</b><br/>plain words + tables and charts + numbered sources · optional 14-section Word/PDF report for sign-off"]:::done
-    A --> B --> C --> D --> E --> F --> G
-    classDef src fill:#E2EFDA,stroke:#70AD47,color:#1F3864
-    classDef step fill:#DEEAF6,stroke:#5B9BD5,color:#1F3864
-    classDef done fill:#E2EFDA,stroke:#70AD47,color:#1F3864
-```
+![Answering a question](docs/images/flow-answer.svg)
 
 Three examples of this in practice:
 - **Production numbers:** the question becomes a small structured query (period, metric, machine, product, comparison), and **SQL computes every number**. Different units such as sachets and tablets are never added together.
@@ -320,6 +295,7 @@ copilot/chat_history.py  saved conversations (30-day retention)
 data_generation/         synthetic plant, production records, PDF manuals and SOPs
 data/                    copilot.db, medicines.db, csv/, documents/, index/
 scripts/eval_reranker.py before/after measurement of the reranker
+scripts/flows.py         architecture diagrams (docs/images/*.svg + Word boxes)
 tests/                   167 trust tests
 DOCUMENTATION.md / .docx full project documentation
 ```
