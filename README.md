@@ -10,7 +10,7 @@ Ask it things like:
 
 Every number and table comes straight from the plant database. Every procedure comes from the controlled manuals and SOPs, with its source. Describe a machine problem and it builds an **investigation overview**, then a **Word/PDF report** for human review. It never invents data, and it never decides a root cause.
 
-📄 **Project documentation** (business problem, architecture, technology stack, execution, limitations, improvements): [docs/DOCUMENTATION.md](docs/DOCUMENTATION.md) (also available as [docs/DOCUMENTATION.docx](docs/DOCUMENTATION.docx)).
+📄 **Project documentation** (business problem, architecture, technology stack, execution, limitations, improvements): [DOCUMENTATION.md](DOCUMENTATION.md) (also available as [DOCUMENTATION.docx](DOCUMENTATION.docx)).
 
 ### Deployment model (B2B)
 
@@ -255,7 +255,7 @@ All domains are consistent with each other. Incident days lose production time, 
 ```
 app/streamlit_app.py     entry point: sidebar with the two assistants
 app/views/                plant_chat.py (Plant Copilot) and medicines_chat.py (Medicines Inquiry)
-docs/                    DOCUMENTATION.md / .docx: problem, architecture, tech stack, execution, limitations
+DOCUMENTATION.md / .docx  problem, architecture, tech stack, execution, limitations, improvements
 copilot/chat/            agent.py (routing) + tools.py (19 tools -> tables / answers / reports / conversation)
 copilot/chat_history.py  saved conversations (30-day retention)
 copilot/importer.py      CSV import: validate, preview, save, audit log

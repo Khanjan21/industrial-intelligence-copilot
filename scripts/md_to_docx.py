@@ -1,4 +1,4 @@
-"""Convert docs/DOCUMENTATION.md to a formatted Word document.
+"""Convert DOCUMENTATION.md to a formatted Word document.
 
 Run: python -m scripts.md_to_docx [input.md] [output.docx]
 Handles headings, paragraphs, bullet / numbered lists, tables, code blocks, **bold**, *italic* and `code`.
@@ -88,5 +88,5 @@ def convert(md_path: Path, out_path: Path):
 
 
 if __name__ == "__main__":
-    src = Path(sys.argv[1] if len(sys.argv) > 1 else "docs/DOCUMENTATION.md")
+    src = Path(sys.argv[1] if len(sys.argv) > 1 else "DOCUMENTATION.md")
     convert(src, Path(sys.argv[2] if len(sys.argv) > 2 else src.with_suffix(".docx")))
