@@ -118,30 +118,35 @@ A small local model is good at understanding a question, but it cannot be truste
 ## 5. Execution instructions
 
 **Prerequisites:**
-- Windows 10/11, with Python 3.12 and about 4 GB free disk. Linux/macOS also work.
-- An NVIDIA GPU with 4 GB VRAM is recommended; CPU-only works, just slower.
-- Internet is needed **once** for the installs; afterwards everything runs offline.
+- **Python 3.12** and **Ollama** installed (`winget install Ollama.Ollama`).
+- Windows 10/11; macOS/Linux also work with `start.sh`.
+- An NVIDIA GPU with 4 GB is recommended; CPU-only works, just slower. About 4 GB of free disk.
+- Internet is needed **only on the first run**, for the packages and model downloads.
+
+**One-click start:**
 
 ```powershell
-git clone <repository-url> && cd <repository-folder>
-git checkout submission
-python -m venv .venv
-.venv\Scripts\python -m pip install -r requirements.txt
-
-winget install Ollama.Ollama
-ollama pull qwen3:4b
-ollama pull nomic-embed-text
-setx OLLAMA_FLASH_ATTENTION 1
-setx OLLAMA_KV_CACHE_TYPE q8_0              # restart Ollama after setting these
-.venv\Scripts\python -c "from copilot.retrieval import rerank; print(rerank.available())"   # one-time reranker download
-
-.venv\Scripts\streamlit run app/streamlit_app.py      # open http://localhost:8501
-.venv\Scripts\python -m pytest                        # optional: run the 167 tests
+git clone https://github.com/Khanjan21/industrial-intelligence-copilot.git
+cd industrial-intelligence-copilot
+start.bat
 ```
 
-- **Data:** databases, documents and the search index are included in the repository. To regenerate them, run `python -m data_generation.build_dataset`, then `python -m copilot.indexing.build_index`.
+`start.bat` (via `scripts/launch.py`) prepares everything automatically, skipping each step that is already done:
+1. Python environment and packages.
+2. Starts Ollama, with the memory settings for small GPUs.
+3. Downloads `qwen3:4b`, `nomic-embed-text` and the reranker.
+4. Checks the data (included in the repository).
+5. Starts the Streamlit app in the browser at http://localhost:8501.
+
+Later runs start in a few seconds, fully offline.
+
+**Other useful commands:**
+- `python -m pytest`: runs the 167 automated trust tests.
+- `python -m scripts.eval_reranker`: reproduces the search-quality measurement.
+- `python -m data_generation.build_dataset`, then `python -m copilot.indexing.build_index`: regenerates the synthetic plant data and the search index.
 - **Demo:** README section 6 has a 6-minute demo script. Start with *"Which machine needs attention today?"*, investigate Sachet Packing Machine 4, then generate the report.
-- **Reranker measurement:** `python -m scripts.eval_reranker` reproduces the before/after table.
+
+**Why it isn't cloud-hosted:** it's built to run on the customer's own hardware. Hosted platforms such as Streamlit Community Cloud provide no GPU and about 1 GB of RAM, which is not enough for the local models. Cloud hosting would also break the "GMP data never leaves the plant" requirement.
 
 ## 6. Limitations
 

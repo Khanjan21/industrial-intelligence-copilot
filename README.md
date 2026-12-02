@@ -169,38 +169,55 @@ Typical response times:
 
 ## 5. Setup and run
 
-Internet is needed once, for the installs. After that everything runs offline.
-
-Requirements: Windows 10/11 (Linux/macOS also work), Python 3.12, about 4 GB free disk. An NVIDIA GPU with 4 GB is recommended; a CPU-only machine works too, just slower.
+### Quick start (Windows, recommended)
 
 ```powershell
-# 1. Code and Python packages
-git clone <repository-url> && cd <repository-folder>
-git checkout submission
+git clone https://github.com/Khanjan21/industrial-intelligence-copilot.git
+cd industrial-intelligence-copilot
+start.bat
+```
+
+**`start.bat` does everything automatically**, and skips each step that is already done:
+1. Creates the Python environment and installs the packages.
+2. Starts **Ollama** if it isn't running, with the memory settings for small GPUs.
+3. Downloads the AI models (`qwen3:4b`, `nomic-embed-text`) and the reranker if they're missing.
+4. Checks the data. The databases, 25 PDFs and search index are **included in the repository**, so this is normally skipped.
+5. Starts the app and **opens it in your browser** at http://localhost:8501.
+
+The first run needs internet and takes about 10–15 minutes, mostly the 3 GB model download. After that, **everything runs offline** and `start.bat` starts the app in a few seconds. On macOS/Linux, use `./start.sh`.
+
+**Before the first run, install these two things:**
+- **Python 3.12** from https://www.python.org/downloads/ (tick "Add to PATH")
+- **Ollama**: `winget install Ollama.Ollama`, or https://ollama.com
+
+**Hardware:** an NVIDIA GPU with 4 GB is recommended; CPU-only works, just slower. You need about 4 GB of free disk.
+
+### Manual setup (same result, step by step)
+
+```powershell
+git clone https://github.com/Khanjan21/industrial-intelligence-copilot.git
+cd industrial-intelligence-copilot
 python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
-
-# 2. Local models (one-time download)
-winget install Ollama.Ollama
 ollama pull qwen3:4b
 ollama pull nomic-embed-text
 setx OLLAMA_FLASH_ATTENTION 1
 setx OLLAMA_KV_CACHE_TYPE q8_0                            # then restart Ollama
-.venv\Scripts\python -c "from copilot.retrieval import rerank; print(rerank.available())"   # downloads the reranker (129 MB) once
-
-# 3. Run
-.venv\Scripts\streamlit run app/streamlit_app.py          # opens http://localhost:8501
+.venv\Scripts\python -m scripts.launch --check            # checks models, reranker and data
+.venv\Scripts\streamlit run app/streamlit_app.py          # http://localhost:8501
 .venv\Scripts\python -m pytest                            # 167 trust tests (optional)
 ```
 
-**Data is already included** (databases, 25 PDFs and the search index), so the app runs straight after setup. To regenerate everything from scratch, for example with today's date:
-
-```powershell
-.venv\Scripts\python -m data_generation.build_dataset     # copilot.db + medicines.db + 25 PDFs
-.venv\Scripts\python -m copilot.indexing.build_index      # search index
-```
+To **regenerate the data from scratch**, for example with today's date, run `python -m data_generation.build_dataset` and then `python -m copilot.indexing.build_index`.
 
 The dataset is a snapshot with a fixed **"data as of"** date, stored in the database and shown in the sidebar. "Yesterday" and "18 days ago" are relative to that date, so the demo behaves the same whenever you run it.
+
+### Why it isn't deployed to Streamlit Cloud
+
+The app is designed to run **on the customer's own hardware**, and this is deliberate:
+- Hosted platforms like Streamlit Community Cloud give about 1 GB of RAM and no GPU, so the local LLM, embeddings and reranker can't run there.
+- A public cloud demo would also contradict the core requirement that GMP data never leaves the plant.
+- To evaluate the app, clone the repository and run `start.bat`.
 
 ## 6. Demo script (about 6 minutes)
 
@@ -263,6 +280,8 @@ copilot/medicines.py     Medicines Inquiry: catalogue, production vs target, bat
 copilot/services/        production, machine, incident, complaint, cross_domain, doc_qa, investigation, report
 copilot/retrieval/       hybrid search (keywords + vectors) + cross-encoder reranker
 scripts/eval_reranker.py before/after measurement of the reranker
+scripts/launch.py        one-click launcher used by start.bat / start.sh
+start.bat / start.sh     one-click start: environment, Ollama, models, data, app
 copilot/indexing/        PDF/Word/text chunking (tables kept as rows), full index build, live index updates
 data_generation/         synthetic plant, production records, PDF manuals/SOPs (incl. operating instructions)
 data/                    copilot.db, medicines.db, csv/, documents/, index/, reports/
