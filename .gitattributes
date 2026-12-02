@@ -1,0 +1,7 @@
+# Normalise text files, never touch binaries
+* text=auto
+*.pdf  binary
+*.db   binary
+*.npy  binary
+*.docx binary
+*.png  binary

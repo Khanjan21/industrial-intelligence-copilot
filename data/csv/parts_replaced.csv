@@ -1,0 +1,623 @@
+mr_id,part_no,quantity,reason
+MR-00001,JAW-FFS-H,1,Replaced during repair of INC-001
+MR-00002,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00004,FLT-VAC-CPF,1,Replaced during repair of INC-002
+MR-00005,BRG-6205-2RS,1,Replaced during repair of INC-003
+MR-00006,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00007,PLC-IO-16,1,Replaced during repair of INC-004
+MR-00008,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00008,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00009,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00010,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00011,FLT-PRE-G4,1,Replaced during repair of INC-006
+MR-00012,SNS-PROX-M12,1,Replaced during repair of INC-005
+MR-00013,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00013,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00014,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00015,GBX-OIL-320,1,Oil top-up
+MR-00016,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00016,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00018,SNS-PROX-M12,1,Replaced during repair of INC-007
+MR-00019,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00019,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00019,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00020,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00020,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00020,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00021,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00022,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00022,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00022,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00023,BRG-6308-C3,1,Replaced during repair of INC-008
+MR-00024,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00025,MTR-FAN-120,1,Replaced during repair of INC-009
+MR-00026,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00028,BRG-6206-ZZ,1,Replaced during repair of INC-010
+MR-00029,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00029,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00029,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00030,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00031,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00031,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00032,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00033,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00033,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00033,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00034,MTR-AC-2.2KW,1,Replaced during repair of INC-011
+MR-00034,CPL-JAW-L100,1,Replaced during repair of INC-011
+MR-00035,PLC-IO-16,1,Replaced during repair of INC-012
+MR-00036,SNS-PE-REG,1,Replaced during repair of INC-013
+MR-00037,PNCH-UPPER,1,Replaced during repair of INC-014
+MR-00037,PNCH-D-SET,1,Replaced during repair of INC-014
+MR-00038,CPL-JAW-L100,1,Replaced during repair of INC-015
+MR-00039,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00042,PNCH-UPPER,1,Replaced during repair of INC-017
+MR-00043,CYL-PNU-32,1,Replaced during repair of INC-018
+MR-00044,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00044,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00045,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00046,MTR-FAN-120,1,Replaced during repair of INC-019
+MR-00047,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00048,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00048,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00048,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00049,SNS-PE-REG,1,Replaced during repair of INC-020
+MR-00050,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00050,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00051,SNS-PE-REG,1,Replaced during repair of INC-021
+MR-00052,BRG-6205-2RS,1,Replaced during repair of INC-022
+MR-00052,GRS-EP2-FG,1,Replaced during repair of INC-022
+MR-00053,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00054,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00055,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00055,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00056,VLV-SOL-5/2,1,Replaced during repair of INC-023
+MR-00057,TC-K-150,1,Replaced during repair of INC-024
+MR-00058,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00060,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00060,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00060,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00061,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00061,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00062,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00062,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00062,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00063,GRS-EP2-FG,1,Replaced during repair of INC-025
+MR-00064,FLT-PRE-G4,1,Replaced during repair of INC-026
+MR-00065,SNS-PROX-M12,1,Replaced during repair of INC-027
+MR-00067,SNS-PROX-M12,1,Replaced during repair of INC-028
+MR-00068,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00068,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00070,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00071,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00071,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00073,JAW-FFS-H,1,Replaced during repair of INC-029
+MR-00073,JAW-FFS-V,1,Replaced during repair of INC-029
+MR-00074,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00074,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00075,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00075,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00076,VLV-SOL-5/2,1,Replaced during repair of INC-030
+MR-00077,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00078,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00079,SNS-PE-REG,1,Replaced during repair of INC-031
+MR-00080,HTR-FFS-250W,1,Replaced during repair of INC-032
+MR-00081,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00082,GRS-EP2-FG,1,Replaced during repair of INC-033
+MR-00083,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00084,FLT-PRE-G4,1,Replaced during repair of INC-034
+MR-00085,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00085,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00086,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00086,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00087,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00087,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00088,PNCH-UPPER,1,Replaced during repair of INC-035
+MR-00088,PNCH-D-SET,1,Replaced during repair of INC-035
+MR-00090,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00092,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00092,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00093,SNS-PE-REG,1,Replaced during repair of INC-037
+MR-00095,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00096,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00096,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00096,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00097,PNCH-UPPER,1,Replaced during repair of INC-038
+MR-00097,PNCH-D-SET,1,Replaced during repair of INC-038
+MR-00098,MTR-FAN-120,1,Replaced during repair of INC-039
+MR-00099,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00099,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00100,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00100,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00101,JAW-FFS-H,1,Replaced during repair of INC-040
+MR-00101,JAW-FFS-V,1,Replaced during repair of INC-040
+MR-00102,MTR-FAN-120,1,Replaced during repair of INC-041
+MR-00103,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00104,GBX-OIL-320,1,Oil top-up
+MR-00104,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00105,SNS-PROX-M12,1,Replaced during repair of INC-042
+MR-00106,MTR-FAN-120,1,Replaced during repair of INC-043
+MR-00109,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00109,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00109,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00110,MTR-AC-2.2KW,1,Replaced during repair of INC-044
+MR-00111,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00112,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00112,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00113,BRG-6205-2RS,1,Replaced during repair of INC-045
+MR-00114,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00114,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00114,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00116,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00116,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00117,SNS-PROX-M12,1,Replaced during repair of INC-046
+MR-00119,HTR-BLS-1KW,1,Replaced during repair of INC-047
+MR-00120,CPL-JAW-L100,1,Replaced during repair of INC-048
+MR-00121,GRS-EP2-FG,1,Replaced during repair of INC-049
+MR-00122,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00122,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00124,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00125,SNS-PROX-M12,1,Replaced during repair of INC-051
+MR-00126,PLC-IO-16,1,Replaced during repair of INC-052
+MR-00127,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00127,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00128,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00128,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00128,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00129,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00131,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00131,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00132,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00133,PNCH-UPPER,1,Replaced during repair of INC-053
+MR-00134,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00134,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00135,MTR-FAN-120,1,Replaced during repair of INC-054
+MR-00136,TC-K-150,1,Replaced during repair of INC-055
+MR-00137,SNS-PE-REG,1,Replaced during repair of INC-056
+MR-00138,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00139,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00139,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00141,GBX-OIL-320,1,Oil top-up
+MR-00142,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00144,CPL-JAW-L100,1,Replaced during repair of INC-057
+MR-00145,BRG-6308-C3,1,Replaced during repair of INC-059
+MR-00146,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00146,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00147,SNS-PE-REG,1,Replaced during repair of INC-058
+MR-00148,JAW-FFS-H,1,Replaced during repair of INC-060
+MR-00149,MTR-FAN-120,1,Replaced during repair of INC-063
+MR-00151,TC-K-150,1,Replaced during repair of INC-062
+MR-00152,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00153,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00154,HTR-BLS-1KW,1,Replaced during repair of INC-064
+MR-00155,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00155,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00156,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00156,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00157,JAW-FFS-H,1,Replaced during repair of INC-065
+MR-00158,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00162,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00162,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00163,SNS-PROX-M12,1,Replaced during repair of INC-067
+MR-00164,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00165,CPL-JAW-L100,1,Replaced during repair of INC-068
+MR-00166,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00166,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00167,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00167,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00168,BRG-6205-2RS,1,Replaced during repair of INC-069
+MR-00170,BRUSH-FEED-BLS,1,Replaced during repair of INC-070
+MR-00171,BRG-6205-2RS,1,Replaced during repair of INC-071
+MR-00171,GRS-EP2-FG,1,Replaced during repair of INC-071
+MR-00172,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00172,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00173,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00173,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00173,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00174,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00175,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00175,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00176,BRG-6205-2RS,1,Replaced during repair of INC-072
+MR-00177,SNS-PE-REG,1,Replaced during repair of INC-073
+MR-00178,PLC-IO-16,1,Replaced during repair of INC-074
+MR-00179,GBX-SEAL-KIT,1,Replaced during repair of INC-076
+MR-00180,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00181,SNS-PE-REG,1,Replaced during repair of INC-075
+MR-00182,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00182,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00182,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00183,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00183,BLT-HTD-8M,1,Belt wear observed - replaced proactively
+MR-00184,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00185,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00185,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00188,SNS-PE-REG,1,Replaced during repair of INC-077
+MR-00189,GRS-EP2-FG,1,Replaced during repair of INC-078
+MR-00190,MTR-FAN-120,1,Replaced during repair of INC-079
+MR-00191,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00191,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00192,BLT-HTD-8M,1,Replaced during repair of INC-080
+MR-00193,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00194,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00195,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00195,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00195,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00196,BLT-HTD-8M,1,Replaced during repair of INC-081
+MR-00197,JAW-FFS-H,1,Replaced during repair of INC-082
+MR-00200,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00200,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00201,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00201,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00202,CYL-PNU-32,1,Replaced during repair of INC-083
+MR-00202,FRL-UNIT-1/2,1,Replaced during repair of INC-083
+MR-00203,JAW-FFS-H,1,Replaced during repair of INC-084
+MR-00203,PTFE-TAPE-25,1,Replaced during repair of INC-084
+MR-00204,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00204,BLT-HTD-8M,1,Belt wear observed - replaced proactively
+MR-00205,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00206,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00206,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00207,GBX-OIL-320,1,Oil top-up
+MR-00207,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00208,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00208,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00210,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00210,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00211,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00211,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00212,GRS-EP2-FG,1,Replaced during repair of INC-085
+MR-00213,BLT-HTD-8M,1,Replaced during repair of INC-086
+MR-00214,BRG-6205-2RS,1,Replaced during repair of INC-087
+MR-00214,CPL-JAW-L100,1,Replaced during repair of INC-087
+MR-00214,GRS-EP2-FG,1,Replaced during repair of INC-087
+MR-00215,CYL-PNU-32,1,Replaced during repair of INC-088
+MR-00216,GBX-SEAL-KIT,1,Replaced during repair of INC-089
+MR-00217,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00217,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00218,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00219,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00219,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00219,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00220,PNCH-UPPER,1,Replaced during repair of INC-090
+MR-00221,GBX-OIL-320,1,Oil top-up
+MR-00222,SNS-PROX-M12,1,Replaced during repair of INC-092
+MR-00223,CYL-PNU-32,1,Replaced during repair of INC-091
+MR-00224,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00225,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00225,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00226,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00226,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00227,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00228,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00228,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00228,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00229,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00231,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00231,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00232,BRG-6205-2RS,1,Replaced during repair of INC-094
+MR-00232,GRS-EP2-FG,1,Replaced during repair of INC-094
+MR-00233,GBX-OIL-320,1,Oil top-up
+MR-00233,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00235,CYL-PNU-32,1,Replaced during repair of INC-095
+MR-00235,FRL-UNIT-1/2,1,Replaced during repair of INC-095
+MR-00236,SNS-PE-REG,1,Replaced during repair of INC-096
+MR-00238,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00238,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00239,BRG-6206-ZZ,2,Replaced during repair of INC-097
+MR-00239,GRS-EP2-FG,1,Replaced during repair of INC-097
+MR-00240,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00240,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00242,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00243,BRG-6205-2RS,1,Replaced during repair of INC-098
+MR-00245,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00245,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00246,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00247,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00247,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00248,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00248,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00249,VFD-2.2KW,1,Replaced during repair of INC-099
+MR-00250,SNS-PROX-M12,1,Replaced during repair of INC-100
+MR-00251,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00251,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00251,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00252,BRG-6205-2RS,2,Replaced during repair of INC-101
+MR-00253,SNS-PROX-M12,1,Replaced during repair of INC-102
+MR-00254,PNCH-UPPER,1,Replaced during repair of INC-103
+MR-00255,BRUSH-FEED-BLS,1,Replaced during repair of INC-105
+MR-00256,GRS-EP2-FG,1,Replaced during repair of INC-104
+MR-00256,BRG-6205-2RS,1,Replaced during repair of INC-104
+MR-00257,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00259,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00259,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00260,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00261,GRS-EP2-FG,1,Replaced during repair of INC-107
+MR-00262,MTR-FAN-120,1,Replaced during repair of INC-108
+MR-00263,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00265,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00265,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00265,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00266,BRG-6308-C3,1,Replaced during repair of INC-109
+MR-00266,BRG-NU210,1,Replaced during repair of INC-109
+MR-00267,JAW-FFS-H,1,Replaced during repair of INC-110
+MR-00268,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00268,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00268,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00269,PLC-IO-16,1,Replaced during repair of INC-111
+MR-00271,BRG-6308-C3,1,Replaced during repair of INC-113
+MR-00272,MTR-AC-2.2KW,1,Replaced during repair of INC-114
+MR-00272,CPL-JAW-L100,1,Replaced during repair of INC-114
+MR-00273,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00274,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00274,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00275,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00278,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00278,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00278,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00279,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00280,BRG-6308-C3,2,Replaced during repair of INC-116
+MR-00280,GRS-EP2-FG,1,Replaced during repair of INC-116
+MR-00281,GBX-SEAL-KIT,1,Replaced during repair of INC-115
+MR-00282,BRG-6205-2RS,1,Replaced during repair of INC-117
+MR-00282,GRS-EP2-FG,1,Replaced during repair of INC-117
+MR-00283,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00283,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00283,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00285,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00286,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00286,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00286,BLT-HTD-8M,1,Belt wear observed - replaced proactively
+MR-00289,PNCH-UPPER,1,Replaced during repair of INC-121
+MR-00289,PNCH-D-SET,1,Replaced during repair of INC-121
+MR-00290,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00290,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00292,BRG-6205-2RS,1,Replaced during repair of INC-124
+MR-00293,MTR-AC-2.2KW,1,Replaced during repair of INC-123
+MR-00294,HTR-FFS-250W,1,Replaced during repair of INC-125
+MR-00296,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00296,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00297,BRG-6308-C3,1,Replaced during repair of INC-126
+MR-00297,GRS-EP2-FG,1,Replaced during repair of INC-126
+MR-00298,GBX-OIL-320,1,Oil top-up
+MR-00298,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00299,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00299,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00301,BRG-6308-C3,2,Replaced during repair of INC-128
+MR-00302,JAW-FFS-H,1,Replaced during repair of INC-127
+MR-00303,FLT-VAC-CPF,1,Replaced during repair of INC-130
+MR-00306,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00306,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00307,PNCH-UPPER,1,Replaced during repair of INC-131
+MR-00308,HTR-BLS-1KW,1,Replaced during repair of INC-132
+MR-00309,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00310,BRG-6308-C3,2,Replaced during repair of INC-134
+MR-00310,GRS-EP2-FG,1,Replaced during repair of INC-134
+MR-00311,PLC-IO-16,1,Replaced during repair of INC-133
+MR-00312,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00313,PLC-IO-16,1,Replaced during repair of INC-135
+MR-00314,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00314,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00316,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00316,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00317,TC-K-150,1,Replaced during repair of INC-136
+MR-00318,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00319,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00319,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00320,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00321,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00322,BRG-6205-2RS,2,Replaced during repair of INC-137
+MR-00324,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00324,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00324,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00325,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00326,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00326,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00328,BLT-HTD-8M,1,Replaced during repair of INC-139
+MR-00329,HTR-BLS-1KW,1,Replaced during repair of INC-140
+MR-00330,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00331,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00331,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00332,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00332,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00332,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00333,BRG-6206-ZZ,1,Replaced during repair of INC-141
+MR-00334,TC-K-150,1,Replaced during repair of INC-142
+MR-00335,BRG-6205-2RS,1,Replaced during repair of INC-143
+MR-00335,GRS-EP2-FG,1,Replaced during repair of INC-143
+MR-00336,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00337,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00337,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00338,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00338,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00340,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00340,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00341,BLT-HTD-8M,1,Replaced during repair of INC-144
+MR-00342,FLT-VAC-CPF,1,Replaced during repair of INC-145
+MR-00343,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00346,CYL-PNU-32,1,Replaced during repair of INC-146
+MR-00347,VFD-2.2KW,1,Replaced during repair of INC-148
+MR-00348,JAW-FFS-H,1,Replaced during repair of INC-147
+MR-00348,PTFE-TAPE-25,1,Replaced during repair of INC-147
+MR-00349,PLC-IO-16,1,Replaced during repair of INC-149
+MR-00351,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00351,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00352,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00353,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00353,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00354,BRG-6205-2RS,1,Replaced during repair of INC-150
+MR-00354,GRS-EP2-FG,1,Replaced during repair of INC-150
+MR-00355,TC-K-150,1,Replaced during repair of INC-151
+MR-00356,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00356,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00357,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00358,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00359,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00360,SNS-PE-REG,1,Replaced during repair of INC-152
+MR-00361,FLT-VAC-CPF,1,Replaced during repair of INC-153
+MR-00362,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00362,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00363,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00363,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00364,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00364,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00364,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00366,SNS-PROX-M12,1,Replaced during repair of INC-154
+MR-00367,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00368,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00369,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00369,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00370,BRG-6205-2RS,1,Replaced during repair of INC-155
+MR-00371,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00372,GBX-SEAL-KIT,1,Replaced during repair of INC-156
+MR-00373,PLC-IO-16,1,Replaced during repair of INC-157
+MR-00374,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00374,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00375,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00375,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00377,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00378,MTR-FAN-120,1,Replaced during repair of INC-158
+MR-00379,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00380,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00381,SNS-PE-REG,1,Replaced during repair of INC-159
+MR-00382,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00382,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00382,BLT-HTD-8M,1,Belt wear observed - replaced proactively
+MR-00383,GBX-SEAL-KIT,1,Replaced during repair of INC-161
+MR-00384,SNS-PE-REG,1,Replaced during repair of INC-160
+MR-00385,BRG-6205-2RS,1,Replaced during repair of INC-162
+MR-00386,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00386,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00387,BRG-6205-2RS,1,Replaced during repair of INC-163
+MR-00387,GRS-EP2-FG,1,Replaced during repair of INC-163
+MR-00388,MTR-FAN-120,1,Replaced during repair of INC-164
+MR-00389,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00389,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00389,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00390,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00390,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00390,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00391,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00393,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00394,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00394,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00395,CPL-JAW-L100,1,Replaced during repair of INC-165
+MR-00396,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00397,SNS-PE-REG,1,Replaced during repair of INC-166
+MR-00399,VFD-2.2KW,1,Replaced during repair of INC-168
+MR-00400,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00401,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00401,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00402,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00403,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00403,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00403,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00404,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00405,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00406,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00406,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00406,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00407,SNS-PE-REG,1,Replaced during repair of INC-169
+MR-00408,BRG-6205-2RS,2,Replaced during repair of INC-170
+MR-00408,GRS-EP2-FG,1,Replaced during repair of INC-170
+MR-00409,FLT-PRE-G4,1,Replaced during repair of INC-171
+MR-00410,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00411,BRG-6205-2RS,1,Replaced during repair of INC-172
+MR-00411,GRS-EP2-FG,1,Replaced during repair of INC-172
+MR-00412,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00412,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00412,BLT-HTD-8M,1,Belt wear observed - replaced proactively
+MR-00413,BRG-6205-2RS,2,Replaced during repair of INC-173
+MR-00413,GRS-EP2-FG,1,Replaced during repair of INC-173
+MR-00415,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00415,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00415,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00416,SNS-PROX-M12,1,Replaced during repair of INC-174
+MR-00417,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00417,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00419,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00420,SNS-PROX-M12,1,Replaced during repair of INC-175
+MR-00422,PNCH-UPPER,1,Replaced during repair of INC-176
+MR-00422,PNCH-D-SET,1,Replaced during repair of INC-176
+MR-00424,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00424,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00425,PNCH-UPPER,1,Replaced during repair of INC-178
+MR-00425,PNCH-D-SET,1,Replaced during repair of INC-178
+MR-00426,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00427,PLC-IO-16,1,Replaced during repair of INC-179
+MR-00428,JAW-FFS-H,1,Replaced during repair of INC-180
+MR-00429,GBX-SEAL-KIT,1,Replaced during repair of INC-181
+MR-00429,GBX-OIL-320,1,Replaced during repair of INC-181
+MR-00430,SNS-PROX-M12,1,Replaced during repair of INC-182
+MR-00431,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00431,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00431,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00433,BRG-6205-2RS,1,Replaced during repair of INC-183
+MR-00433,GRS-EP2-FG,1,Replaced during repair of INC-183
+MR-00434,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00435,SNS-PE-REG,1,Replaced during repair of INC-184
+MR-00436,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00437,PNCH-UPPER,1,Replaced during repair of INC-185
+MR-00438,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00439,JAW-FFS-H,1,Replaced during repair of INC-186
+MR-00440,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00441,GRS-EP2-FG,1,Replaced during repair of INC-187
+MR-00442,PNCH-UPPER,1,Replaced during repair of INC-188
+MR-00443,BRG-6205-2RS,1,Replaced during repair of INC-189
+MR-00443,GRS-EP2-FG,1,Replaced during repair of INC-189
+MR-00444,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00445,SNS-PE-REG,1,Replaced during repair of INC-190
+MR-00446,VLV-SOL-5/2,1,Replaced during repair of INC-191
+MR-00447,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00447,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00448,FLT-PRE-G4,1,Replaced during repair of INC-192
+MR-00449,MTR-FAN-120,1,Replaced during repair of INC-193
+MR-00451,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00454,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00455,BRG-6308-C3,1,Replaced during repair of INC-194
+MR-00456,PNCH-UPPER,1,Replaced during repair of INC-195
+MR-00456,PNCH-D-SET,1,Replaced during repair of INC-195
+MR-00457,SNS-PE-REG,1,Replaced during repair of INC-196
+MR-00458,VLV-SOL-5/2,1,Replaced during repair of INC-197
+MR-00459,SNS-PROX-M12,1,Replaced during repair of INC-198
+MR-00460,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00460,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00462,PLC-IO-16,1,Replaced during repair of INC-199
+MR-00463,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00463,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00464,BLT-HTD-8M,1,Replaced during repair of INC-200
+MR-00465,TC-K-150,1,Replaced during repair of INC-201
+MR-00466,BRG-6205-2RS,1,Replaced during repair of INC-202
+MR-00466,GRS-EP2-FG,1,Replaced during repair of INC-202
+MR-00467,GBX-SEAL-KIT,1,Replaced during repair of INC-203
+MR-00468,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00468,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00469,GBX-OIL-320,1,Oil top-up
+MR-00469,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00470,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00470,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00471,FLT-PRE-G4,1,Filter replaced - scheduled
+MR-00473,MTR-AC-2.2KW,1,Replaced during repair of INC-204
+MR-00474,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00475,JAW-FFS-H,1,Replaced during repair of INC-206
+MR-00475,PTFE-TAPE-25,1,Replaced during repair of INC-206
+MR-00478,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00478,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00478,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00479,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00479,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00482,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00483,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00484,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00484,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00485,HTR-BLS-1KW,1,Replaced during repair of INC-208
+MR-00486,GBX-SEAL-KIT,1,Replaced during repair of INC-209
+MR-00487,FLT-VAC-CPF,1,Filter replaced - scheduled
+MR-00487,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00488,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00488,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00488,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00489,PTFE-TAPE-25,1,PTFE tape worn - replaced during PM
+MR-00489,GRS-EP2-FG,2,Consumable - scheduled lubrication
+MR-00489,GRS-EP2-FG,1,Consumable - scheduled lubrication
+MR-00490,GBX-OIL-320,1,Oil top-up
+MR-00490,GRS-EP2-FG,1,Consumable - scheduled lubrication

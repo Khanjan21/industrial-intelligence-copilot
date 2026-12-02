@@ -1,0 +1,28 @@
+# Industrial Intelligence Copilot - Python dependencies (Python 3.12)
+# Install once (internet needed), then everything runs offline.
+
+# App
+streamlit>=1.40          # UI (bundles altair for charts)
+
+# Data generation & documents
+pandas>=2.2
+reportlab>=4.2           # PDF manuals/SOPs and PDF report export
+pypdf>=5.0
+python-docx>=1.1         # Word report export
+
+# Indexing & retrieval
+pdfplumber>=0.11         # layout/table-aware PDF parsing
+numpy>=2.0
+rank-bm25>=0.2.2
+fastembed>=0.4         # cross-encoder reranker (ONNX, CPU, no PyTorch)
+requests>=2.31           # talks to the local Ollama server
+
+# Tests
+pytest>=8.0
+
+# Local models are served by Ollama (https://ollama.com), not pip:
+#   ollama pull qwen3:4b
+#   ollama pull nomic-embed-text
+# Recommended for 4 GB GPUs (user environment variables):
+#   OLLAMA_FLASH_ATTENTION=1
+#   OLLAMA_KV_CACHE_TYPE=q8_0

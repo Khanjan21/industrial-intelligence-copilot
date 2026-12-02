@@ -1,0 +1,1984 @@
+activity_id,mr_id,activity,result
+1,MR-00001,Inspection and fault diagnosis,Jaw parallelism out of tolerance; jaw spring tension uneven.
+2,MR-00001,Realigned sealing jaws and adjusted jaw pressure as per manual,Completed
+3,MR-00001,Trial run and handover to production,Machine run for 30 min; parameters within limits
+4,MR-00002,Forming and sealing station inspection,Adjusted to specification
+5,MR-00002,Bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+6,MR-00003,Dosing disc and tamping pin inspection,Checked - OK
+7,MR-00004,Inspection and fault diagnosis,Filter torn.
+8,MR-00004,Replaced filter,Completed
+9,MR-00004,Trial run and handover to production,Machine run for 30 min; parameters within limits
+10,MR-00005,Inspection and fault diagnosis,Bearing running hot; grease contaminated with fine metal particles.
+11,MR-00005,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+12,MR-00005,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+13,MR-00005,Trial run and handover to production,Machine run for 30 min; parameters within limits
+14,MR-00006,Cooler cleaning and condensate drain check,Cleaned
+15,MR-00006,Motor bearing greasing,Performed as per lubrication chart
+16,MR-00007,Inspection and fault diagnosis,PLC input module failed.
+17,MR-00007,Secured communication cable,Completed
+18,MR-00007,Replaced PLC input module,Completed
+19,MR-00007,Trial run and handover to production,Machine run for 30 min; parameters within limits
+20,MR-00008,Sealing jaw inspection and cleaning,Cleaned
+21,MR-00008,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+22,MR-00008,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+23,MR-00008,Vibration level review at main drive,Vibration 2.5 mm/s - within acceptable limit
+24,MR-00008,Drive belt tension and wear check,Checked - OK
+25,MR-00008,Heater and thermocouple calibration,Calibrated - within tolerance
+26,MR-00009,Sealing jaw inspection and cleaning,Cleaned
+27,MR-00009,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+28,MR-00009,Vibration level review at main drive,Vibration 2.0 mm/s - within acceptable limit
+29,MR-00009,Heater and thermocouple calibration,Calibrated - within tolerance
+30,MR-00010,Punch and die inspection,Checked - OK
+31,MR-00010,Turret and cam track lubrication,"Performed; old grease purged, slight discoloration noted"
+32,MR-00010,Bearing inspection,Checked - OK
+33,MR-00010,Vibration level review,Vibration 3.5 mm/s - within acceptable limit
+34,MR-00011,Inspection and fault diagnosis,Filter torn.
+35,MR-00011,Replaced filter,Completed
+36,MR-00011,Trial run and handover to production,Machine run for 30 min; parameters within limits
+37,MR-00012,Inspection and fault diagnosis,Sensor failed - no output.
+38,MR-00012,Realigned and secured sensor,Completed
+39,MR-00012,Trial run and handover to production,Machine run for 30 min; parameters within limits
+40,MR-00013,Sealing jaw inspection and cleaning,Cleaned
+41,MR-00013,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+42,MR-00013,Lubrication of cam followers and guide rods,"Performed; old grease purged, slight discoloration noted"
+43,MR-00013,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+44,MR-00013,Pneumatic system leak check and FRL service,Checked - OK
+45,MR-00013,Drive belt tension and wear check,Minor wear observed - monitor
+46,MR-00013,Film registration sensor verification,Checked - OK
+47,MR-00014,Dosing disc and tamping pin inspection,Checked - OK
+48,MR-00014,Vacuum system and filter check,Minor wear observed - monitor
+49,MR-00014,Indexing gearbox lubrication,Performed as per lubrication chart
+50,MR-00014,Bearing inspection,Minor wear observed - monitor
+51,MR-00015,Forming and sealing station inspection,Checked - OK
+52,MR-00015,Sealing roller temperature verification,Checked - OK
+53,MR-00015,Indexing gearbox oil level check,Performed as per lubrication chart
+54,MR-00015,Feeder track and brush inspection,Checked - OK
+55,MR-00016,Carton magazine and pick-up suction check,Checked - OK
+56,MR-00016,Chain and sprocket lubrication,Performed as per lubrication chart
+57,MR-00016,Leaflet feeder inspection,Minor wear observed - monitor
+58,MR-00016,Bearing inspection and lubrication,Performed as per lubrication chart
+59,MR-00017,Air intake filter inspection,Checked - OK
+60,MR-00017,Cooler cleaning and condensate drain check,Cleaned
+61,MR-00017,Vibration level review,Vibration 3.1 mm/s - within acceptable limit
+62,MR-00018,Inspection and fault diagnosis,Feed track guide out of adjustment.
+63,MR-00018,Replaced feeder brushes and cleaned feed track,Completed
+64,MR-00018,Trial run and handover to production,Machine run for 30 min; parameters within limits
+65,MR-00019,Sealing jaw inspection and cleaning,Cleaned
+66,MR-00019,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+67,MR-00019,Lubrication of cam followers and guide rods,"Performed; old grease purged, slight discoloration noted"
+68,MR-00019,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+69,MR-00019,Pneumatic system leak check and FRL service,Minor wear observed - monitor
+70,MR-00019,Film registration sensor verification,Checked - OK
+71,MR-00020,Sealing jaw inspection and cleaning,Cleaned
+72,MR-00020,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+73,MR-00020,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+74,MR-00020,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+75,MR-00020,Pneumatic system leak check and FRL service,Minor wear observed - monitor
+76,MR-00020,Drive belt tension and wear check,Checked - OK
+77,MR-00021,Punch and die inspection,Checked - OK
+78,MR-00021,Turret and cam track lubrication,Performed as per lubrication chart
+79,MR-00021,Main motor and drive belt inspection,Checked - OK
+80,MR-00021,Force transducer calibration,Calibrated - within tolerance
+81,MR-00022,Sealing jaw inspection and cleaning,Cleaned
+82,MR-00022,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+83,MR-00022,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+84,MR-00022,Vibration level review at main drive,Vibration 2.5 mm/s - within acceptable limit
+85,MR-00023,Inspection and fault diagnosis,Excessive radial play detected on drive end bearing. Cage damage visible.
+86,MR-00023,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+87,MR-00023,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+88,MR-00023,Trial run and handover to production,Machine run for 30 min; parameters within limits
+89,MR-00024,Dosing disc and tamping pin inspection,Checked - OK
+90,MR-00024,Vacuum system and filter check,Checked - OK
+91,MR-00025,Inspection and fault diagnosis,Cooling water flow low due to choked strainer.
+92,MR-00025,Cleaned cooling water strainer and verified flow,Completed
+93,MR-00025,Trial run and handover to production,Machine run for 30 min; parameters within limits
+94,MR-00026,Forming and sealing station inspection,Checked - OK
+95,MR-00026,Sealing roller temperature verification,Checked - OK
+96,MR-00026,Indexing gearbox oil level check,Performed as per lubrication chart
+97,MR-00026,Bearing inspection and lubrication,Performed as per lubrication chart
+98,MR-00026,Feeder track and brush inspection,Checked - OK
+99,MR-00027,Air intake filter inspection,Checked - OK
+100,MR-00027,Cooler cleaning and condensate drain check,Cleaned
+101,MR-00028,Inspection and fault diagnosis,Bearing running hot; grease contaminated with fine metal particles.
+102,MR-00028,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+103,MR-00028,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+104,MR-00028,Trial run and handover to production,Machine run for 30 min; parameters within limits
+105,MR-00029,Sealing jaw inspection and cleaning,Cleaned
+106,MR-00029,Main drive bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+107,MR-00029,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+108,MR-00029,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+109,MR-00029,Film registration sensor verification,Minor wear observed - monitor
+110,MR-00030,Punch and die inspection,Adjusted to specification
+111,MR-00030,Turret and cam track lubrication,Performed as per lubrication chart
+112,MR-00030,Bearing inspection,Minor wear observed - monitor
+113,MR-00031,Sealing jaw inspection and cleaning,Cleaned
+114,MR-00031,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+115,MR-00031,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+116,MR-00031,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+117,MR-00031,Drive belt tension and wear check,Checked - OK
+118,MR-00032,Carton magazine and pick-up suction check,Checked - OK
+119,MR-00032,Chain and sprocket lubrication,Performed as per lubrication chart
+120,MR-00032,Leaflet feeder inspection,Checked - OK
+121,MR-00032,Sensor and reject mechanism verification,Adjusted to specification
+122,MR-00033,Sealing jaw inspection and cleaning,Cleaned
+123,MR-00033,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+124,MR-00033,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+125,MR-00033,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+126,MR-00033,Pneumatic system leak check and FRL service,Checked - OK
+127,MR-00033,Drive belt tension and wear check,Checked - OK
+128,MR-00033,Heater and thermocouple calibration,Calibrated - within tolerance
+129,MR-00034,Inspection and fault diagnosis,Motor cooling fan cover clogged with dust.
+130,MR-00034,Freed mechanical binding and lubricated drive train,Completed
+131,MR-00034,Rewound / replaced motor,Completed
+132,MR-00034,Trial run and handover to production,Machine run for 30 min; parameters within limits
+133,MR-00035,Inspection and fault diagnosis,Power supply fluctuation.
+134,MR-00035,Secured communication cable,Completed
+135,MR-00035,Replaced PLC input module,Completed
+136,MR-00035,Trial run and handover to production,Machine run for 30 min; parameters within limits
+137,MR-00036,Inspection and fault diagnosis,Registration sensor lens dirty; sensitivity drifted.
+138,MR-00036,Cleaned and re-taught registration sensor,Completed
+139,MR-00036,Replaced unwind brake pad and adjusted dancer tension,Completed
+140,MR-00036,Trial run and handover to production,Machine run for 30 min; parameters within limits
+141,MR-00037,Inspection and fault diagnosis,Punch length variation found.
+142,MR-00037,Replaced worn punches and polished tooling,Completed
+143,MR-00037,Trial run and handover to production,Machine run for 30 min; parameters within limits
+144,MR-00038,Inspection and fault diagnosis,Shaft misalignment 0.3 mm measured with laser tool.
+145,MR-00038,Laser-aligned shafts and replaced coupling spider,Completed
+146,MR-00038,Trial run and handover to production,Machine run for 30 min; parameters within limits
+147,MR-00039,Dosing disc and tamping pin inspection,Checked - OK
+148,MR-00039,Vacuum system and filter check,Checked - OK
+149,MR-00039,Indexing gearbox lubrication,Performed as per lubrication chart
+150,MR-00040,Forming and sealing station inspection,Checked - OK
+151,MR-00040,Sealing roller temperature verification,Checked - OK
+152,MR-00040,Indexing gearbox oil level check,Performed as per lubrication chart
+153,MR-00040,Feeder track and brush inspection,Checked - OK
+154,MR-00040,Vibration level review,Vibration 2.0 mm/s - within acceptable limit
+155,MR-00040,Heater and thermocouple calibration,Calibrated - within tolerance
+156,MR-00041,Inspection and fault diagnosis,Recipe parameters manually overridden.
+157,MR-00041,Reset parameters as per approved recipe,Completed
+158,MR-00041,Trial run and handover to production,Machine run for 30 min; parameters within limits
+159,MR-00042,Inspection and fault diagnosis,Punch length variation found.
+160,MR-00042,Replaced worn punches and polished tooling,Completed
+161,MR-00042,Trial run and handover to production,Machine run for 30 min; parameters within limits
+162,MR-00043,Inspection and fault diagnosis,Solenoid valve sticking intermittently.
+163,MR-00043,Replaced solenoid valve,Completed
+164,MR-00043,Replaced leaking fittings and pneumatic tubing,Completed
+165,MR-00043,Trial run and handover to production,Machine run for 30 min; parameters within limits
+166,MR-00044,Sealing jaw inspection and cleaning,Cleaned
+167,MR-00044,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+168,MR-00044,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+169,MR-00044,Vibration level review at main drive,Vibration 2.2 mm/s - within acceptable limit
+170,MR-00044,Pneumatic system leak check and FRL service,Checked - OK
+171,MR-00044,Drive belt tension and wear check,Checked - OK
+172,MR-00044,Heater and thermocouple calibration,Calibrated - within tolerance
+173,MR-00045,Air intake filter inspection,Checked - OK
+174,MR-00045,Cooler cleaning and condensate drain check,Cleaned; minor residue build-up removed
+175,MR-00045,Motor bearing greasing,Performed as per lubrication chart
+176,MR-00046,Inspection and fault diagnosis,Cooling water flow low due to choked strainer.
+177,MR-00046,Replaced cooling fan and cleaned filter mat,Completed
+178,MR-00046,Cleaned cooling water strainer and verified flow,Completed
+179,MR-00046,Trial run and handover to production,Machine run for 30 min; parameters within limits
+180,MR-00047,Punch and die inspection,Checked - OK
+181,MR-00047,Turret and cam track lubrication,"Performed; old grease purged, slight discoloration noted"
+182,MR-00047,Main motor and drive belt inspection,Checked - OK
+183,MR-00047,Vibration level review,Vibration 3.1 mm/s - within acceptable limit
+184,MR-00048,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+185,MR-00048,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+186,MR-00048,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+187,MR-00048,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+188,MR-00048,Pneumatic system leak check and FRL service,Checked - OK
+189,MR-00048,Heater and thermocouple calibration,Calibrated - within tolerance
+190,MR-00049,Inspection and fault diagnosis,Sensor cable damaged.
+191,MR-00049,Realigned and secured sensor,Completed
+192,MR-00049,Trial run and handover to production,Machine run for 30 min; parameters within limits
+193,MR-00050,Sealing jaw inspection and cleaning,Cleaned
+194,MR-00050,Main drive bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+195,MR-00050,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+196,MR-00050,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+197,MR-00050,Film registration sensor verification,Adjusted to specification
+198,MR-00051,Inspection and fault diagnosis,Sensor cable damaged.
+199,MR-00051,Realigned and secured sensor,Completed
+200,MR-00051,Replaced faulty sensor,Completed
+201,MR-00051,Trial run and handover to production,Machine run for 30 min; parameters within limits
+202,MR-00052,Inspection and fault diagnosis,Bearing running hot; grease contaminated with fine metal particles.
+203,MR-00052,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+204,MR-00052,Trial run and handover to production,Machine run for 30 min; parameters within limits
+205,MR-00053,Dosing disc and tamping pin inspection,Checked - OK
+206,MR-00053,Vacuum system and filter check,Adjusted to specification
+207,MR-00053,Bearing inspection,Checked - OK
+208,MR-00054,Forming and sealing station inspection,Checked - OK
+209,MR-00054,Sealing roller temperature verification,Checked - OK
+210,MR-00054,Indexing gearbox oil level check,Performed as per lubrication chart
+211,MR-00054,Bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+212,MR-00054,Feeder track and brush inspection,Checked - OK
+213,MR-00055,Carton magazine and pick-up suction check,Minor wear observed - monitor
+214,MR-00055,Chain and sprocket lubrication,Performed as per lubrication chart
+215,MR-00055,Leaflet feeder inspection,Checked - OK
+216,MR-00055,Bearing inspection and lubrication,Performed as per lubrication chart
+217,MR-00056,Inspection and fault diagnosis,Air leak at push-fit connector of jaw cylinder.
+218,MR-00056,Replaced leaking fittings and pneumatic tubing,Completed
+219,MR-00056,Replaced solenoid valve,Completed
+220,MR-00056,Trial run and handover to production,Machine run for 30 min; parameters within limits
+221,MR-00057,Inspection and fault diagnosis,Thermocouple reading 9 C lower than calibrated reference probe.
+222,MR-00057,Replaced thermocouple and recalibrated temperature controller loop,Completed
+223,MR-00057,Rerouted thermocouple cable with flexible protective sleeve,Completed
+224,MR-00057,Trial run and handover to production,Machine run for 30 min; parameters within limits
+225,MR-00058,Punch and die inspection,Checked - OK
+226,MR-00058,Turret and cam track lubrication,Performed as per lubrication chart
+227,MR-00058,Bearing inspection,Checked - OK
+228,MR-00058,Force transducer calibration,As-found deviation 6 units; adjusted and recalibrated
+229,MR-00059,Air intake filter inspection,Minor wear observed - monitor
+230,MR-00059,Cooler cleaning and condensate drain check,Cleaned
+231,MR-00059,Vibration level review,Vibration 3.3 mm/s - within acceptable limit
+232,MR-00060,Sealing jaw inspection and cleaning,Cleaned
+233,MR-00060,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+234,MR-00060,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+235,MR-00060,Vibration level review at main drive,Vibration 2.3 mm/s - within acceptable limit
+236,MR-00061,Sealing jaw inspection and cleaning,Cleaned
+237,MR-00061,Main drive bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+238,MR-00061,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+239,MR-00061,Vibration level review at main drive,Vibration 2.4 mm/s - within acceptable limit
+240,MR-00061,Drive belt tension and wear check,Minor wear observed - monitor
+241,MR-00061,Film registration sensor verification,Minor wear observed - monitor
+242,MR-00062,Sealing jaw inspection and cleaning,Cleaned
+243,MR-00062,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+244,MR-00062,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+245,MR-00062,Vibration level review at main drive,Vibration 2.8 mm/s - within acceptable limit
+246,MR-00062,Pneumatic system leak check and FRL service,Checked - OK
+247,MR-00062,Drive belt tension and wear check,Checked - OK
+248,MR-00063,Inspection and fault diagnosis,Last scheduled lubrication was deferred due to production priority.
+249,MR-00063,Cleaned and flushed grease lines; relubricated all points with specified EP2 food-grade grease,Completed
+250,MR-00063,Replaced automatic lubricator cartridge,Completed
+251,MR-00063,Trial run and handover to production,Machine run for 30 min; parameters within limits
+252,MR-00064,Inspection and fault diagnosis,Filter torn.
+253,MR-00064,Replaced filter,Completed
+254,MR-00064,Trial run and handover to production,Machine run for 30 min; parameters within limits
+255,MR-00065,Inspection and fault diagnosis,Feeder brush worn.
+256,MR-00065,Replaced feeder brushes and cleaned feed track,Completed
+257,MR-00065,Trial run and handover to production,Machine run for 30 min; parameters within limits
+258,MR-00066,Forming and sealing station inspection,Minor wear observed - monitor
+259,MR-00066,Sealing roller temperature verification,Minor wear observed - monitor
+260,MR-00066,Indexing gearbox oil level check,"Performed; old grease purged, slight discoloration noted"
+261,MR-00066,Feeder track and brush inspection,Checked - OK
+262,MR-00067,Inspection and fault diagnosis,Feeder brush worn.
+263,MR-00067,Replaced feeder brushes and cleaned feed track,Completed
+264,MR-00067,Readjusted feed guides as per changeover parts setting,Completed
+265,MR-00067,Trial run and handover to production,Machine run for 30 min; parameters within limits
+266,MR-00068,Dosing disc and tamping pin inspection,Checked - OK
+267,MR-00068,Vacuum system and filter check,Adjusted to specification
+268,MR-00068,Indexing gearbox lubrication,Performed as per lubrication chart
+269,MR-00069,Air intake filter inspection,"Not performed - filter stock not available, deferred"
+270,MR-00069,Cooler cleaning and condensate drain check,Cleaned
+271,MR-00070,Punch and die inspection,Checked - OK
+272,MR-00070,Turret and cam track lubrication,Performed as per lubrication chart
+273,MR-00070,Main motor and drive belt inspection,Checked - OK
+274,MR-00071,Sealing jaw inspection and cleaning,Cleaned
+275,MR-00071,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+276,MR-00071,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+277,MR-00071,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+278,MR-00071,Pneumatic system leak check and FRL service,Checked - OK
+279,MR-00071,Drive belt tension and wear check,Adjusted to specification
+280,MR-00071,Film registration sensor verification,Checked - OK
+281,MR-00072,Carton magazine and pick-up suction check,Not performed - PM deferred due to production priority
+282,MR-00072,Chain and sprocket lubrication,Not performed - PM deferred due to production priority
+283,MR-00072,Leaflet feeder inspection,Not performed - PM deferred due to production priority
+284,MR-00072,Sensor and reject mechanism verification,Not performed - PM deferred due to production priority
+285,MR-00073,Inspection and fault diagnosis,PTFE tape on jaw face torn and burnt.
+286,MR-00073,Replaced PTFE tape and cleaned sealing jaws,Completed
+287,MR-00073,Realigned sealing jaws and adjusted jaw pressure as per manual,Completed
+288,MR-00073,Trial run and handover to production,Machine run for 30 min; parameters within limits
+289,MR-00074,Sealing jaw inspection and cleaning,Cleaned
+290,MR-00074,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+291,MR-00074,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+292,MR-00074,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+293,MR-00074,Heater and thermocouple calibration,Calibrated - within tolerance
+294,MR-00075,Sealing jaw inspection and cleaning,Cleaned
+295,MR-00075,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+296,MR-00075,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+297,MR-00075,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+298,MR-00075,Pneumatic system leak check and FRL service,Checked - OK
+299,MR-00076,Inspection and fault diagnosis,Air leak at push-fit connector of jaw cylinder.
+300,MR-00076,Replaced solenoid valve,Completed
+301,MR-00076,Trial run and handover to production,Machine run for 30 min; parameters within limits
+302,MR-00077,Dosing disc and tamping pin inspection,Checked - OK
+303,MR-00077,Vacuum system and filter check,Checked - OK
+304,MR-00078,Forming and sealing station inspection,Checked - OK
+305,MR-00078,Sealing roller temperature verification,Checked - OK
+306,MR-00078,Indexing gearbox oil level check,Performed as per lubrication chart
+307,MR-00078,Bearing inspection and lubrication,Performed as per lubrication chart
+308,MR-00078,Feeder track and brush inspection,Minor wear observed - monitor
+309,MR-00078,Vibration level review,Vibration 1.7 mm/s - within acceptable limit
+310,MR-00078,Heater and thermocouple calibration,Calibrated - within tolerance
+311,MR-00079,Inspection and fault diagnosis,Dancer arm tension inconsistent.
+312,MR-00079,Cleaned and re-taught registration sensor,Completed
+313,MR-00079,Trial run and handover to production,Machine run for 30 min; parameters within limits
+314,MR-00080,Inspection and fault diagnosis,Heater element sheath cracked; uneven heating across jaw width.
+315,MR-00080,Replaced sealing heater element and verified temperature profile across jaw,Completed
+316,MR-00080,Tightened and replaced heater terminal connectors,Completed
+317,MR-00080,Trial run and handover to production,Machine run for 30 min; parameters within limits
+318,MR-00081,Air intake filter inspection,"Not performed - filter stock not available, deferred"
+319,MR-00081,Cooler cleaning and condensate drain check,Cleaned; minor residue build-up removed
+320,MR-00081,Motor bearing greasing,Performed as per lubrication chart
+321,MR-00082,Inspection and fault diagnosis,Automatic lubricator cartridge empty; low-level indication not noticed.
+322,MR-00082,Cleaned and flushed grease lines; relubricated all points with specified EP2 food-grade grease,Completed
+323,MR-00082,Replaced automatic lubricator cartridge,Completed
+324,MR-00082,Trial run and handover to production,Machine run for 30 min; parameters within limits
+325,MR-00083,Punch and die inspection,Minor wear observed - monitor
+326,MR-00083,Turret and cam track lubrication,Performed as per lubrication chart
+327,MR-00083,Bearing inspection,Checked - OK
+328,MR-00083,Vibration level review,Vibration 2.9 mm/s - within acceptable limit
+329,MR-00084,Inspection and fault diagnosis,Filter change overdue.
+330,MR-00084,Replaced filter,Completed
+331,MR-00084,Trial run and handover to production,Machine run for 30 min; parameters within limits
+332,MR-00085,Sealing jaw inspection and cleaning,Cleaned
+333,MR-00085,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+334,MR-00085,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+335,MR-00085,Vibration level review at main drive,Vibration 2.5 mm/s - within acceptable limit
+336,MR-00085,Pneumatic system leak check and FRL service,Checked - OK
+337,MR-00085,Drive belt tension and wear check,Minor wear observed - monitor
+338,MR-00085,Film registration sensor verification,Checked - OK
+339,MR-00086,Sealing jaw inspection and cleaning,Cleaned
+340,MR-00086,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+341,MR-00086,Lubrication of cam followers and guide rods,"Performed; old grease purged, slight discoloration noted"
+342,MR-00086,Vibration level review at main drive,Vibration 1.8 mm/s - within acceptable limit
+343,MR-00086,Heater and thermocouple calibration,As-found deviation 3 units; adjusted and recalibrated
+344,MR-00087,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+345,MR-00087,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+346,MR-00087,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+347,MR-00087,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+348,MR-00087,Drive belt tension and wear check,Minor wear observed - monitor
+349,MR-00087,Heater and thermocouple calibration,Calibrated - within tolerance
+350,MR-00088,Inspection and fault diagnosis,Die bore worn on 3 stations.
+351,MR-00088,Replaced worn punches and polished tooling,Completed
+352,MR-00088,Trial run and handover to production,Machine run for 30 min; parameters within limits
+353,MR-00089,Forming and sealing station inspection,Checked - OK
+354,MR-00089,Sealing roller temperature verification,Checked - OK
+355,MR-00089,Indexing gearbox oil level check,Performed as per lubrication chart
+356,MR-00089,Feeder track and brush inspection,Checked - OK
+357,MR-00090,Dosing disc and tamping pin inspection,Checked - OK
+358,MR-00090,Vacuum system and filter check,Checked - OK
+359,MR-00090,Indexing gearbox lubrication,Performed as per lubrication chart
+360,MR-00090,Bearing inspection,Checked - OK
+361,MR-00091,Inspection and fault diagnosis,Winding insulation resistance low.
+362,MR-00091,Freed mechanical binding and lubricated drive train,Completed
+363,MR-00091,Cleaned motor cooling fins and fan cover,Completed
+364,MR-00091,Trial run and handover to production,Machine run for 30 min; parameters within limits
+365,MR-00092,Carton magazine and pick-up suction check,Checked - OK
+366,MR-00092,Chain and sprocket lubrication,Performed as per lubrication chart
+367,MR-00092,Leaflet feeder inspection,Minor wear observed - monitor
+368,MR-00092,Bearing inspection and lubrication,Performed as per lubrication chart
+369,MR-00092,Sensor and reject mechanism verification,Checked - OK
+370,MR-00093,Inspection and fault diagnosis,Sensor cable damaged.
+371,MR-00093,Replaced faulty sensor,Completed
+372,MR-00093,Trial run and handover to production,Machine run for 30 min; parameters within limits
+373,MR-00094,Air intake filter inspection,Checked - OK
+374,MR-00094,Cooler cleaning and condensate drain check,Cleaned
+375,MR-00094,Vibration level review,Vibration 2.4 mm/s - within acceptable limit
+376,MR-00095,Punch and die inspection,Checked - OK
+377,MR-00095,Turret and cam track lubrication,Performed as per lubrication chart
+378,MR-00095,Main motor and drive belt inspection,Checked - OK
+379,MR-00095,Force transducer calibration,Calibrated - within tolerance
+380,MR-00096,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+381,MR-00096,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+382,MR-00096,Lubrication of cam followers and guide rods,"Performed; old grease purged, slight discoloration noted"
+383,MR-00096,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+384,MR-00097,Inspection and fault diagnosis,Upper punch tips worn and pitted.
+385,MR-00097,Replaced worn punches and polished tooling,Completed
+386,MR-00097,Trial run and handover to production,Machine run for 30 min; parameters within limits
+387,MR-00098,Inspection and fault diagnosis,Fan filter mat completely blocked.
+388,MR-00098,Cleaned cooling water strainer and verified flow,Completed
+389,MR-00098,Trial run and handover to production,Machine run for 30 min; parameters within limits
+390,MR-00099,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+391,MR-00099,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+392,MR-00099,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+393,MR-00099,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+394,MR-00099,Pneumatic system leak check and FRL service,Checked - OK
+395,MR-00099,Drive belt tension and wear check,Checked - OK
+396,MR-00100,Sealing jaw inspection and cleaning,Cleaned
+397,MR-00100,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+398,MR-00100,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+399,MR-00100,Vibration level review at main drive,Vibration 2.8 mm/s - within acceptable limit
+400,MR-00100,Pneumatic system leak check and FRL service,Checked - OK
+401,MR-00100,Film registration sensor verification,Minor wear observed - monitor
+402,MR-00101,Inspection and fault diagnosis,Product powder accumulation on jaw surface; jaw cleaning not done at changeover.
+403,MR-00101,Replaced PTFE tape and cleaned sealing jaws,Completed
+404,MR-00101,Trial run and handover to production,Machine run for 30 min; parameters within limits
+405,MR-00102,Inspection and fault diagnosis,Cooling water flow low due to choked strainer.
+406,MR-00102,Cleaned cooling water strainer and verified flow,Completed
+407,MR-00102,Trial run and handover to production,Machine run for 30 min; parameters within limits
+408,MR-00103,Dosing disc and tamping pin inspection,Adjusted to specification
+409,MR-00103,Vacuum system and filter check,Minor wear observed - monitor
+410,MR-00104,Forming and sealing station inspection,Adjusted to specification
+411,MR-00104,Sealing roller temperature verification,Adjusted to specification
+412,MR-00104,Indexing gearbox oil level check,Performed as per lubrication chart
+413,MR-00104,Bearing inspection and lubrication,Performed as per lubrication chart
+414,MR-00104,Feeder track and brush inspection,Checked - OK
+415,MR-00105,Inspection and fault diagnosis,Feed track guide out of adjustment.
+416,MR-00105,Replaced feeder brushes and cleaned feed track,Completed
+417,MR-00105,Trial run and handover to production,Machine run for 30 min; parameters within limits
+418,MR-00106,Inspection and fault diagnosis,Cooling water flow low due to choked strainer.
+419,MR-00106,Cleaned cooling water strainer and verified flow,Completed
+420,MR-00106,Trial run and handover to production,Machine run for 30 min; parameters within limits
+421,MR-00107,Air intake filter inspection,Checked - OK
+422,MR-00107,Cooler cleaning and condensate drain check,Cleaned
+423,MR-00108,Punch and die inspection,Checked - OK
+424,MR-00108,Turret and cam track lubrication,Not performed - deferred due to production priority
+425,MR-00108,Bearing inspection,Checked - OK
+426,MR-00109,Sealing jaw inspection and cleaning,Cleaned
+427,MR-00109,Main drive bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+428,MR-00109,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+429,MR-00109,Vibration level review at main drive,Vibration 2.5 mm/s - within acceptable limit
+430,MR-00109,Pneumatic system leak check and FRL service,Checked - OK
+431,MR-00109,Drive belt tension and wear check,Adjusted to specification
+432,MR-00109,Heater and thermocouple calibration,Calibrated - within tolerance
+433,MR-00110,Inspection and fault diagnosis,Motor current 18% above rated value; mechanical binding in drive train found.
+434,MR-00110,Rewound / replaced motor,Completed
+435,MR-00110,Trial run and handover to production,Machine run for 30 min; parameters within limits
+436,MR-00111,Carton magazine and pick-up suction check,Adjusted to specification
+437,MR-00111,Chain and sprocket lubrication,"Performed; old grease purged, slight discoloration noted"
+438,MR-00111,Leaflet feeder inspection,Checked - OK
+439,MR-00112,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+440,MR-00112,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+441,MR-00112,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+442,MR-00112,Vibration level review at main drive,Vibration 2.2 mm/s - within acceptable limit
+443,MR-00112,Film registration sensor verification,Minor wear observed - monitor
+444,MR-00113,Inspection and fault diagnosis,Excessive radial play detected on drive end bearing. Cage damage visible.
+445,MR-00113,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+446,MR-00113,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+447,MR-00113,Trial run and handover to production,Machine run for 30 min; parameters within limits
+448,MR-00114,Sealing jaw inspection and cleaning,Cleaned
+449,MR-00114,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+450,MR-00114,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+451,MR-00114,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+452,MR-00114,Drive belt tension and wear check,Checked - OK
+453,MR-00115,Forming and sealing station inspection,Checked - OK
+454,MR-00115,Sealing roller temperature verification,Checked - OK
+455,MR-00115,Indexing gearbox oil level check,Performed as per lubrication chart
+456,MR-00115,Feeder track and brush inspection,Checked - OK
+457,MR-00115,Vibration level review,Vibration 1.7 mm/s - within acceptable limit
+458,MR-00115,Heater and thermocouple calibration,Calibrated - within tolerance
+459,MR-00116,Dosing disc and tamping pin inspection,Checked - OK
+460,MR-00116,Vacuum system and filter check,Adjusted to specification
+461,MR-00116,Indexing gearbox lubrication,Performed as per lubrication chart
+462,MR-00117,Inspection and fault diagnosis,Feed track guide out of adjustment.
+463,MR-00117,Replaced feeder brushes and cleaned feed track,Completed
+464,MR-00117,Readjusted feed guides as per changeover parts setting,Completed
+465,MR-00117,Trial run and handover to production,Machine run for 30 min; parameters within limits
+466,MR-00118,Air intake filter inspection,Not performed - PM deferred due to production priority
+467,MR-00118,Cooler cleaning and condensate drain check,Not performed - PM deferred due to production priority
+468,MR-00118,Motor bearing greasing,Not performed - PM deferred due to production priority
+469,MR-00119,Inspection and fault diagnosis,Heater terminal connection loose and discoloured due to overheating.
+470,MR-00119,Tightened and replaced heater terminal connectors,Completed
+471,MR-00119,Replaced sealing heater element and verified temperature profile across jaw,Completed
+472,MR-00119,Trial run and handover to production,Machine run for 30 min; parameters within limits
+473,MR-00120,Inspection and fault diagnosis,Motor current 18% above rated value; mechanical binding in drive train found.
+474,MR-00120,Freed mechanical binding and lubricated drive train,Completed
+475,MR-00120,Trial run and handover to production,Machine run for 30 min; parameters within limits
+476,MR-00121,Inspection and fault diagnosis,Cam followers dry with signs of scoring. Grease of wrong grade found in one point.
+477,MR-00121,Cleaned and flushed grease lines; relubricated all points with specified EP2 food-grade grease,Completed
+478,MR-00121,Replaced automatic lubricator cartridge,Completed
+479,MR-00121,Trial run and handover to production,Machine run for 30 min; parameters within limits
+480,MR-00122,Sealing jaw inspection and cleaning,Cleaned
+481,MR-00122,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+482,MR-00122,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+483,MR-00122,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+484,MR-00122,Film registration sensor verification,Minor wear observed - monitor
+485,MR-00123,Inspection and fault diagnosis,Motor current 18% above rated value; mechanical binding in drive train found.
+486,MR-00123,Freed mechanical binding and lubricated drive train,Completed
+487,MR-00123,Trial run and handover to production,Machine run for 30 min; parameters within limits
+488,MR-00124,Punch and die inspection,Checked - OK
+489,MR-00124,Turret and cam track lubrication,Performed as per lubrication chart
+490,MR-00124,Main motor and drive belt inspection,Checked - OK
+491,MR-00124,Vibration level review,Vibration 3.4 mm/s - within acceptable limit
+492,MR-00125,Inspection and fault diagnosis,Sensor failed - no output.
+493,MR-00125,Replaced faulty sensor,Completed
+494,MR-00125,Trial run and handover to production,Machine run for 30 min; parameters within limits
+495,MR-00126,Inspection and fault diagnosis,Loose communication cable at HMI.
+496,MR-00126,Secured communication cable,Completed
+497,MR-00126,Replaced PLC input module,Completed
+498,MR-00126,Trial run and handover to production,Machine run for 30 min; parameters within limits
+499,MR-00127,Sealing jaw inspection and cleaning,Cleaned
+500,MR-00127,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+501,MR-00127,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+502,MR-00127,Vibration level review at main drive,Vibration 2.4 mm/s - within acceptable limit
+503,MR-00127,Pneumatic system leak check and FRL service,Checked - OK
+504,MR-00127,Drive belt tension and wear check,Checked - OK
+505,MR-00127,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+506,MR-00128,Sealing jaw inspection and cleaning,Cleaned
+507,MR-00128,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+508,MR-00128,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+509,MR-00128,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+510,MR-00128,Pneumatic system leak check and FRL service,Checked - OK
+511,MR-00128,Heater and thermocouple calibration,Calibrated - within tolerance
+512,MR-00129,Forming and sealing station inspection,Checked - OK
+513,MR-00129,Sealing roller temperature verification,Checked - OK
+514,MR-00129,Indexing gearbox oil level check,Performed as per lubrication chart
+515,MR-00129,Bearing inspection and lubrication,Performed as per lubrication chart
+516,MR-00129,Feeder track and brush inspection,Adjusted to specification
+517,MR-00130,Dosing disc and tamping pin inspection,Minor wear observed - monitor
+518,MR-00130,Vacuum system and filter check,Checked - OK
+519,MR-00130,Bearing inspection,Checked - OK
+520,MR-00131,Carton magazine and pick-up suction check,Checked - OK
+521,MR-00131,Chain and sprocket lubrication,"Performed; old grease purged, slight discoloration noted"
+522,MR-00131,Leaflet feeder inspection,Checked - OK
+523,MR-00131,Bearing inspection and lubrication,Performed as per lubrication chart
+524,MR-00131,Sensor and reject mechanism verification,Adjusted to specification
+525,MR-00132,Air intake filter inspection,Checked - OK
+526,MR-00132,Cooler cleaning and condensate drain check,Cleaned
+527,MR-00132,Motor bearing greasing,Performed as per lubrication chart
+528,MR-00132,Vibration level review,Vibration 3.7 mm/s - within acceptable limit
+529,MR-00133,Inspection and fault diagnosis,Punch length variation found.
+530,MR-00133,Replaced worn punches and polished tooling,Completed
+531,MR-00133,Trial run and handover to production,Machine run for 30 min; parameters within limits
+532,MR-00134,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+533,MR-00134,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+534,MR-00134,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+535,MR-00134,Vibration level review at main drive,Vibration 2.4 mm/s - within acceptable limit
+536,MR-00134,Pneumatic system leak check and FRL service,Checked - OK
+537,MR-00134,Drive belt tension and wear check,Checked - OK
+538,MR-00135,Inspection and fault diagnosis,Panel cooling fan seized.
+539,MR-00135,Cleaned cooling water strainer and verified flow,Completed
+540,MR-00135,Trial run and handover to production,Machine run for 30 min; parameters within limits
+541,MR-00136,Inspection and fault diagnosis,Calibration of temperature loop was overdue at time of incident.
+542,MR-00136,Replaced thermocouple and recalibrated temperature controller loop,Completed
+543,MR-00136,Trial run and handover to production,Machine run for 30 min; parameters within limits
+544,MR-00137,Inspection and fault diagnosis,Proximity sensor bracket loose; sensing gap out of range.
+545,MR-00137,Realigned and secured sensor,Completed
+546,MR-00137,Trial run and handover to production,Machine run for 30 min; parameters within limits
+547,MR-00138,Punch and die inspection,Adjusted to specification
+548,MR-00138,Turret and cam track lubrication,Performed as per lubrication chart
+549,MR-00138,Bearing inspection,Minor wear observed - monitor
+550,MR-00138,Force transducer calibration,Calibrated - within tolerance
+551,MR-00139,Sealing jaw inspection and cleaning,Cleaned
+552,MR-00139,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+553,MR-00139,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+554,MR-00139,Vibration level review at main drive,Vibration 1.8 mm/s - within acceptable limit
+555,MR-00139,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+556,MR-00140,Sealing jaw inspection and cleaning,Not performed - PM deferred due to production priority
+557,MR-00140,Main drive bearing inspection and lubrication,Not performed - PM deferred due to production priority
+558,MR-00140,Lubrication of cam followers and guide rods,Not performed - PM deferred due to production priority
+559,MR-00140,Vibration level review at main drive,Not performed - PM deferred due to production priority
+560,MR-00140,Drive belt tension and wear check,Not performed - PM deferred due to production priority
+561,MR-00140,Film registration sensor verification,Not performed - PM deferred due to production priority
+562,MR-00141,Forming and sealing station inspection,Minor wear observed - monitor
+563,MR-00141,Sealing roller temperature verification,Checked - OK
+564,MR-00141,Indexing gearbox oil level check,Performed as per lubrication chart
+565,MR-00141,Feeder track and brush inspection,Checked - OK
+566,MR-00142,Dosing disc and tamping pin inspection,Checked - OK
+567,MR-00142,Vacuum system and filter check,Minor wear observed - monitor
+568,MR-00142,Indexing gearbox lubrication,Performed as per lubrication chart
+569,MR-00143,Air intake filter inspection,Adjusted to specification
+570,MR-00143,Cooler cleaning and condensate drain check,Cleaned
+571,MR-00144,Inspection and fault diagnosis,Coupling spider worn.
+572,MR-00144,Laser-aligned shafts and replaced coupling spider,Completed
+573,MR-00144,Trial run and handover to production,Machine run for 30 min; parameters within limits
+574,MR-00145,Inspection and fault diagnosis,Spectrum analysis showed bearing defect frequency (BPFO) peaks.
+575,MR-00145,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+576,MR-00145,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+577,MR-00145,Trial run and handover to production,Machine run for 30 min; parameters within limits
+578,MR-00146,Sealing jaw inspection and cleaning,Cleaned
+579,MR-00146,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+580,MR-00146,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+581,MR-00146,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+582,MR-00146,Heater and thermocouple calibration,Calibrated - within tolerance
+583,MR-00147,Inspection and fault diagnosis,Registration sensor lens dirty; sensitivity drifted.
+584,MR-00147,Replaced unwind brake pad and adjusted dancer tension,Completed
+585,MR-00147,Cleaned and re-taught registration sensor,Completed
+586,MR-00147,Trial run and handover to production,Machine run for 30 min; parameters within limits
+587,MR-00148,Inspection and fault diagnosis,PTFE tape on jaw face torn and burnt.
+588,MR-00148,Replaced PTFE tape and cleaned sealing jaws,Completed
+589,MR-00148,Replaced worn horizontal sealing jaw set,Completed
+590,MR-00148,Trial run and handover to production,Machine run for 30 min; parameters within limits
+591,MR-00149,Inspection and fault diagnosis,Fan filter mat completely blocked.
+592,MR-00149,Cleaned cooling water strainer and verified flow,Completed
+593,MR-00149,Replaced cooling fan and cleaned filter mat,Completed
+594,MR-00149,Trial run and handover to production,Machine run for 30 min; parameters within limits
+595,MR-00150,Inspection and fault diagnosis,Recipe parameters manually overridden.
+596,MR-00150,Reset parameters as per approved recipe,Completed
+597,MR-00150,Trial run and handover to production,Machine run for 30 min; parameters within limits
+598,MR-00151,Inspection and fault diagnosis,Horizontal jaw thermocouple read 9 C lower than the reference probe; thermocouple cable insulation damaged near the jaw pivot. Temperature loop calibration was 41 days overdue.
+599,MR-00151,Replaced horizontal jaw thermocouple (TC-K-150) and recalibrated the temperature controller loop,Completed
+600,MR-00151,Rerouted thermocouple cable with flexible protective sleeve,Completed
+601,MR-00151,Seal integrity (vacuum leak) test on first 200 sachets after repair - passed,Completed
+602,MR-00151,Trial run and handover to production,Machine run for 30 min; parameters within limits
+603,MR-00152,Punch and die inspection,Checked - OK
+604,MR-00152,Turret and cam track lubrication,Performed as per lubrication chart
+605,MR-00152,Main motor and drive belt inspection,Checked - OK
+606,MR-00153,Carton magazine and pick-up suction check,Checked - OK
+607,MR-00153,Chain and sprocket lubrication,Performed as per lubrication chart
+608,MR-00153,Leaflet feeder inspection,Adjusted to specification
+609,MR-00154,Inspection and fault diagnosis,Heater element sheath cracked; uneven heating across jaw width.
+610,MR-00154,Performed seal integrity (leak) test on first packs after repair,Completed
+611,MR-00154,Tightened and replaced heater terminal connectors,Completed
+612,MR-00154,Trial run and handover to production,Machine run for 30 min; parameters within limits
+613,MR-00155,Sealing jaw inspection and cleaning,Cleaned
+614,MR-00155,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+615,MR-00155,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+616,MR-00155,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+617,MR-00155,Pneumatic system leak check and FRL service,Checked - OK
+618,MR-00155,Drive belt tension and wear check,Minor wear observed - monitor
+619,MR-00155,Heater and thermocouple calibration,Calibrated - within tolerance
+620,MR-00155,Film registration sensor verification,Checked - OK
+621,MR-00156,Sealing jaw inspection and cleaning,Cleaned
+622,MR-00156,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+623,MR-00156,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+624,MR-00156,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+625,MR-00156,Pneumatic system leak check and FRL service,Checked - OK
+626,MR-00156,Drive belt tension and wear check,Adjusted to specification
+627,MR-00156,Film registration sensor verification,Checked - OK
+628,MR-00157,Inspection and fault diagnosis,Jaw parallelism out of tolerance; jaw spring tension uneven.
+629,MR-00157,Replaced worn horizontal sealing jaw set,Completed
+630,MR-00157,Realigned sealing jaws and adjusted jaw pressure as per manual,Completed
+631,MR-00157,Trial run and handover to production,Machine run for 30 min; parameters within limits
+632,MR-00158,Forming and sealing station inspection,Checked - OK
+633,MR-00158,Sealing roller temperature verification,Checked - OK
+634,MR-00158,Indexing gearbox oil level check,Performed as per lubrication chart
+635,MR-00158,Bearing inspection and lubrication,Performed as per lubrication chart
+636,MR-00158,Feeder track and brush inspection,Checked - OK
+637,MR-00158,Vibration level review,Vibration 2.0 mm/s - within acceptable limit
+638,MR-00158,Heater and thermocouple calibration,Calibrated - within tolerance
+639,MR-00159,Dosing disc and tamping pin inspection,Adjusted to specification
+640,MR-00159,Vacuum system and filter check,Adjusted to specification
+641,MR-00160,Inspection and fault diagnosis,Changeover parts not set to correct position.
+642,MR-00160,Reset parameters as per approved recipe,Completed
+643,MR-00160,Trial run and handover to production,Machine run for 30 min; parameters within limits
+644,MR-00161,Air intake filter inspection,Checked - OK
+645,MR-00161,Cooler cleaning and condensate drain check,Cleaned
+646,MR-00162,Sealing jaw inspection and cleaning,Cleaned
+647,MR-00162,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+648,MR-00162,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+649,MR-00162,Vibration level review at main drive,Vibration 2.2 mm/s - within acceptable limit
+650,MR-00162,Pneumatic system leak check and FRL service,Checked - OK
+651,MR-00162,Drive belt tension and wear check,Checked - OK
+652,MR-00162,Film registration sensor verification,Adjusted to specification
+653,MR-00163,Inspection and fault diagnosis,Sensor failed - no output.
+654,MR-00163,Realigned and secured sensor,Completed
+655,MR-00163,Trial run and handover to production,Machine run for 30 min; parameters within limits
+656,MR-00164,Punch and die inspection,Checked - OK
+657,MR-00164,Turret and cam track lubrication,Performed as per lubrication chart
+658,MR-00164,Bearing inspection,Checked - OK
+659,MR-00164,Vibration level review,Vibration 3.1 mm/s - within acceptable limit
+660,MR-00165,Inspection and fault diagnosis,Shaft misalignment 0.3 mm measured with laser tool.
+661,MR-00165,Laser-aligned shafts and replaced coupling spider,Completed
+662,MR-00165,Trial run and handover to production,Machine run for 30 min; parameters within limits
+663,MR-00166,Sealing jaw inspection and cleaning,Cleaned
+664,MR-00166,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+665,MR-00166,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+666,MR-00166,Vibration level review at main drive,Vibration 2.8 mm/s - within acceptable limit
+667,MR-00167,Sealing jaw inspection and cleaning,Cleaned
+668,MR-00167,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+669,MR-00167,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+670,MR-00167,Vibration level review at main drive,Vibration 2.4 mm/s - within acceptable limit
+671,MR-00167,Heater and thermocouple calibration,Calibrated - within tolerance
+672,MR-00168,Inspection and fault diagnosis,Bearing outer race found pitted; grease discoloured and dry.
+673,MR-00168,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+674,MR-00168,Trial run and handover to production,Machine run for 30 min; parameters within limits
+675,MR-00169,Forming and sealing station inspection,Minor wear observed - monitor
+676,MR-00169,Sealing roller temperature verification,Checked - OK
+677,MR-00169,Indexing gearbox oil level check,Performed as per lubrication chart
+678,MR-00169,Feeder track and brush inspection,Checked - OK
+679,MR-00170,Inspection and fault diagnosis,Feed track guide out of adjustment.
+680,MR-00170,Replaced feeder brushes and cleaned feed track,Completed
+681,MR-00170,Readjusted feed guides as per changeover parts setting,Completed
+682,MR-00170,Trial run and handover to production,Machine run for 30 min; parameters within limits
+683,MR-00171,Inspection and fault diagnosis,Excessive radial play detected on drive end bearing. Cage damage visible.
+684,MR-00171,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+685,MR-00171,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+686,MR-00171,Trial run and handover to production,Machine run for 30 min; parameters within limits
+687,MR-00172,Dosing disc and tamping pin inspection,Checked - OK
+688,MR-00172,Vacuum system and filter check,Checked - OK
+689,MR-00172,Indexing gearbox lubrication,"Performed; old grease purged, slight discoloration noted"
+690,MR-00172,Bearing inspection,Checked - OK
+691,MR-00173,Sealing jaw inspection and cleaning,Cleaned
+692,MR-00173,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+693,MR-00173,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+694,MR-00173,Vibration level review at main drive,Vibration 2.0 mm/s - within acceptable limit
+695,MR-00174,Air intake filter inspection,Checked - OK
+696,MR-00174,Cooler cleaning and condensate drain check,Cleaned
+697,MR-00174,Motor bearing greasing,Performed as per lubrication chart
+698,MR-00174,Vibration level review,Vibration 2.5 mm/s - within acceptable limit
+699,MR-00175,Carton magazine and pick-up suction check,Checked - OK
+700,MR-00175,Chain and sprocket lubrication,"Performed; old grease purged, slight discoloration noted"
+701,MR-00175,Leaflet feeder inspection,Checked - OK
+702,MR-00175,Bearing inspection and lubrication,Performed as per lubrication chart
+703,MR-00175,Sensor and reject mechanism verification,Checked - OK
+704,MR-00176,Inspection and fault diagnosis,Spectrum analysis showed bearing defect frequency (BPFO) peaks.
+705,MR-00176,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+706,MR-00176,Trial run and handover to production,Machine run for 30 min; parameters within limits
+707,MR-00177,Inspection and fault diagnosis,Film roll unwinding brake worn.
+708,MR-00177,Cleaned and re-taught registration sensor,Completed
+709,MR-00177,Trial run and handover to production,Machine run for 30 min; parameters within limits
+710,MR-00178,Inspection and fault diagnosis,Power supply fluctuation.
+711,MR-00178,Secured communication cable,Completed
+712,MR-00178,Trial run and handover to production,Machine run for 30 min; parameters within limits
+713,MR-00179,Inspection and fault diagnosis,Wrong oil grade topped up.
+714,MR-00179,Drained and refilled with ISO VG 320 gear oil,Completed
+715,MR-00179,Trial run and handover to production,Machine run for 30 min; parameters within limits
+716,MR-00180,Punch and die inspection,Checked - OK
+717,MR-00180,Turret and cam track lubrication,Performed as per lubrication chart
+718,MR-00180,Main motor and drive belt inspection,Checked - OK
+719,MR-00180,Force transducer calibration,Calibrated - within tolerance
+720,MR-00181,Inspection and fault diagnosis,Dancer arm tension inconsistent.
+721,MR-00181,Cleaned and re-taught registration sensor,Completed
+722,MR-00181,Replaced unwind brake pad and adjusted dancer tension,Completed
+723,MR-00181,Trial run and handover to production,Machine run for 30 min; parameters within limits
+724,MR-00182,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+725,MR-00182,Main drive bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+726,MR-00182,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+727,MR-00182,Vibration level review at main drive,Vibration 2.3 mm/s - within acceptable limit
+728,MR-00182,Pneumatic system leak check and FRL service,Minor wear observed - monitor
+729,MR-00182,Drive belt tension and wear check,Checked - OK
+730,MR-00183,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+731,MR-00183,Main drive bearing inspection and lubrication,Not performed - deferred due to production priority
+732,MR-00183,Lubrication of cam followers and guide rods,Not performed - deferred due to production priority
+733,MR-00183,Vibration level review at main drive,Vibration 2.3 mm/s - within acceptable limit
+734,MR-00183,Pneumatic system leak check and FRL service,Minor wear observed - monitor
+735,MR-00183,Drive belt tension and wear check,Minor wear observed - monitor
+736,MR-00184,Forming and sealing station inspection,Checked - OK
+737,MR-00184,Sealing roller temperature verification,Checked - OK
+738,MR-00184,Indexing gearbox oil level check,Performed as per lubrication chart
+739,MR-00184,Bearing inspection and lubrication,Performed as per lubrication chart
+740,MR-00184,Feeder track and brush inspection,Checked - OK
+741,MR-00185,Sealing jaw inspection and cleaning,Cleaned
+742,MR-00185,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+743,MR-00185,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+744,MR-00185,Vibration level review at main drive,Vibration 2.0 mm/s - within acceptable limit
+745,MR-00185,Pneumatic system leak check and FRL service,Checked - OK
+746,MR-00185,Drive belt tension and wear check,Adjusted to specification
+747,MR-00185,Heater and thermocouple calibration,As-found deviation 6 units; adjusted and recalibrated
+748,MR-00186,Air intake filter inspection,Minor wear observed - monitor
+749,MR-00186,Cooler cleaning and condensate drain check,Cleaned
+750,MR-00187,Dosing disc and tamping pin inspection,Checked - OK
+751,MR-00187,Vacuum system and filter check,Checked - OK
+752,MR-00188,Inspection and fault diagnosis,Registration sensor lens dirty; sensitivity drifted.
+753,MR-00188,Replaced unwind brake pad and adjusted dancer tension,Completed
+754,MR-00188,Cleaned and re-taught registration sensor,Completed
+755,MR-00188,Trial run and handover to production,Machine run for 30 min; parameters within limits
+756,MR-00189,Inspection and fault diagnosis,Cam followers dry with signs of scoring. Grease of wrong grade found in one point.
+757,MR-00189,Cleaned and flushed grease lines; relubricated all points with specified EP2 food-grade grease,Completed
+758,MR-00189,Replaced automatic lubricator cartridge,Completed
+759,MR-00189,Trial run and handover to production,Machine run for 30 min; parameters within limits
+760,MR-00190,Inspection and fault diagnosis,Cooling water flow low due to choked strainer.
+761,MR-00190,Replaced cooling fan and cleaned filter mat,Completed
+762,MR-00190,Cleaned cooling water strainer and verified flow,Completed
+763,MR-00190,Trial run and handover to production,Machine run for 30 min; parameters within limits
+764,MR-00191,Sealing jaw inspection and cleaning,Cleaned
+765,MR-00191,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+766,MR-00191,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+767,MR-00191,Vibration level review at main drive,Vibration 1.8 mm/s - within acceptable limit
+768,MR-00191,Film registration sensor verification,Checked - OK
+769,MR-00192,Inspection and fault diagnosis,Timing belt teeth worn; belt tension below specification.
+770,MR-00192,Checked pulley alignment with laser alignment tool,Completed
+771,MR-00192,Replaced drive belt and set tension as per manual,Completed
+772,MR-00192,Trial run and handover to production,Machine run for 30 min; parameters within limits
+773,MR-00193,Punch and die inspection,Checked - OK
+774,MR-00193,Turret and cam track lubrication,Performed as per lubrication chart
+775,MR-00193,Bearing inspection,Checked - OK
+776,MR-00194,Carton magazine and pick-up suction check,Minor wear observed - monitor
+777,MR-00194,Chain and sprocket lubrication,Performed as per lubrication chart
+778,MR-00194,Leaflet feeder inspection,Checked - OK
+779,MR-00195,Sealing jaw inspection and cleaning,Cleaned
+780,MR-00195,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+781,MR-00195,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+782,MR-00195,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+783,MR-00195,Heater and thermocouple calibration,As-found deviation 5 units; adjusted and recalibrated
+784,MR-00195,Film registration sensor verification,Checked - OK
+785,MR-00196,Inspection and fault diagnosis,Timing belt teeth worn; belt tension below specification.
+786,MR-00196,Checked pulley alignment with laser alignment tool,Completed
+787,MR-00196,Replaced drive belt and set tension as per manual,Completed
+788,MR-00196,Trial run and handover to production,Machine run for 30 min; parameters within limits
+789,MR-00197,Inspection and fault diagnosis,Sealing jaws misaligned by approx. 0.4 mm; serrations worn on one side.
+790,MR-00197,Replaced worn horizontal sealing jaw set,Completed
+791,MR-00197,Replaced PTFE tape and cleaned sealing jaws,Completed
+792,MR-00197,Trial run and handover to production,Machine run for 30 min; parameters within limits
+793,MR-00198,Air intake filter inspection,Checked - OK
+794,MR-00198,Cooler cleaning and condensate drain check,Cleaned; minor residue build-up removed
+795,MR-00199,Forming and sealing station inspection,Checked - OK
+796,MR-00199,Sealing roller temperature verification,Checked - OK
+797,MR-00199,Indexing gearbox oil level check,Performed as per lubrication chart
+798,MR-00199,Feeder track and brush inspection,Checked - OK
+799,MR-00199,Vibration level review,Vibration 2.0 mm/s - within acceptable limit
+800,MR-00199,Heater and thermocouple calibration,As-found deviation 5 units; adjusted and recalibrated
+801,MR-00200,Sealing jaw inspection and cleaning,Cleaned
+802,MR-00200,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+803,MR-00200,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+804,MR-00200,Vibration level review at main drive,Vibration 2.2 mm/s - within acceptable limit
+805,MR-00200,Film registration sensor verification,Minor wear observed - monitor
+806,MR-00201,Dosing disc and tamping pin inspection,Checked - OK
+807,MR-00201,Vacuum system and filter check,Checked - OK
+808,MR-00201,Indexing gearbox lubrication,Performed as per lubrication chart
+809,MR-00202,Inspection and fault diagnosis,Air leak at push-fit connector of jaw cylinder.
+810,MR-00202,Replaced solenoid valve,Completed
+811,MR-00202,Trial run and handover to production,Machine run for 30 min; parameters within limits
+812,MR-00203,Inspection and fault diagnosis,PTFE tape on jaw face torn and burnt.
+813,MR-00203,Realigned sealing jaws and adjusted jaw pressure as per manual,Completed
+814,MR-00203,Replaced worn horizontal sealing jaw set,Completed
+815,MR-00203,Trial run and handover to production,Machine run for 30 min; parameters within limits
+816,MR-00204,Punch and die inspection,Checked - OK
+817,MR-00204,Turret and cam track lubrication,"Performed; old grease purged, slight discoloration noted"
+818,MR-00204,Main motor and drive belt inspection,Minor wear observed - monitor
+819,MR-00204,Vibration level review,Vibration 3.0 mm/s - within acceptable limit
+820,MR-00205,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+821,MR-00205,Main drive bearing inspection and lubrication,Not performed - deferred due to production priority
+822,MR-00205,Lubrication of cam followers and guide rods,Not performed - deferred due to production priority
+823,MR-00205,Vibration level review at main drive,Vibration 2.5 mm/s - within acceptable limit
+824,MR-00205,Pneumatic system leak check and FRL service,Checked - OK
+825,MR-00205,Drive belt tension and wear check,Checked - OK
+826,MR-00205,Heater and thermocouple calibration,Calibrated - within tolerance
+827,MR-00206,Sealing jaw inspection and cleaning,Cleaned
+828,MR-00206,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+829,MR-00206,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+830,MR-00206,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+831,MR-00206,Pneumatic system leak check and FRL service,Checked - OK
+832,MR-00206,Drive belt tension and wear check,Adjusted to specification
+833,MR-00207,Forming and sealing station inspection,Checked - OK
+834,MR-00207,Sealing roller temperature verification,Checked - OK
+835,MR-00207,Indexing gearbox oil level check,Performed as per lubrication chart
+836,MR-00207,Bearing inspection and lubrication,Performed as per lubrication chart
+837,MR-00207,Feeder track and brush inspection,Checked - OK
+838,MR-00208,Air intake filter inspection,Checked - OK
+839,MR-00208,Cooler cleaning and condensate drain check,Cleaned
+840,MR-00208,Motor bearing greasing,Performed as per lubrication chart
+841,MR-00208,Vibration level review,Vibration 2.8 mm/s - within acceptable limit
+842,MR-00209,Dosing disc and tamping pin inspection,Adjusted to specification
+843,MR-00209,Vacuum system and filter check,Checked - OK
+844,MR-00209,Bearing inspection,Checked - OK
+845,MR-00210,Carton magazine and pick-up suction check,Checked - OK
+846,MR-00210,Chain and sprocket lubrication,Performed as per lubrication chart
+847,MR-00210,Leaflet feeder inspection,Adjusted to specification
+848,MR-00210,Bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+849,MR-00210,Sensor and reject mechanism verification,Checked - OK
+850,MR-00211,Sealing jaw inspection and cleaning,Cleaned
+851,MR-00211,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+852,MR-00211,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+853,MR-00211,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+854,MR-00211,Pneumatic system leak check and FRL service,Minor wear observed - monitor
+855,MR-00211,Drive belt tension and wear check,Checked - OK
+856,MR-00212,Inspection and fault diagnosis,Automatic lubricator cartridge empty; low-level indication not noticed.
+857,MR-00212,Cleaned and flushed grease lines; relubricated all points with specified EP2 food-grade grease,Completed
+858,MR-00212,Trial run and handover to production,Machine run for 30 min; parameters within limits
+859,MR-00213,Inspection and fault diagnosis,Belt cracked at multiple locations.
+860,MR-00213,Replaced drive belt and set tension as per manual,Completed
+861,MR-00213,Trial run and handover to production,Machine run for 30 min; parameters within limits
+862,MR-00214,Inspection and fault diagnosis,Drive end bearing (6205-2RS) outer race spalled; radial play excessive. Grease dry and darkened. Vibration spectrum showed bearing outer-race defect frequency (BPFO) peaks.
+863,MR-00214,Replaced main drive end bearing (BRG-6205-2RS) and jaw coupling spider,Completed
+864,MR-00214,Post-repair vibration check: 2.2 mm/s (good zone),Completed
+865,MR-00214,Trial run and handover to production,Machine run for 30 min; parameters within limits
+866,MR-00215,Inspection and fault diagnosis,FRL filter bowl full of water; regulator drifted.
+867,MR-00215,Replaced leaking fittings and pneumatic tubing,Completed
+868,MR-00215,Trial run and handover to production,Machine run for 30 min; parameters within limits
+869,MR-00216,Inspection and fault diagnosis,Oil seal worn; oil level low.
+870,MR-00216,Replaced gearbox oil seal and topped up oil,Completed
+871,MR-00216,Drained and refilled with ISO VG 320 gear oil,Completed
+872,MR-00216,Trial run and handover to production,Machine run for 30 min; parameters within limits
+873,MR-00217,Sealing jaw inspection and cleaning,Cleaned
+874,MR-00217,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+875,MR-00217,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+876,MR-00217,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+877,MR-00218,Punch and die inspection,Checked - OK
+878,MR-00218,Turret and cam track lubrication,Performed as per lubrication chart
+879,MR-00218,Bearing inspection,Checked - OK
+880,MR-00218,Force transducer calibration,Calibrated - within tolerance
+881,MR-00219,Sealing jaw inspection and cleaning,Cleaned
+882,MR-00219,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+883,MR-00219,Lubrication of cam followers and guide rods,"Performed; old grease purged, slight discoloration noted"
+884,MR-00219,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+885,MR-00220,Inspection and fault diagnosis,Punch length variation found.
+886,MR-00220,Replaced worn punches and polished tooling,Completed
+887,MR-00220,Trial run and handover to production,Machine run for 30 min; parameters within limits
+888,MR-00221,Forming and sealing station inspection,Checked - OK
+889,MR-00221,Sealing roller temperature verification,Checked - OK
+890,MR-00221,Indexing gearbox oil level check,"Performed; old grease purged, slight discoloration noted"
+891,MR-00221,Feeder track and brush inspection,Minor wear observed - monitor
+892,MR-00222,Inspection and fault diagnosis,Sensor failed - no output.
+893,MR-00222,Realigned and secured sensor,Completed
+894,MR-00222,Trial run and handover to production,Machine run for 30 min; parameters within limits
+895,MR-00223,Inspection and fault diagnosis,FRL filter bowl full of water; regulator drifted.
+896,MR-00223,Serviced FRL unit and drained moisture,Completed
+897,MR-00223,Replaced leaking fittings and pneumatic tubing,Completed
+898,MR-00223,Trial run and handover to production,Machine run for 30 min; parameters within limits
+899,MR-00224,Air intake filter inspection,Checked - OK
+900,MR-00224,Cooler cleaning and condensate drain check,Cleaned
+901,MR-00225,Dosing disc and tamping pin inspection,Checked - OK
+902,MR-00225,Vacuum system and filter check,Checked - OK
+903,MR-00225,Indexing gearbox lubrication,Performed as per lubrication chart
+904,MR-00226,Sealing jaw inspection and cleaning,Cleaned
+905,MR-00226,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+906,MR-00226,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+907,MR-00226,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+908,MR-00226,Heater and thermocouple calibration,Calibrated - within tolerance
+909,MR-00227,Carton magazine and pick-up suction check,Checked - OK
+910,MR-00227,Chain and sprocket lubrication,Performed as per lubrication chart
+911,MR-00227,Leaflet feeder inspection,Checked - OK
+912,MR-00228,Sealing jaw inspection and cleaning,Cleaned
+913,MR-00228,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+914,MR-00228,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+915,MR-00228,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+916,MR-00228,Pneumatic system leak check and FRL service,Checked - OK
+917,MR-00228,Drive belt tension and wear check,Checked - OK
+918,MR-00228,Film registration sensor verification,Minor wear observed - monitor
+919,MR-00229,Punch and die inspection,Minor wear observed - monitor
+920,MR-00229,Turret and cam track lubrication,Performed as per lubrication chart
+921,MR-00229,Main motor and drive belt inspection,Checked - OK
+922,MR-00230,Inspection and fault diagnosis,Recipe parameters manually overridden.
+923,MR-00230,Reset parameters as per approved recipe,Completed
+924,MR-00230,Trial run and handover to production,Machine run for 30 min; parameters within limits
+925,MR-00231,Sealing jaw inspection and cleaning,Cleaned
+926,MR-00231,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+927,MR-00231,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+928,MR-00231,Vibration level review at main drive,Vibration 2.0 mm/s - within acceptable limit
+929,MR-00231,Pneumatic system leak check and FRL service,Checked - OK
+930,MR-00231,Drive belt tension and wear check,Adjusted to specification
+931,MR-00231,Heater and thermocouple calibration,Calibrated - within tolerance
+932,MR-00231,Film registration sensor verification,Checked - OK
+933,MR-00232,Inspection and fault diagnosis,Excessive radial play detected on drive end bearing. Cage damage visible.
+934,MR-00232,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+935,MR-00232,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+936,MR-00232,Trial run and handover to production,Machine run for 30 min; parameters within limits
+937,MR-00233,Forming and sealing station inspection,Checked - OK
+938,MR-00233,Sealing roller temperature verification,Checked - OK
+939,MR-00233,Indexing gearbox oil level check,Performed as per lubrication chart
+940,MR-00233,Bearing inspection and lubrication,Performed as per lubrication chart
+941,MR-00233,Feeder track and brush inspection,Checked - OK
+942,MR-00233,Vibration level review,Vibration 2.0 mm/s - within acceptable limit
+943,MR-00233,Heater and thermocouple calibration,Calibrated - within tolerance
+944,MR-00234,Air intake filter inspection,Checked - OK
+945,MR-00234,Cooler cleaning and condensate drain check,Cleaned
+946,MR-00235,Inspection and fault diagnosis,Air leak at push-fit connector of jaw cylinder.
+947,MR-00235,Replaced solenoid valve,Completed
+948,MR-00235,Trial run and handover to production,Machine run for 30 min; parameters within limits
+949,MR-00236,Inspection and fault diagnosis,Sensor failed - no output.
+950,MR-00236,Replaced faulty sensor,Completed
+951,MR-00236,Realigned and secured sensor,Completed
+952,MR-00236,Trial run and handover to production,Machine run for 30 min; parameters within limits
+953,MR-00237,Dosing disc and tamping pin inspection,Not performed - PM deferred due to production priority
+954,MR-00237,Vacuum system and filter check,Not performed - PM deferred due to production priority
+955,MR-00238,Sealing jaw inspection and cleaning,Cleaned
+956,MR-00238,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+957,MR-00238,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+958,MR-00238,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+959,MR-00238,Pneumatic system leak check and FRL service,Checked - OK
+960,MR-00238,Drive belt tension and wear check,Checked - OK
+961,MR-00238,Film registration sensor verification,Minor wear observed - monitor
+962,MR-00239,Inspection and fault diagnosis,Excessive radial play detected on drive end bearing. Cage damage visible.
+963,MR-00239,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+964,MR-00239,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+965,MR-00239,Trial run and handover to production,Machine run for 30 min; parameters within limits
+966,MR-00240,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+967,MR-00240,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+968,MR-00240,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+969,MR-00240,Vibration level review at main drive,Vibration 2.5 mm/s - within acceptable limit
+970,MR-00240,Heater and thermocouple calibration,Calibrated - within tolerance
+971,MR-00241,Sealing jaw inspection and cleaning,Not performed - PM deferred due to production priority
+972,MR-00241,Main drive bearing inspection and lubrication,Not performed - PM deferred due to production priority
+973,MR-00241,Lubrication of cam followers and guide rods,Not performed - PM deferred due to production priority
+974,MR-00241,Vibration level review at main drive,Not performed - PM deferred due to production priority
+975,MR-00242,Punch and die inspection,Checked - OK
+976,MR-00242,Turret and cam track lubrication,Performed as per lubrication chart
+977,MR-00242,Bearing inspection,Checked - OK
+978,MR-00242,Vibration level review,Vibration 2.8 mm/s - within acceptable limit
+979,MR-00243,Inspection and fault diagnosis,Bearing outer race found pitted; grease discoloured and dry.
+980,MR-00243,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+981,MR-00243,Trial run and handover to production,Machine run for 30 min; parameters within limits
+982,MR-00244,Forming and sealing station inspection,Checked - OK
+983,MR-00244,Sealing roller temperature verification,Checked - OK
+984,MR-00244,Indexing gearbox oil level check,Performed as per lubrication chart
+985,MR-00244,Feeder track and brush inspection,Checked - OK
+986,MR-00245,Air intake filter inspection,Checked - OK
+987,MR-00245,Cooler cleaning and condensate drain check,Cleaned
+988,MR-00245,Motor bearing greasing,Performed as per lubrication chart
+989,MR-00245,Vibration level review,Vibration 3.1 mm/s - within acceptable limit
+990,MR-00246,Dosing disc and tamping pin inspection,Checked - OK
+991,MR-00246,Vacuum system and filter check,Checked - OK
+992,MR-00246,Indexing gearbox lubrication,Performed as per lubrication chart
+993,MR-00246,Bearing inspection,Checked - OK
+994,MR-00247,Carton magazine and pick-up suction check,Checked - OK
+995,MR-00247,Chain and sprocket lubrication,"Performed; old grease purged, slight discoloration noted"
+996,MR-00247,Leaflet feeder inspection,Checked - OK
+997,MR-00247,Bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+998,MR-00247,Sensor and reject mechanism verification,Checked - OK
+999,MR-00248,Sealing jaw inspection and cleaning,Cleaned
+1000,MR-00248,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1001,MR-00248,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1002,MR-00248,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+1003,MR-00249,Inspection and fault diagnosis,DC bus capacitor degraded.
+1004,MR-00249,Replaced VFD,Completed
+1005,MR-00249,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1006,MR-00250,Inspection and fault diagnosis,Feed track guide out of adjustment.
+1007,MR-00250,Replaced feeder brushes and cleaned feed track,Completed
+1008,MR-00250,Readjusted feed guides as per changeover parts setting,Completed
+1009,MR-00250,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1010,MR-00251,Sealing jaw inspection and cleaning,Cleaned
+1011,MR-00251,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1012,MR-00251,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1013,MR-00251,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+1014,MR-00251,Pneumatic system leak check and FRL service,Checked - OK
+1015,MR-00251,Drive belt tension and wear check,Checked - OK
+1016,MR-00252,Inspection and fault diagnosis,Bearing outer race found pitted; grease discoloured and dry.
+1017,MR-00252,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1018,MR-00252,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1019,MR-00252,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1020,MR-00253,Inspection and fault diagnosis,Feed track guide out of adjustment.
+1021,MR-00253,Readjusted feed guides as per changeover parts setting,Completed
+1022,MR-00253,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1023,MR-00254,Inspection and fault diagnosis,Die bore worn on 3 stations.
+1024,MR-00254,Replaced worn punches and polished tooling,Completed
+1025,MR-00254,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1026,MR-00255,Inspection and fault diagnosis,Product dust accumulation in track.
+1027,MR-00255,Readjusted feed guides as per changeover parts setting,Completed
+1028,MR-00255,Replaced feeder brushes and cleaned feed track,Completed
+1029,MR-00255,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1030,MR-00256,Inspection and fault diagnosis,Grease lines to cam followers blocked with hardened grease; two lubrication points dry. The previous monthly lubrication task had been deferred due to production priority.
+1031,MR-00256,Flushed and cleaned grease lines; relubricated all points with food-grade EP2 grease,Completed
+1032,MR-00256,Replaced two cam follower bearings showing scoring,Completed
+1033,MR-00256,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1034,MR-00257,Punch and die inspection,Minor wear observed - monitor
+1035,MR-00257,Turret and cam track lubrication,"Performed; old grease purged, slight discoloration noted"
+1036,MR-00257,Main motor and drive belt inspection,Adjusted to specification
+1037,MR-00257,Force transducer calibration,Calibrated - within tolerance
+1038,MR-00258,Inspection and fault diagnosis,Changeover parts not set to correct position.
+1039,MR-00258,Reset parameters as per approved recipe,Completed
+1040,MR-00258,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1041,MR-00259,Sealing jaw inspection and cleaning,Cleaned
+1042,MR-00259,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1043,MR-00259,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1044,MR-00259,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+1045,MR-00259,Pneumatic system leak check and FRL service,Checked - OK
+1046,MR-00259,Drive belt tension and wear check,Checked - OK
+1047,MR-00260,Air intake filter inspection,Checked - OK
+1048,MR-00260,Cooler cleaning and condensate drain check,Cleaned
+1049,MR-00261,Inspection and fault diagnosis,Cam followers dry with signs of scoring. Grease of wrong grade found in one point.
+1050,MR-00261,Cleaned and flushed grease lines; relubricated all points with specified EP2 food-grade grease,Completed
+1051,MR-00261,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1052,MR-00262,Inspection and fault diagnosis,Fan filter mat completely blocked.
+1053,MR-00262,Cleaned cooling water strainer and verified flow,Completed
+1054,MR-00262,Replaced cooling fan and cleaned filter mat,Completed
+1055,MR-00262,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1056,MR-00263,Forming and sealing station inspection,Checked - OK
+1057,MR-00263,Sealing roller temperature verification,Checked - OK
+1058,MR-00263,Indexing gearbox oil level check,Performed as per lubrication chart
+1059,MR-00263,Bearing inspection and lubrication,Performed as per lubrication chart
+1060,MR-00263,Feeder track and brush inspection,Checked - OK
+1061,MR-00264,Dosing disc and tamping pin inspection,Checked - OK
+1062,MR-00264,Vacuum system and filter check,Checked - OK
+1063,MR-00265,Sealing jaw inspection and cleaning,Cleaned
+1064,MR-00265,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1065,MR-00265,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1066,MR-00265,Vibration level review at main drive,Vibration 2.5 mm/s - within acceptable limit
+1067,MR-00265,Pneumatic system leak check and FRL service,Checked - OK
+1068,MR-00265,Drive belt tension and wear check,Checked - OK
+1069,MR-00265,Heater and thermocouple calibration,Calibrated - within tolerance
+1070,MR-00266,Inspection and fault diagnosis,Spectrum analysis showed bearing defect frequency (BPFO) peaks.
+1071,MR-00266,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1072,MR-00266,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1073,MR-00266,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1074,MR-00267,Inspection and fault diagnosis,Jaw parallelism out of tolerance; jaw spring tension uneven.
+1075,MR-00267,Replaced worn horizontal sealing jaw set,Completed
+1076,MR-00267,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1077,MR-00268,Sealing jaw inspection and cleaning,Cleaned
+1078,MR-00268,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1079,MR-00268,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1080,MR-00268,Vibration level review at main drive,Vibration 2.3 mm/s - within acceptable limit
+1081,MR-00268,Film registration sensor verification,Checked - OK
+1082,MR-00269,Inspection and fault diagnosis,Loose communication cable at HMI.
+1083,MR-00269,Replaced PLC input module,Completed
+1084,MR-00269,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1085,MR-00270,Inspection and fault diagnosis,Foil lot moisture high.
+1086,MR-00270,Quarantined material lot and replaced with approved lot,Completed
+1087,MR-00270,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1088,MR-00271,Inspection and fault diagnosis,Spectrum analysis showed bearing defect frequency (BPFO) peaks.
+1089,MR-00271,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1090,MR-00271,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1091,MR-00271,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1092,MR-00272,Inspection and fault diagnosis,Motor cooling fan cover clogged with dust.
+1093,MR-00272,Rewound / replaced motor,Completed
+1094,MR-00272,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1095,MR-00273,Punch and die inspection,Checked - OK
+1096,MR-00273,Turret and cam track lubrication,Performed as per lubrication chart
+1097,MR-00273,Bearing inspection,Checked - OK
+1098,MR-00274,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1099,MR-00274,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1100,MR-00274,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1101,MR-00274,Vibration level review at main drive,Vibration 2.0 mm/s - within acceptable limit
+1102,MR-00274,Heater and thermocouple calibration,As-found deviation 5 units; adjusted and recalibrated
+1103,MR-00274,Film registration sensor verification,Checked - OK
+1104,MR-00275,Carton magazine and pick-up suction check,Checked - OK
+1105,MR-00275,Chain and sprocket lubrication,Performed as per lubrication chart
+1106,MR-00275,Leaflet feeder inspection,Checked - OK
+1107,MR-00276,Air intake filter inspection,Minor wear observed - monitor
+1108,MR-00276,Cooler cleaning and condensate drain check,Cleaned
+1109,MR-00277,Forming and sealing station inspection,Checked - OK
+1110,MR-00277,Sealing roller temperature verification,Minor wear observed - monitor
+1111,MR-00277,Indexing gearbox oil level check,Performed as per lubrication chart
+1112,MR-00277,Feeder track and brush inspection,Checked - OK
+1113,MR-00277,Vibration level review,Vibration 1.9 mm/s - within acceptable limit
+1114,MR-00277,Heater and thermocouple calibration,Calibrated - within tolerance
+1115,MR-00278,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1116,MR-00278,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1117,MR-00278,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1118,MR-00278,Vibration level review at main drive,Vibration 1.8 mm/s - within acceptable limit
+1119,MR-00278,Film registration sensor verification,Minor wear observed - monitor
+1120,MR-00279,Dosing disc and tamping pin inspection,Checked - OK
+1121,MR-00279,Vacuum system and filter check,"Not performed - filter stock not available, deferred"
+1122,MR-00279,Indexing gearbox lubrication,Performed as per lubrication chart
+1123,MR-00280,Inspection and fault diagnosis,Excessive radial play detected on drive end bearing. Cage damage visible.
+1124,MR-00280,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1125,MR-00280,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1126,MR-00280,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1127,MR-00281,Inspection and fault diagnosis,Gear tooth wear observed.
+1128,MR-00281,Replaced gearbox oil seal and topped up oil,Completed
+1129,MR-00281,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1130,MR-00282,Inspection and fault diagnosis,Excessive radial play detected on drive end bearing. Cage damage visible.
+1131,MR-00282,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1132,MR-00282,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1133,MR-00283,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1134,MR-00283,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1135,MR-00283,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1136,MR-00283,Vibration level review at main drive,Vibration 2.4 mm/s - within acceptable limit
+1137,MR-00283,Pneumatic system leak check and FRL service,Checked - OK
+1138,MR-00283,Drive belt tension and wear check,Checked - OK
+1139,MR-00283,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1140,MR-00284,Inspection and fault diagnosis,Laminate sealant layer thickness below specification (supplier COA).
+1141,MR-00284,Quarantined material lot and replaced with approved lot,Completed
+1142,MR-00284,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1143,MR-00285,Punch and die inspection,Checked - OK
+1144,MR-00285,Turret and cam track lubrication,Performed as per lubrication chart
+1145,MR-00285,Main motor and drive belt inspection,Checked - OK
+1146,MR-00285,Vibration level review,Vibration 3.1 mm/s - within acceptable limit
+1147,MR-00286,Sealing jaw inspection and cleaning,Cleaned
+1148,MR-00286,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1149,MR-00286,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1150,MR-00286,Vibration level review at main drive,Vibration 2.2 mm/s - within acceptable limit
+1151,MR-00286,Pneumatic system leak check and FRL service,Checked - OK
+1152,MR-00286,Drive belt tension and wear check,Minor wear observed - monitor
+1153,MR-00287,Inspection and fault diagnosis,Recipe parameters manually overridden.
+1154,MR-00287,Reset parameters as per approved recipe,Completed
+1155,MR-00287,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1156,MR-00288,Inspection and fault diagnosis,Changeover parts not set to correct position.
+1157,MR-00288,Reset parameters as per approved recipe,Completed
+1158,MR-00288,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1159,MR-00289,Inspection and fault diagnosis,Die bore worn on 3 stations.
+1160,MR-00289,Replaced worn punches and polished tooling,Completed
+1161,MR-00289,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1162,MR-00290,Air intake filter inspection,Checked - OK
+1163,MR-00290,Cooler cleaning and condensate drain check,Cleaned; minor residue build-up removed
+1164,MR-00290,Motor bearing greasing,"Performed; old grease purged, slight discoloration noted"
+1165,MR-00290,Vibration level review,Vibration 3.1 mm/s - within acceptable limit
+1166,MR-00291,Inspection and fault diagnosis,Changeover parts not set to correct position.
+1167,MR-00291,Reset parameters as per approved recipe,Completed
+1168,MR-00291,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1169,MR-00292,Inspection and fault diagnosis,Bearing running hot; grease contaminated with fine metal particles.
+1170,MR-00292,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1171,MR-00292,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1172,MR-00292,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1173,MR-00293,Inspection and fault diagnosis,Motor cooling fan cover clogged with dust.
+1174,MR-00293,Cleaned motor cooling fins and fan cover,Completed
+1175,MR-00293,Rewound / replaced motor,Completed
+1176,MR-00293,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1177,MR-00294,Inspection and fault diagnosis,Cartridge heater resistance out of specification (open circuit on one element).
+1178,MR-00294,Tightened and replaced heater terminal connectors,Completed
+1179,MR-00294,Replaced sealing heater element and verified temperature profile across jaw,Completed
+1180,MR-00294,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1181,MR-00295,Dosing disc and tamping pin inspection,Minor wear observed - monitor
+1182,MR-00295,Vacuum system and filter check,"Not performed - filter stock not available, deferred"
+1183,MR-00295,Bearing inspection,Checked - OK
+1184,MR-00296,Sealing jaw inspection and cleaning,Cleaned
+1185,MR-00296,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1186,MR-00296,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1187,MR-00296,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+1188,MR-00296,Pneumatic system leak check and FRL service,Checked - OK
+1189,MR-00296,Drive belt tension and wear check,Checked - OK
+1190,MR-00297,Inspection and fault diagnosis,Spectrum analysis showed bearing defect frequency (BPFO) peaks.
+1191,MR-00297,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1192,MR-00297,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1193,MR-00298,Forming and sealing station inspection,Checked - OK
+1194,MR-00298,Sealing roller temperature verification,Minor wear observed - monitor
+1195,MR-00298,Indexing gearbox oil level check,Performed as per lubrication chart
+1196,MR-00298,Bearing inspection and lubrication,Performed as per lubrication chart
+1197,MR-00298,Feeder track and brush inspection,Checked - OK
+1198,MR-00299,Carton magazine and pick-up suction check,Checked - OK
+1199,MR-00299,Chain and sprocket lubrication,Performed as per lubrication chart
+1200,MR-00299,Leaflet feeder inspection,Checked - OK
+1201,MR-00299,Bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+1202,MR-00299,Sensor and reject mechanism verification,Checked - OK
+1203,MR-00300,Sealing jaw inspection and cleaning,Not performed - PM deferred due to production priority
+1204,MR-00300,Main drive bearing inspection and lubrication,Not performed - PM deferred due to production priority
+1205,MR-00300,Lubrication of cam followers and guide rods,Not performed - PM deferred due to production priority
+1206,MR-00300,Vibration level review at main drive,Not performed - PM deferred due to production priority
+1207,MR-00300,Heater and thermocouple calibration,Not performed - PM deferred due to production priority
+1208,MR-00301,Inspection and fault diagnosis,Bearing running hot; grease contaminated with fine metal particles.
+1209,MR-00301,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1210,MR-00301,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1211,MR-00301,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1212,MR-00302,Inspection and fault diagnosis,Product powder accumulation on jaw surface; jaw cleaning not done at changeover.
+1213,MR-00302,Replaced worn horizontal sealing jaw set,Completed
+1214,MR-00302,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1215,MR-00303,Inspection and fault diagnosis,Filter torn.
+1216,MR-00303,Replaced filter,Completed
+1217,MR-00303,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1218,MR-00304,Inspection and fault diagnosis,Laminate sealant layer thickness below specification (supplier COA).
+1219,MR-00304,Quarantined material lot and replaced with approved lot,Completed
+1220,MR-00304,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1221,MR-00305,Punch and die inspection,Not performed - PM deferred due to production priority
+1222,MR-00305,Turret and cam track lubrication,Not performed - PM deferred due to production priority
+1223,MR-00305,Bearing inspection,Not performed - PM deferred due to production priority
+1224,MR-00305,Force transducer calibration,Not performed - PM deferred due to production priority
+1225,MR-00306,Sealing jaw inspection and cleaning,Cleaned
+1226,MR-00306,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1227,MR-00306,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1228,MR-00306,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+1229,MR-00307,Inspection and fault diagnosis,Upper punch tips worn and pitted.
+1230,MR-00307,Replaced worn punches and polished tooling,Completed
+1231,MR-00307,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1232,MR-00308,Inspection and fault diagnosis,Heater element sheath cracked; uneven heating across jaw width.
+1233,MR-00308,Performed seal integrity (leak) test on first packs after repair,Completed
+1234,MR-00308,Replaced sealing heater element and verified temperature profile across jaw,Completed
+1235,MR-00308,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1236,MR-00309,Air intake filter inspection,Checked - OK
+1237,MR-00309,Cooler cleaning and condensate drain check,Cleaned
+1238,MR-00310,Inspection and fault diagnosis,Excessive radial play detected on drive end bearing. Cage damage visible.
+1239,MR-00310,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1240,MR-00310,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1241,MR-00311,Inspection and fault diagnosis,Power supply fluctuation.
+1242,MR-00311,Secured communication cable,Completed
+1243,MR-00311,Replaced PLC input module,Completed
+1244,MR-00311,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1245,MR-00312,Dosing disc and tamping pin inspection,Checked - OK
+1246,MR-00312,Vacuum system and filter check,Checked - OK
+1247,MR-00312,Indexing gearbox lubrication,Performed as per lubrication chart
+1248,MR-00313,Inspection and fault diagnosis,Power supply fluctuation.
+1249,MR-00313,Secured communication cable,Completed
+1250,MR-00313,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1251,MR-00314,Sealing jaw inspection and cleaning,Cleaned
+1252,MR-00314,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1253,MR-00314,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1254,MR-00314,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+1255,MR-00314,Heater and thermocouple calibration,Calibrated - within tolerance
+1256,MR-00315,Forming and sealing station inspection,Checked - OK
+1257,MR-00315,Sealing roller temperature verification,Checked - OK
+1258,MR-00315,Indexing gearbox oil level check,Performed as per lubrication chart
+1259,MR-00315,Feeder track and brush inspection,Checked - OK
+1260,MR-00316,Sealing jaw inspection and cleaning,Cleaned
+1261,MR-00316,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1262,MR-00316,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1263,MR-00316,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+1264,MR-00316,Pneumatic system leak check and FRL service,Adjusted to specification
+1265,MR-00316,Drive belt tension and wear check,Checked - OK
+1266,MR-00316,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1267,MR-00316,Film registration sensor verification,Minor wear observed - monitor
+1268,MR-00317,Inspection and fault diagnosis,Calibration of temperature loop was overdue at time of incident.
+1269,MR-00317,Replaced thermocouple and recalibrated temperature controller loop,Completed
+1270,MR-00317,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1271,MR-00318,Punch and die inspection,Checked - OK
+1272,MR-00318,Turret and cam track lubrication,Performed as per lubrication chart
+1273,MR-00318,Main motor and drive belt inspection,Minor wear observed - monitor
+1274,MR-00318,Bearing inspection,Checked - OK
+1275,MR-00318,Force transducer calibration,Calibrated - within tolerance
+1276,MR-00319,Sealing jaw inspection and cleaning,Cleaned
+1277,MR-00319,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1278,MR-00319,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1279,MR-00319,Vibration level review at main drive,Vibration 2.8 mm/s - within acceptable limit
+1280,MR-00319,Pneumatic system leak check and FRL service,Minor wear observed - monitor
+1281,MR-00319,Drive belt tension and wear check,Checked - OK
+1282,MR-00319,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1283,MR-00319,Film registration sensor verification,Checked - OK
+1284,MR-00320,Air intake filter inspection,Checked - OK
+1285,MR-00320,Cooler cleaning and condensate drain check,Cleaned
+1286,MR-00321,Carton magazine and pick-up suction check,Adjusted to specification
+1287,MR-00321,Chain and sprocket lubrication,"Performed; old grease purged, slight discoloration noted"
+1288,MR-00321,Leaflet feeder inspection,Checked - OK
+1289,MR-00322,Inspection and fault diagnosis,Spectrum analysis showed bearing defect frequency (BPFO) peaks.
+1290,MR-00322,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1291,MR-00322,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1292,MR-00323,Dosing disc and tamping pin inspection,Checked - OK
+1293,MR-00323,Vacuum system and filter check,Checked - OK
+1294,MR-00324,Sealing jaw inspection and cleaning,Cleaned
+1295,MR-00324,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1296,MR-00324,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1297,MR-00324,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+1298,MR-00324,Pneumatic system leak check and FRL service,Checked - OK
+1299,MR-00324,Drive belt tension and wear check,Checked - OK
+1300,MR-00324,Film registration sensor verification,Checked - OK
+1301,MR-00325,Forming and sealing station inspection,Checked - OK
+1302,MR-00325,Sealing roller temperature verification,Checked - OK
+1303,MR-00325,Indexing gearbox oil level check,Performed as per lubrication chart
+1304,MR-00325,Bearing inspection and lubrication,Performed as per lubrication chart
+1305,MR-00325,Feeder track and brush inspection,Adjusted to specification
+1306,MR-00325,Vibration level review,Vibration 1.5 mm/s - within acceptable limit
+1307,MR-00325,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1308,MR-00326,Sealing jaw inspection and cleaning,Cleaned
+1309,MR-00326,Main drive bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+1310,MR-00326,Lubrication of cam followers and guide rods,"Performed; old grease purged, slight discoloration noted"
+1311,MR-00326,Vibration level review at main drive,Vibration 2.3 mm/s - within acceptable limit
+1312,MR-00326,Heater and thermocouple calibration,As-found deviation 6 units; adjusted and recalibrated
+1313,MR-00327,Inspection and fault diagnosis,Gear tooth wear observed.
+1314,MR-00327,Replaced gearbox oil seal and topped up oil,Completed
+1315,MR-00327,Drained and refilled with ISO VG 320 gear oil,Completed
+1316,MR-00327,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1317,MR-00328,Inspection and fault diagnosis,"Belt glazing observed, pulley grooves worn."
+1318,MR-00328,Replaced drive belt and set tension as per manual,Completed
+1319,MR-00328,Checked pulley alignment with laser alignment tool,Completed
+1320,MR-00328,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1321,MR-00329,Inspection and fault diagnosis,Heater element sheath cracked; uneven heating across jaw width.
+1322,MR-00329,Replaced sealing heater element and verified temperature profile across jaw,Completed
+1323,MR-00329,Performed seal integrity (leak) test on first packs after repair,Completed
+1324,MR-00329,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1325,MR-00330,Punch and die inspection,Checked - OK
+1326,MR-00330,Turret and cam track lubrication,Performed as per lubrication chart
+1327,MR-00330,Vibration level review,Vibration 3.1 mm/s - within acceptable limit
+1328,MR-00331,Air intake filter inspection,Checked - OK
+1329,MR-00331,Cooler cleaning and condensate drain check,Cleaned; minor residue build-up removed
+1330,MR-00331,Motor bearing greasing,Performed as per lubrication chart
+1331,MR-00331,Vibration level review,Vibration 3.3 mm/s - within acceptable limit
+1332,MR-00332,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1333,MR-00332,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1334,MR-00332,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1335,MR-00332,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+1336,MR-00332,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1337,MR-00333,Inspection and fault diagnosis,Excessive radial play detected on drive end bearing. Cage damage visible.
+1338,MR-00333,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1339,MR-00333,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1340,MR-00334,Inspection and fault diagnosis,Thermocouple cable insulation damaged near jaw movement point.
+1341,MR-00334,Rerouted thermocouple cable with flexible protective sleeve,Completed
+1342,MR-00334,Replaced thermocouple and recalibrated temperature controller loop,Completed
+1343,MR-00334,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1344,MR-00335,Inspection and fault diagnosis,Spectrum analysis showed bearing defect frequency (BPFO) peaks.
+1345,MR-00335,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1346,MR-00335,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1347,MR-00336,Dosing disc and tamping pin inspection,Checked - OK
+1348,MR-00336,Vacuum system and filter check,"Not performed - filter stock not available, deferred"
+1349,MR-00336,Indexing gearbox lubrication,Performed as per lubrication chart
+1350,MR-00336,Bearing inspection,Checked - OK
+1351,MR-00337,Sealing jaw inspection and cleaning,Cleaned
+1352,MR-00337,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1353,MR-00337,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1354,MR-00337,Vibration level review at main drive,Vibration 2.4 mm/s - within acceptable limit
+1355,MR-00338,Sealing jaw inspection and cleaning,Cleaned
+1356,MR-00338,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1357,MR-00338,Lubrication of cam followers and guide rods,"Performed; old grease purged, slight discoloration noted"
+1358,MR-00338,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+1359,MR-00338,Pneumatic system leak check and FRL service,Checked - OK
+1360,MR-00338,Drive belt tension and wear check,Checked - OK
+1361,MR-00339,Forming and sealing station inspection,Adjusted to specification
+1362,MR-00339,Sealing roller temperature verification,Minor wear observed - monitor
+1363,MR-00339,Indexing gearbox oil level check,Performed as per lubrication chart
+1364,MR-00339,Feeder track and brush inspection,Checked - OK
+1365,MR-00339,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1366,MR-00340,Carton magazine and pick-up suction check,Minor wear observed - monitor
+1367,MR-00340,Chain and sprocket lubrication,Performed as per lubrication chart
+1368,MR-00340,Leaflet feeder inspection,Checked - OK
+1369,MR-00340,Bearing inspection and lubrication,Performed as per lubrication chart
+1370,MR-00340,Sensor and reject mechanism verification,Adjusted to specification
+1371,MR-00341,Inspection and fault diagnosis,Timing belt teeth worn; belt tension below specification.
+1372,MR-00341,Checked pulley alignment with laser alignment tool,Completed
+1373,MR-00341,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1374,MR-00342,Inspection and fault diagnosis,Filter heavily loaded with dust.
+1375,MR-00342,Replaced filter,Completed
+1376,MR-00342,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1377,MR-00343,Punch and die inspection,Checked - OK
+1378,MR-00343,Turret and cam track lubrication,Performed as per lubrication chart
+1379,MR-00343,Main motor and drive belt inspection,Checked - OK
+1380,MR-00343,Bearing inspection,Minor wear observed - monitor
+1381,MR-00344,Sealing jaw inspection and cleaning,Not performed - PM deferred due to production priority
+1382,MR-00344,Main drive bearing inspection and lubrication,Not performed - PM deferred due to production priority
+1383,MR-00344,Lubrication of cam followers and guide rods,Not performed - PM deferred due to production priority
+1384,MR-00344,Vibration level review at main drive,Not performed - PM deferred due to production priority
+1385,MR-00344,Pneumatic system leak check and FRL service,Not performed - PM deferred due to production priority
+1386,MR-00344,Drive belt tension and wear check,Not performed - PM deferred due to production priority
+1387,MR-00344,Heater and thermocouple calibration,Not performed - PM deferred due to production priority
+1388,MR-00345,Air intake filter inspection,Checked - OK
+1389,MR-00345,Cooler cleaning and condensate drain check,Cleaned
+1390,MR-00346,Inspection and fault diagnosis,Solenoid valve sticking intermittently.
+1391,MR-00346,Serviced FRL unit and drained moisture,Completed
+1392,MR-00346,Replaced solenoid valve,Completed
+1393,MR-00346,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1394,MR-00347,Inspection and fault diagnosis,DC bus capacitor degraded.
+1395,MR-00347,Replaced VFD,Completed
+1396,MR-00347,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1397,MR-00348,Inspection and fault diagnosis,PTFE tape on jaw face torn and burnt.
+1398,MR-00348,Replaced PTFE tape and cleaned sealing jaws,Completed
+1399,MR-00348,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1400,MR-00349,Inspection and fault diagnosis,Loose communication cable at HMI.
+1401,MR-00349,Secured communication cable,Completed
+1402,MR-00349,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1403,MR-00350,Dosing disc and tamping pin inspection,Checked - OK
+1404,MR-00350,Vacuum system and filter check,"Not performed - filter stock not available, deferred"
+1405,MR-00351,Sealing jaw inspection and cleaning,Cleaned
+1406,MR-00351,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1407,MR-00351,Lubrication of cam followers and guide rods,"Performed; old grease purged, slight discoloration noted"
+1408,MR-00351,Vibration level review at main drive,Vibration 2.8 mm/s - within acceptable limit
+1409,MR-00351,Pneumatic system leak check and FRL service,Checked - OK
+1410,MR-00351,Drive belt tension and wear check,Checked - OK
+1411,MR-00351,Heater and thermocouple calibration,Calibrated - within tolerance
+1412,MR-00352,Forming and sealing station inspection,Checked - OK
+1413,MR-00352,Sealing roller temperature verification,Checked - OK
+1414,MR-00352,Indexing gearbox oil level check,Performed as per lubrication chart
+1415,MR-00352,Bearing inspection and lubrication,Performed as per lubrication chart
+1416,MR-00352,Feeder track and brush inspection,Checked - OK
+1417,MR-00352,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1418,MR-00353,Sealing jaw inspection and cleaning,Cleaned
+1419,MR-00353,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1420,MR-00353,Lubrication of cam followers and guide rods,"Performed; old grease purged, slight discoloration noted"
+1421,MR-00353,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+1422,MR-00353,Film registration sensor verification,Checked - OK
+1423,MR-00354,Inspection and fault diagnosis,Bearing outer race found pitted; grease discoloured and dry.
+1424,MR-00354,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1425,MR-00354,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1426,MR-00355,Inspection and fault diagnosis,Thermocouple reading 9 C lower than calibrated reference probe.
+1427,MR-00355,Rerouted thermocouple cable with flexible protective sleeve,Completed
+1428,MR-00355,Replaced thermocouple and recalibrated temperature controller loop,Completed
+1429,MR-00355,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1430,MR-00356,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1431,MR-00356,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1432,MR-00356,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1433,MR-00356,Vibration level review at main drive,Vibration 2.5 mm/s - within acceptable limit
+1434,MR-00356,Pneumatic system leak check and FRL service,Checked - OK
+1435,MR-00356,Drive belt tension and wear check,Minor wear observed - monitor
+1436,MR-00356,Heater and thermocouple calibration,As-found deviation 5 units; adjusted and recalibrated
+1437,MR-00356,Film registration sensor verification,Checked - OK
+1438,MR-00357,Air intake filter inspection,Adjusted to specification
+1439,MR-00357,Cooler cleaning and condensate drain check,Cleaned
+1440,MR-00358,Punch and die inspection,Minor wear observed - monitor
+1441,MR-00358,Turret and cam track lubrication,"Performed; old grease purged, slight discoloration noted"
+1442,MR-00358,Force transducer calibration,Calibrated - within tolerance
+1443,MR-00359,Carton magazine and pick-up suction check,Checked - OK
+1444,MR-00359,Chain and sprocket lubrication,Performed as per lubrication chart
+1445,MR-00359,Leaflet feeder inspection,Checked - OK
+1446,MR-00360,Inspection and fault diagnosis,Registration sensor lens dirty; sensitivity drifted.
+1447,MR-00360,Cleaned and re-taught registration sensor,Completed
+1448,MR-00360,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1449,MR-00361,Inspection and fault diagnosis,Filter change overdue.
+1450,MR-00361,Replaced filter,Completed
+1451,MR-00361,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1452,MR-00362,Dosing disc and tamping pin inspection,Minor wear observed - monitor
+1453,MR-00362,Vacuum system and filter check,Minor wear observed - monitor
+1454,MR-00362,Indexing gearbox lubrication,Performed as per lubrication chart
+1455,MR-00363,Sealing jaw inspection and cleaning,Cleaned
+1456,MR-00363,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1457,MR-00363,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1458,MR-00363,Vibration level review at main drive,Vibration 2.4 mm/s - within acceptable limit
+1459,MR-00363,Pneumatic system leak check and FRL service,Checked - OK
+1460,MR-00363,Drive belt tension and wear check,Adjusted to specification
+1461,MR-00363,Heater and thermocouple calibration,Calibrated - within tolerance
+1462,MR-00364,Sealing jaw inspection and cleaning,Cleaned
+1463,MR-00364,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1464,MR-00364,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1465,MR-00364,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+1466,MR-00364,Film registration sensor verification,Checked - OK
+1467,MR-00365,Forming and sealing station inspection,Checked - OK
+1468,MR-00365,Sealing roller temperature verification,Checked - OK
+1469,MR-00365,Indexing gearbox oil level check,Performed as per lubrication chart
+1470,MR-00365,Feeder track and brush inspection,Checked - OK
+1471,MR-00365,Vibration level review,Vibration 1.7 mm/s - within acceptable limit
+1472,MR-00365,Heater and thermocouple calibration,Calibrated - within tolerance
+1473,MR-00366,Inspection and fault diagnosis,Sensor cable damaged.
+1474,MR-00366,Replaced faulty sensor,Completed
+1475,MR-00366,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1476,MR-00367,Punch and die inspection,Checked - OK
+1477,MR-00367,Turret and cam track lubrication,Performed as per lubrication chart
+1478,MR-00367,Main motor and drive belt inspection,Checked - OK
+1479,MR-00367,Bearing inspection,Checked - OK
+1480,MR-00367,Vibration level review,Vibration 2.5 mm/s - within acceptable limit
+1481,MR-00368,Air intake filter inspection,Checked - OK
+1482,MR-00368,Cooler cleaning and condensate drain check,Cleaned
+1483,MR-00368,Motor bearing greasing,Performed as per lubrication chart
+1484,MR-00368,Vibration level review,Vibration 2.8 mm/s - within acceptable limit
+1485,MR-00369,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1486,MR-00369,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1487,MR-00369,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1488,MR-00369,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+1489,MR-00370,Inspection and fault diagnosis,Bearing running hot; grease contaminated with fine metal particles.
+1490,MR-00370,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1491,MR-00370,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1492,MR-00370,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1493,MR-00371,Dosing disc and tamping pin inspection,Checked - OK
+1494,MR-00371,Vacuum system and filter check,Checked - OK
+1495,MR-00371,Bearing inspection,Minor wear observed - monitor
+1496,MR-00372,Inspection and fault diagnosis,Gear tooth wear observed.
+1497,MR-00372,Replaced gearbox oil seal and topped up oil,Completed
+1498,MR-00372,Drained and refilled with ISO VG 320 gear oil,Completed
+1499,MR-00372,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1500,MR-00373,Inspection and fault diagnosis,PLC input module failed.
+1501,MR-00373,Replaced PLC input module,Completed
+1502,MR-00373,Secured communication cable,Completed
+1503,MR-00373,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1504,MR-00374,Sealing jaw inspection and cleaning,Cleaned
+1505,MR-00374,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1506,MR-00374,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1507,MR-00374,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+1508,MR-00375,Carton magazine and pick-up suction check,Checked - OK
+1509,MR-00375,Chain and sprocket lubrication,Performed as per lubrication chart
+1510,MR-00375,Leaflet feeder inspection,Checked - OK
+1511,MR-00375,Bearing inspection and lubrication,Performed as per lubrication chart
+1512,MR-00375,Sensor and reject mechanism verification,Checked - OK
+1513,MR-00376,Sealing jaw inspection and cleaning,Not performed - PM deferred due to production priority
+1514,MR-00376,Main drive bearing inspection and lubrication,Not performed - PM deferred due to production priority
+1515,MR-00376,Lubrication of cam followers and guide rods,Not performed - PM deferred due to production priority
+1516,MR-00376,Vibration level review at main drive,Not performed - PM deferred due to production priority
+1517,MR-00376,Pneumatic system leak check and FRL service,Not performed - PM deferred due to production priority
+1518,MR-00376,Drive belt tension and wear check,Not performed - PM deferred due to production priority
+1519,MR-00377,Forming and sealing station inspection,Checked - OK
+1520,MR-00377,Sealing roller temperature verification,Checked - OK
+1521,MR-00377,Indexing gearbox oil level check,"Performed; old grease purged, slight discoloration noted"
+1522,MR-00377,Bearing inspection and lubrication,Performed as per lubrication chart
+1523,MR-00377,Feeder track and brush inspection,Adjusted to specification
+1524,MR-00378,Inspection and fault diagnosis,Cooling water flow low due to choked strainer.
+1525,MR-00378,Cleaned cooling water strainer and verified flow,Completed
+1526,MR-00378,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1527,MR-00379,Air intake filter inspection,Checked - OK
+1528,MR-00379,Cooler cleaning and condensate drain check,Cleaned
+1529,MR-00380,Punch and die inspection,Checked - OK
+1530,MR-00380,Turret and cam track lubrication,Performed as per lubrication chart
+1531,MR-00381,Inspection and fault diagnosis,Dancer arm tension inconsistent.
+1532,MR-00381,Replaced unwind brake pad and adjusted dancer tension,Completed
+1533,MR-00381,Cleaned and re-taught registration sensor,Completed
+1534,MR-00381,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1535,MR-00382,Sealing jaw inspection and cleaning,Cleaned
+1536,MR-00382,Main drive bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+1537,MR-00382,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1538,MR-00382,Vibration level review at main drive,Vibration 2.8 mm/s - within acceptable limit
+1539,MR-00382,Pneumatic system leak check and FRL service,Checked - OK
+1540,MR-00382,Drive belt tension and wear check,Minor wear observed - monitor
+1541,MR-00383,Inspection and fault diagnosis,Oil seal worn; oil level low.
+1542,MR-00383,Replaced gearbox oil seal and topped up oil,Completed
+1543,MR-00383,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1544,MR-00384,Inspection and fault diagnosis,Film roll unwinding brake worn.
+1545,MR-00384,Cleaned and re-taught registration sensor,Completed
+1546,MR-00384,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1547,MR-00385,Inspection and fault diagnosis,Bearing running hot; grease contaminated with fine metal particles.
+1548,MR-00385,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1549,MR-00385,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1550,MR-00385,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1551,MR-00386,Dosing disc and tamping pin inspection,Checked - OK
+1552,MR-00386,Vacuum system and filter check,Checked - OK
+1553,MR-00386,Indexing gearbox lubrication,Performed as per lubrication chart
+1554,MR-00387,Inspection and fault diagnosis,Bearing running hot; grease contaminated with fine metal particles.
+1555,MR-00387,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1556,MR-00387,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1557,MR-00388,Inspection and fault diagnosis,Panel cooling fan seized.
+1558,MR-00388,Cleaned cooling water strainer and verified flow,Completed
+1559,MR-00388,Replaced cooling fan and cleaned filter mat,Completed
+1560,MR-00388,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1561,MR-00389,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1562,MR-00389,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1563,MR-00389,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1564,MR-00389,Vibration level review at main drive,Vibration 2.8 mm/s - within acceptable limit
+1565,MR-00389,Pneumatic system leak check and FRL service,Checked - OK
+1566,MR-00389,Drive belt tension and wear check,Checked - OK
+1567,MR-00389,Film registration sensor verification,Checked - OK
+1568,MR-00390,Sealing jaw inspection and cleaning,Cleaned
+1569,MR-00390,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1570,MR-00390,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1571,MR-00390,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+1572,MR-00390,Pneumatic system leak check and FRL service,Checked - OK
+1573,MR-00390,Drive belt tension and wear check,Checked - OK
+1574,MR-00390,Heater and thermocouple calibration,Calibrated - within tolerance
+1575,MR-00391,Punch and die inspection,Checked - OK
+1576,MR-00391,Turret and cam track lubrication,Performed as per lubrication chart
+1577,MR-00391,Main motor and drive belt inspection,Checked - OK
+1578,MR-00391,Bearing inspection,Checked - OK
+1579,MR-00391,Force transducer calibration,Calibrated - within tolerance
+1580,MR-00392,Forming and sealing station inspection,Checked - OK
+1581,MR-00392,Sealing roller temperature verification,Minor wear observed - monitor
+1582,MR-00392,Indexing gearbox oil level check,Performed as per lubrication chart
+1583,MR-00392,Feeder track and brush inspection,Minor wear observed - monitor
+1584,MR-00393,Air intake filter inspection,Checked - OK
+1585,MR-00393,Cooler cleaning and condensate drain check,Cleaned
+1586,MR-00394,Sealing jaw inspection and cleaning,Cleaned
+1587,MR-00394,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1588,MR-00394,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1589,MR-00394,Vibration level review at main drive,Vibration 2.4 mm/s - within acceptable limit
+1590,MR-00394,Heater and thermocouple calibration,As-found deviation 3 units; adjusted and recalibrated
+1591,MR-00394,Film registration sensor verification,Checked - OK
+1592,MR-00395,Inspection and fault diagnosis,Motor current 18% above rated value; mechanical binding in drive train found.
+1593,MR-00395,Freed mechanical binding and lubricated drive train,Completed
+1594,MR-00395,Cleaned motor cooling fins and fan cover,Completed
+1595,MR-00395,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1596,MR-00396,Carton magazine and pick-up suction check,Checked - OK
+1597,MR-00396,Chain and sprocket lubrication,Performed as per lubrication chart
+1598,MR-00396,Leaflet feeder inspection,Checked - OK
+1599,MR-00397,Inspection and fault diagnosis,Registration sensor lens dirty; sensitivity drifted.
+1600,MR-00397,Replaced unwind brake pad and adjusted dancer tension,Completed
+1601,MR-00397,Cleaned and re-taught registration sensor,Completed
+1602,MR-00397,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1603,MR-00398,Inspection and fault diagnosis,Foil lot moisture high.
+1604,MR-00398,Quarantined material lot and replaced with approved lot,Completed
+1605,MR-00398,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1606,MR-00399,Inspection and fault diagnosis,VFD heat sink clogged with dust.
+1607,MR-00399,Cleaned VFD heat sink,Completed
+1608,MR-00399,Replaced VFD,Completed
+1609,MR-00399,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1610,MR-00400,Dosing disc and tamping pin inspection,Checked - OK
+1611,MR-00400,Vacuum system and filter check,Checked - OK
+1612,MR-00401,Sealing jaw inspection and cleaning,Cleaned
+1613,MR-00401,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1614,MR-00401,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1615,MR-00401,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+1616,MR-00401,Heater and thermocouple calibration,Calibrated - within tolerance
+1617,MR-00402,Forming and sealing station inspection,Checked - OK
+1618,MR-00402,Sealing roller temperature verification,Adjusted to specification
+1619,MR-00402,Indexing gearbox oil level check,Performed as per lubrication chart
+1620,MR-00402,Bearing inspection and lubrication,Performed as per lubrication chart
+1621,MR-00402,Feeder track and brush inspection,Minor wear observed - monitor
+1622,MR-00402,Vibration level review,Vibration 2.3 mm/s - within acceptable limit
+1623,MR-00402,Heater and thermocouple calibration,Calibrated - within tolerance
+1624,MR-00403,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1625,MR-00403,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1626,MR-00403,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1627,MR-00403,Vibration level review at main drive,Vibration 2.5 mm/s - within acceptable limit
+1628,MR-00403,Film registration sensor verification,Minor wear observed - monitor
+1629,MR-00404,Punch and die inspection,Checked - OK
+1630,MR-00404,Turret and cam track lubrication,Performed as per lubrication chart
+1631,MR-00404,Vibration level review,Vibration 2.7 mm/s - within acceptable limit
+1632,MR-00405,Air intake filter inspection,"Not performed - filter stock not available, deferred"
+1633,MR-00405,Cooler cleaning and condensate drain check,Cleaned
+1634,MR-00405,Motor bearing greasing,Performed as per lubrication chart
+1635,MR-00405,Vibration level review,Vibration 2.9 mm/s - within acceptable limit
+1636,MR-00406,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1637,MR-00406,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1638,MR-00406,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1639,MR-00406,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+1640,MR-00406,Pneumatic system leak check and FRL service,Checked - OK
+1641,MR-00406,Drive belt tension and wear check,Checked - OK
+1642,MR-00407,Inspection and fault diagnosis,Sensor cable damaged.
+1643,MR-00407,Realigned and secured sensor,Completed
+1644,MR-00407,Replaced faulty sensor,Completed
+1645,MR-00407,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1646,MR-00408,Inspection and fault diagnosis,Bearing outer race found pitted; grease discoloured and dry.
+1647,MR-00408,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1648,MR-00408,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1649,MR-00409,Inspection and fault diagnosis,Filter change overdue.
+1650,MR-00409,Replaced filter,Completed
+1651,MR-00409,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1652,MR-00410,Dosing disc and tamping pin inspection,Checked - OK
+1653,MR-00410,Vacuum system and filter check,Minor wear observed - monitor
+1654,MR-00410,Indexing gearbox lubrication,Performed as per lubrication chart
+1655,MR-00410,Bearing inspection,Adjusted to specification
+1656,MR-00411,Inspection and fault diagnosis,Bearing running hot; grease contaminated with fine metal particles.
+1657,MR-00411,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1658,MR-00411,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1659,MR-00411,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1660,MR-00412,Sealing jaw inspection and cleaning,Cleaned
+1661,MR-00412,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1662,MR-00412,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1663,MR-00412,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+1664,MR-00412,Pneumatic system leak check and FRL service,Checked - OK
+1665,MR-00412,Drive belt tension and wear check,Minor wear observed - monitor
+1666,MR-00413,Inspection and fault diagnosis,Bearing outer race found pitted; grease discoloured and dry.
+1667,MR-00413,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1668,MR-00413,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1669,MR-00413,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1670,MR-00414,Forming and sealing station inspection,Minor wear observed - monitor
+1671,MR-00414,Sealing roller temperature verification,Minor wear observed - monitor
+1672,MR-00414,Indexing gearbox oil level check,Performed as per lubrication chart
+1673,MR-00414,Feeder track and brush inspection,Minor wear observed - monitor
+1674,MR-00415,Sealing jaw inspection and cleaning,Cleaned
+1675,MR-00415,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1676,MR-00415,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1677,MR-00415,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+1678,MR-00415,Pneumatic system leak check and FRL service,Minor wear observed - monitor
+1679,MR-00415,Drive belt tension and wear check,Checked - OK
+1680,MR-00416,Inspection and fault diagnosis,Feeder brush worn.
+1681,MR-00416,Readjusted feed guides as per changeover parts setting,Completed
+1682,MR-00416,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1683,MR-00417,Carton magazine and pick-up suction check,Checked - OK
+1684,MR-00417,Chain and sprocket lubrication,Performed as per lubrication chart
+1685,MR-00417,Leaflet feeder inspection,Checked - OK
+1686,MR-00417,Bearing inspection and lubrication,Performed as per lubrication chart
+1687,MR-00417,Sensor and reject mechanism verification,Checked - OK
+1688,MR-00418,Air intake filter inspection,Checked - OK
+1689,MR-00418,Cooler cleaning and condensate drain check,Cleaned
+1690,MR-00419,Punch and die inspection,Checked - OK
+1691,MR-00419,Turret and cam track lubrication,Performed as per lubrication chart
+1692,MR-00419,Main motor and drive belt inspection,Checked - OK
+1693,MR-00419,Bearing inspection,Adjusted to specification
+1694,MR-00420,Inspection and fault diagnosis,Proximity sensor bracket loose; sensing gap out of range.
+1695,MR-00420,Realigned and secured sensor,Completed
+1696,MR-00420,Replaced faulty sensor,Completed
+1697,MR-00420,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1698,MR-00421,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1699,MR-00421,Main drive bearing inspection and lubrication,Not performed - deferred due to production priority
+1700,MR-00421,Lubrication of cam followers and guide rods,Not performed - deferred due to production priority
+1701,MR-00421,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+1702,MR-00422,Inspection and fault diagnosis,Punch length variation found.
+1703,MR-00422,Replaced worn punches and polished tooling,Completed
+1704,MR-00422,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1705,MR-00423,Inspection and fault diagnosis,Foil lot moisture high.
+1706,MR-00423,Quarantined material lot and replaced with approved lot,Completed
+1707,MR-00423,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1708,MR-00424,Sealing jaw inspection and cleaning,Cleaned
+1709,MR-00424,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1710,MR-00424,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1711,MR-00424,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+1712,MR-00424,Film registration sensor verification,Checked - OK
+1713,MR-00425,Inspection and fault diagnosis,Punch length variation found.
+1714,MR-00425,Replaced worn punches and polished tooling,Completed
+1715,MR-00425,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1716,MR-00426,Dosing disc and tamping pin inspection,Minor wear observed - monitor
+1717,MR-00426,Vacuum system and filter check,Checked - OK
+1718,MR-00427,Inspection and fault diagnosis,PLC input module failed.
+1719,MR-00427,Secured communication cable,Completed
+1720,MR-00427,Replaced PLC input module,Completed
+1721,MR-00427,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1722,MR-00428,Inspection and fault diagnosis,Product powder accumulation on jaw surface; jaw cleaning not done at changeover.
+1723,MR-00428,Replaced PTFE tape and cleaned sealing jaws,Completed
+1724,MR-00428,Realigned sealing jaws and adjusted jaw pressure as per manual,Completed
+1725,MR-00428,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1726,MR-00429,Inspection and fault diagnosis,Oil seal worn; oil level low.
+1727,MR-00429,Drained and refilled with ISO VG 320 gear oil,Completed
+1728,MR-00429,Replaced gearbox oil seal and topped up oil,Completed
+1729,MR-00429,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1730,MR-00430,Inspection and fault diagnosis,Product dust accumulation in track.
+1731,MR-00430,Readjusted feed guides as per changeover parts setting,Completed
+1732,MR-00430,Replaced feeder brushes and cleaned feed track,Completed
+1733,MR-00430,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1734,MR-00431,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1735,MR-00431,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1736,MR-00431,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1737,MR-00431,Vibration level review at main drive,Vibration 2.2 mm/s - within acceptable limit
+1738,MR-00431,Heater and thermocouple calibration,Calibrated - within tolerance
+1739,MR-00432,Air intake filter inspection,"Not performed - filter stock not available, deferred"
+1740,MR-00432,Cooler cleaning and condensate drain check,Cleaned; minor residue build-up removed
+1741,MR-00433,Inspection and fault diagnosis,Bearing running hot; grease contaminated with fine metal particles.
+1742,MR-00433,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1743,MR-00433,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1744,MR-00433,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1745,MR-00434,Forming and sealing station inspection,Minor wear observed - monitor
+1746,MR-00434,Sealing roller temperature verification,Checked - OK
+1747,MR-00434,Indexing gearbox oil level check,Performed as per lubrication chart
+1748,MR-00434,Bearing inspection and lubrication,Performed as per lubrication chart
+1749,MR-00434,Feeder track and brush inspection,Minor wear observed - monitor
+1750,MR-00435,Inspection and fault diagnosis,Dancer arm tension inconsistent.
+1751,MR-00435,Cleaned and re-taught registration sensor,Completed
+1752,MR-00435,Replaced unwind brake pad and adjusted dancer tension,Completed
+1753,MR-00435,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1754,MR-00436,Punch and die inspection,Checked - OK
+1755,MR-00436,Turret and cam track lubrication,Performed as per lubrication chart
+1756,MR-00436,Force transducer calibration,Calibrated - within tolerance
+1757,MR-00437,Inspection and fault diagnosis,Upper punch tips worn and pitted.
+1758,MR-00437,Replaced worn punches and polished tooling,Completed
+1759,MR-00437,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1760,MR-00438,Sealing jaw inspection and cleaning,Cleaned
+1761,MR-00438,Main drive bearing inspection and lubrication,Not performed - deferred due to production priority
+1762,MR-00438,Lubrication of cam followers and guide rods,Not performed - deferred due to production priority
+1763,MR-00438,Vibration level review at main drive,Vibration 2.5 mm/s - within acceptable limit
+1764,MR-00438,Pneumatic system leak check and FRL service,Checked - OK
+1765,MR-00438,Drive belt tension and wear check,Checked - OK
+1766,MR-00438,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1767,MR-00438,Film registration sensor verification,Adjusted to specification
+1768,MR-00439,Inspection and fault diagnosis,Sealing jaws misaligned by approx. 0.4 mm; serrations worn on one side.
+1769,MR-00439,Replaced worn horizontal sealing jaw set,Completed
+1770,MR-00439,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1771,MR-00440,Carton magazine and pick-up suction check,Checked - OK
+1772,MR-00440,Chain and sprocket lubrication,"Performed; old grease purged, slight discoloration noted"
+1773,MR-00440,Leaflet feeder inspection,Checked - OK
+1774,MR-00441,Inspection and fault diagnosis,Cam followers dry with signs of scoring. Grease of wrong grade found in one point.
+1775,MR-00441,Replaced automatic lubricator cartridge,Completed
+1776,MR-00441,Cleaned and flushed grease lines; relubricated all points with specified EP2 food-grade grease,Completed
+1777,MR-00441,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1778,MR-00442,Inspection and fault diagnosis,Punch length variation found.
+1779,MR-00442,Replaced worn punches and polished tooling,Completed
+1780,MR-00442,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1781,MR-00443,Inspection and fault diagnosis,Bearing outer race found pitted; grease discoloured and dry.
+1782,MR-00443,Replaced drive end bearing and re-greased as per lubrication chart,Completed
+1783,MR-00443,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1784,MR-00443,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1785,MR-00444,Dosing disc and tamping pin inspection,Minor wear observed - monitor
+1786,MR-00444,Vacuum system and filter check,Checked - OK
+1787,MR-00444,Indexing gearbox lubrication,Performed as per lubrication chart
+1788,MR-00445,Inspection and fault diagnosis,Registration sensor lens dirty; sensitivity drifted.
+1789,MR-00445,Replaced unwind brake pad and adjusted dancer tension,Completed
+1790,MR-00445,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1791,MR-00446,Inspection and fault diagnosis,Air leak at push-fit connector of jaw cylinder.
+1792,MR-00446,Serviced FRL unit and drained moisture,Completed
+1793,MR-00446,Replaced leaking fittings and pneumatic tubing,Completed
+1794,MR-00446,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1795,MR-00447,Sealing jaw inspection and cleaning,Cleaned
+1796,MR-00447,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1797,MR-00447,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1798,MR-00447,Vibration level review at main drive,Vibration 2.7 mm/s - within acceptable limit
+1799,MR-00447,Pneumatic system leak check and FRL service,Minor wear observed - monitor
+1800,MR-00447,Drive belt tension and wear check,Checked - OK
+1801,MR-00447,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1802,MR-00448,Inspection and fault diagnosis,Filter torn.
+1803,MR-00448,Replaced filter,Completed
+1804,MR-00448,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1805,MR-00449,Inspection and fault diagnosis,Cooling water flow low due to choked strainer.
+1806,MR-00449,Cleaned cooling water strainer and verified flow,Completed
+1807,MR-00449,Replaced cooling fan and cleaned filter mat,Completed
+1808,MR-00449,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1809,MR-00450,Sealing jaw inspection and cleaning,Not performed - PM deferred due to production priority
+1810,MR-00450,Main drive bearing inspection and lubrication,Not performed - PM deferred due to production priority
+1811,MR-00450,Lubrication of cam followers and guide rods,Not performed - PM deferred due to production priority
+1812,MR-00450,Vibration level review at main drive,Not performed - PM deferred due to production priority
+1813,MR-00450,Pneumatic system leak check and FRL service,Not performed - PM deferred due to production priority
+1814,MR-00450,Drive belt tension and wear check,Not performed - PM deferred due to production priority
+1815,MR-00450,Film registration sensor verification,Not performed - PM deferred due to production priority
+1816,MR-00451,Air intake filter inspection,Checked - OK
+1817,MR-00451,Cooler cleaning and condensate drain check,Cleaned; minor residue build-up removed
+1818,MR-00451,Motor bearing greasing,Performed as per lubrication chart
+1819,MR-00451,Vibration level review,Vibration 2.8 mm/s - within acceptable limit
+1820,MR-00452,Forming and sealing station inspection,Checked - OK
+1821,MR-00452,Sealing roller temperature verification,Minor wear observed - monitor
+1822,MR-00452,Indexing gearbox oil level check,Performed as per lubrication chart
+1823,MR-00452,Feeder track and brush inspection,Checked - OK
+1824,MR-00452,Vibration level review,Vibration 2.1 mm/s - within acceptable limit
+1825,MR-00452,Heater and thermocouple calibration,Calibrated - within tolerance
+1826,MR-00453,Sealing jaw inspection and cleaning,Not performed - PM deferred due to production priority
+1827,MR-00453,Main drive bearing inspection and lubrication,Not performed - PM deferred due to production priority
+1828,MR-00453,Lubrication of cam followers and guide rods,Not performed - PM deferred due to production priority
+1829,MR-00453,Vibration level review at main drive,Not performed - PM deferred due to production priority
+1830,MR-00453,Heater and thermocouple calibration,Not performed - PM deferred due to production priority
+1831,MR-00454,Punch and die inspection,Adjusted to specification
+1832,MR-00454,Turret and cam track lubrication,Performed as per lubrication chart
+1833,MR-00454,Main motor and drive belt inspection,Checked - OK
+1834,MR-00454,Bearing inspection,Checked - OK
+1835,MR-00454,Vibration level review,Vibration 2.9 mm/s - within acceptable limit
+1836,MR-00455,Inspection and fault diagnosis,Excessive radial play detected on drive end bearing. Cage damage visible.
+1837,MR-00455,Performed vibration analysis after bearing replacement to confirm values within limit,Completed
+1838,MR-00455,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1839,MR-00456,Inspection and fault diagnosis,Upper punch tips worn and pitted.
+1840,MR-00456,Replaced worn punches and polished tooling,Completed
+1841,MR-00456,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1842,MR-00457,Inspection and fault diagnosis,Sensor cable damaged.
+1843,MR-00457,Replaced faulty sensor,Completed
+1844,MR-00457,Realigned and secured sensor,Completed
+1845,MR-00457,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1846,MR-00458,Inspection and fault diagnosis,Solenoid valve sticking intermittently.
+1847,MR-00458,Serviced FRL unit and drained moisture,Completed
+1848,MR-00458,Replaced leaking fittings and pneumatic tubing,Completed
+1849,MR-00458,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1850,MR-00459,Inspection and fault diagnosis,Proximity sensor bracket loose; sensing gap out of range.
+1851,MR-00459,Replaced faulty sensor,Completed
+1852,MR-00459,Realigned and secured sensor,Completed
+1853,MR-00459,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1854,MR-00460,Sealing jaw inspection and cleaning,Cleaned
+1855,MR-00460,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1856,MR-00460,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1857,MR-00460,Vibration level review at main drive,Vibration 2.2 mm/s - within acceptable limit
+1858,MR-00460,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1859,MR-00461,Dosing disc and tamping pin inspection,Checked - OK
+1860,MR-00461,Vacuum system and filter check,Adjusted to specification
+1861,MR-00461,Bearing inspection,Checked - OK
+1862,MR-00462,Inspection and fault diagnosis,Loose communication cable at HMI.
+1863,MR-00462,Replaced PLC input module,Completed
+1864,MR-00462,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1865,MR-00463,Carton magazine and pick-up suction check,Checked - OK
+1866,MR-00463,Chain and sprocket lubrication,Performed as per lubrication chart
+1867,MR-00463,Leaflet feeder inspection,Checked - OK
+1868,MR-00463,Bearing inspection and lubrication,Performed as per lubrication chart
+1869,MR-00463,Sensor and reject mechanism verification,Checked - OK
+1870,MR-00464,Inspection and fault diagnosis,Timing belt teeth worn; belt tension below specification.
+1871,MR-00464,Checked pulley alignment with laser alignment tool,Completed
+1872,MR-00464,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1873,MR-00465,Inspection and fault diagnosis,Thermocouple cable insulation damaged near jaw movement point.
+1874,MR-00465,Replaced thermocouple and recalibrated temperature controller loop,Completed
+1875,MR-00465,Rerouted thermocouple cable with flexible protective sleeve,Completed
+1876,MR-00465,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1877,MR-00466,Inspection and fault diagnosis,Drive end bearing showing early-stage wear; grease contaminated with fine powder.
+1878,MR-00466,Replaced main drive end bearing (BRG-6205-2RS) and re-greased,Completed
+1879,MR-00466,Post-repair vibration check: 2.3 mm/s,Completed
+1880,MR-00466,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1881,MR-00467,Inspection and fault diagnosis,Wrong oil grade topped up.
+1882,MR-00467,Replaced gearbox oil seal and topped up oil,Completed
+1883,MR-00467,Drained and refilled with ISO VG 320 gear oil,Completed
+1884,MR-00467,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1885,MR-00468,Sealing jaw inspection and cleaning,Cleaned; minor residue build-up removed
+1886,MR-00468,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1887,MR-00468,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1888,MR-00468,Vibration level review at main drive,Vibration 2.8 mm/s - within acceptable limit
+1889,MR-00468,Pneumatic system leak check and FRL service,Checked - OK
+1890,MR-00468,Drive belt tension and wear check,Checked - OK
+1891,MR-00468,Film registration sensor verification,Minor wear observed - monitor
+1892,MR-00469,Forming and sealing station inspection,Checked - OK
+1893,MR-00469,Sealing roller temperature verification,Checked - OK
+1894,MR-00469,Indexing gearbox oil level check,Performed as per lubrication chart
+1895,MR-00469,Bearing inspection and lubrication,Performed as per lubrication chart
+1896,MR-00469,Feeder track and brush inspection,Minor wear observed - monitor
+1897,MR-00470,Sealing jaw inspection and cleaning,Cleaned
+1898,MR-00470,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1899,MR-00470,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1900,MR-00470,Vibration level review at main drive,Vibration 2.1 mm/s - within acceptable limit
+1901,MR-00470,Pneumatic system leak check and FRL service,Checked - OK
+1902,MR-00470,Drive belt tension and wear check,Checked - OK
+1903,MR-00470,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1904,MR-00471,Air intake filter inspection,Minor wear observed - monitor
+1905,MR-00471,Cooler cleaning and condensate drain check,Cleaned
+1906,MR-00472,Inspection and fault diagnosis,Winding insulation resistance low.
+1907,MR-00472,Rewound / replaced motor,Completed
+1908,MR-00472,Cleaned motor cooling fins and fan cover,Completed
+1909,MR-00472,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1910,MR-00473,Inspection and fault diagnosis,Motor cooling fan cover clogged with dust.
+1911,MR-00473,Rewound / replaced motor,Completed
+1912,MR-00473,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1913,MR-00474,Punch and die inspection,Checked - OK
+1914,MR-00474,Turret and cam track lubrication,Performed as per lubrication chart
+1915,MR-00475,Inspection and fault diagnosis,Sealing jaws misaligned by approx. 0.4 mm; serrations worn on one side.
+1916,MR-00475,Replaced worn horizontal sealing jaw set,Completed
+1917,MR-00475,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1918,MR-00476,Inspection and fault diagnosis,Laminate sealant layer thickness below specification (supplier COA).
+1919,MR-00476,Quarantined material lot and replaced with approved lot,Completed
+1920,MR-00476,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1921,MR-00477,Dosing disc and tamping pin inspection,Not performed - PM deferred due to production priority
+1922,MR-00477,Vacuum system and filter check,Not performed - PM deferred due to production priority
+1923,MR-00477,Indexing gearbox lubrication,Not performed - PM deferred due to production priority
+1924,MR-00478,Sealing jaw inspection and cleaning,Cleaned
+1925,MR-00478,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1926,MR-00478,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1927,MR-00478,Vibration level review at main drive,Vibration 1.9 mm/s - within acceptable limit
+1928,MR-00478,Pneumatic system leak check and FRL service,Checked - OK
+1929,MR-00478,Drive belt tension and wear check,Adjusted to specification
+1930,MR-00478,Heater and thermocouple calibration,Calibrated - within tolerance
+1931,MR-00478,Film registration sensor verification,Checked - OK
+1932,MR-00479,Sealing jaw inspection and cleaning,Cleaned
+1933,MR-00479,Main drive bearing inspection and lubrication,"Performed; old grease purged, slight discoloration noted"
+1934,MR-00479,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1935,MR-00479,Vibration level review at main drive,Vibration 2.6 mm/s - within acceptable limit
+1936,MR-00479,Heater and thermocouple calibration,Calibrated - within tolerance
+1937,MR-00480,Forming and sealing station inspection,Minor wear observed - monitor
+1938,MR-00480,Sealing roller temperature verification,Checked - OK
+1939,MR-00480,Indexing gearbox oil level check,Performed as per lubrication chart
+1940,MR-00480,Feeder track and brush inspection,Minor wear observed - monitor
+1941,MR-00481,Air intake filter inspection,Checked - OK
+1942,MR-00481,Cooler cleaning and condensate drain check,Cleaned
+1943,MR-00482,Punch and die inspection,Minor wear observed - monitor
+1944,MR-00482,Turret and cam track lubrication,Performed as per lubrication chart
+1945,MR-00482,Main motor and drive belt inspection,Checked - OK
+1946,MR-00482,Bearing inspection,Checked - OK
+1947,MR-00482,Force transducer calibration,Calibrated - within tolerance
+1948,MR-00483,Carton magazine and pick-up suction check,Checked - OK
+1949,MR-00483,Chain and sprocket lubrication,Performed as per lubrication chart
+1950,MR-00483,Leaflet feeder inspection,Checked - OK
+1951,MR-00484,Sealing jaw inspection and cleaning,Cleaned; PTFE tape replaced. Minor powder build-up on jaw face.
+1952,MR-00484,Main drive bearing inspection and lubrication,Bearing inspected - slight noise at drive end; lubricated. Monitor.
+1953,MR-00484,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1954,MR-00484,Vibration level review at main drive,Vibration 4.1 mm/s - within acceptable zone but above post-repair baseline of 2.3 mm/s; monitor
+1955,MR-00484,Pneumatic system leak check and FRL service,Checked - OK
+1956,MR-00484,Heater and thermocouple calibration,"Not performed - deferred, calibration technician unavailable"
+1957,MR-00485,Inspection and fault diagnosis,Heater terminal connection loose and discoloured due to overheating.
+1958,MR-00485,Tightened and replaced heater terminal connectors,In Progress
+1959,MR-00485,Performed seal integrity (leak) test on first packs after repair,In Progress
+1960,MR-00485,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1961,MR-00486,Inspection and fault diagnosis,Oil seal worn; oil level low.
+1962,MR-00486,Drained and refilled with ISO VG 320 gear oil,In Progress
+1963,MR-00486,Trial run and handover to production,Machine run for 30 min; parameters within limits
+1964,MR-00487,Dosing disc and tamping pin inspection,Checked - OK
+1965,MR-00487,Vacuum system and filter check,Checked - OK
+1966,MR-00487,Indexing gearbox lubrication,Performed as per lubrication chart
+1967,MR-00488,Sealing jaw inspection and cleaning,Cleaned
+1968,MR-00488,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1969,MR-00488,Lubrication of cam followers and guide rods,"Performed; old grease purged, slight discoloration noted"
+1970,MR-00488,Vibration level review at main drive,Vibration 2.5 mm/s - within acceptable limit
+1971,MR-00489,Sealing jaw inspection and cleaning,Cleaned
+1972,MR-00489,Main drive bearing inspection and lubrication,Performed as per lubrication chart
+1973,MR-00489,Lubrication of cam followers and guide rods,Performed as per lubrication chart
+1974,MR-00489,Vibration level review at main drive,Vibration 2.0 mm/s - within acceptable limit
+1975,MR-00489,Pneumatic system leak check and FRL service,Checked - OK
+1976,MR-00489,Drive belt tension and wear check,Adjusted to specification
+1977,MR-00490,Forming and sealing station inspection,Checked - OK
+1978,MR-00490,Sealing roller temperature verification,Minor wear observed - monitor
+1979,MR-00490,Indexing gearbox oil level check,Performed as per lubrication chart
+1980,MR-00490,Bearing inspection and lubrication,Performed as per lubrication chart
+1981,MR-00490,Feeder track and brush inspection,Minor wear observed - monitor
+1982,MR-00490,Vibration level review,Vibration 1.7 mm/s - within acceptable limit
+1983,MR-00490,Heater and thermocouple calibration,Calibrated - within tolerance

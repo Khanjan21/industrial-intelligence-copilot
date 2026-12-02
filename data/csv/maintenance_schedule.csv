@@ -1,0 +1,51 @@
+schedule_id,machine_id,task,frequency_days,last_done_date,next_due_date,status,procedure_doc_id
+PMS-0001,PKG-201,Sealing jaw inspection and cleaning,30,2026-12-01,2026-12-31,Scheduled,WI-FFS-001
+PMS-0002,PKG-201,Main drive bearing inspection and lubrication,30,2026-12-01,2026-12-31,Scheduled,SOP-MNT-004
+PMS-0003,PKG-201,Lubrication of cam followers and guide rods,30,2026-12-01,2026-12-31,Scheduled,SOP-MNT-003
+PMS-0004,PKG-201,Vibration level review at main drive,30,2026-12-01,2026-12-31,Scheduled,SOP-MNT-005
+PMS-0005,PKG-201,Pneumatic system leak check and FRL service,60,2026-12-01,2027-01-30,Scheduled,MAN-FFS-200
+PMS-0006,PKG-201,Drive belt tension and wear check,60,2026-12-01,2027-01-30,Scheduled,MAN-FFS-200
+PMS-0007,PKG-201,Heater and thermocouple calibration,90,2026-10-30,2027-01-28,Scheduled,SOP-MNT-007
+PMS-0008,PKG-201,Film registration sensor verification,90,2026-10-03,2027-01-01,Scheduled,WI-FFS-002
+PMS-0009,PKG-202,Sealing jaw inspection and cleaning,30,2026-11-28,2026-12-28,Scheduled,WI-FFS-001
+PMS-0010,PKG-202,Main drive bearing inspection and lubrication,30,2026-11-28,2026-12-28,Scheduled,SOP-MNT-004
+PMS-0011,PKG-202,Lubrication of cam followers and guide rods,30,2026-11-28,2026-12-28,Scheduled,SOP-MNT-003
+PMS-0012,PKG-202,Vibration level review at main drive,30,2026-11-28,2026-12-28,Scheduled,SOP-MNT-005
+PMS-0013,PKG-202,Pneumatic system leak check and FRL service,60,2026-10-27,2026-12-26,Scheduled,MAN-FFS-200
+PMS-0014,PKG-202,Drive belt tension and wear check,60,2026-10-27,2026-12-26,Scheduled,MAN-FFS-200
+PMS-0015,PKG-202,Heater and thermocouple calibration,90,2026-10-27,2027-01-25,Scheduled,SOP-MNT-007
+PMS-0016,PKG-202,Film registration sensor verification,90,2026-10-27,2027-01-25,Scheduled,WI-FFS-002
+PMS-0017,PKG-204,Sealing jaw inspection and cleaning,30,2026-11-14,2026-12-14,Scheduled,WI-FFS-001
+PMS-0018,PKG-204,Main drive bearing inspection and lubrication,30,2026-11-14,2026-12-14,Scheduled,SOP-MNT-004
+PMS-0019,PKG-204,Lubrication of cam followers and guide rods,30,2026-11-14,2026-12-14,Scheduled,SOP-MNT-003
+PMS-0020,PKG-204,Vibration level review at main drive,30,2026-11-14,2026-12-14,Scheduled,SOP-MNT-005
+PMS-0021,PKG-204,Pneumatic system leak check and FRL service,60,2026-11-14,2027-01-13,Scheduled,MAN-FFS-200
+PMS-0022,PKG-204,Drive belt tension and wear check,60,2026-10-05,2026-12-04,Due soon,MAN-FFS-200
+PMS-0023,PKG-204,Heater and thermocouple calibration,90,2026-05-15,2026-08-13,Overdue,SOP-MNT-007
+PMS-0024,PKG-204,Film registration sensor verification,90,2026-08-12,2026-11-10,Overdue,WI-FFS-002
+PMS-0025,BLS-101,Forming and sealing station inspection,30,2026-12-02,2027-01-01,Scheduled,WI-BLS-001
+PMS-0026,BLS-101,Sealing roller temperature verification,30,2026-12-02,2027-01-01,Scheduled,SOP-MNT-007
+PMS-0027,BLS-101,Indexing gearbox oil level check,30,2026-12-02,2027-01-01,Scheduled,SOP-MNT-003
+PMS-0028,BLS-101,Bearing inspection and lubrication,45,2026-12-02,2027-01-16,Scheduled,SOP-MNT-004
+PMS-0029,BLS-101,Feeder track and brush inspection,30,2026-12-02,2027-01-01,Scheduled,MAN-BLS-100
+PMS-0030,BLS-101,Vibration level review,90,2026-12-02,2027-03-02,Scheduled,SOP-MNT-005
+PMS-0031,BLS-101,Heater and thermocouple calibration,90,2026-12-02,2027-03-02,Scheduled,SOP-MNT-007
+PMS-0032,CTN-301,Carton magazine and pick-up suction check,30,2026-11-12,2026-12-12,Scheduled,MAN-CTN-300
+PMS-0033,CTN-301,Chain and sprocket lubrication,30,2026-11-12,2026-12-12,Scheduled,SOP-MNT-003
+PMS-0034,CTN-301,Leaflet feeder inspection,30,2026-11-12,2026-12-12,Scheduled,MAN-CTN-300
+PMS-0035,CTN-301,Bearing inspection and lubrication,60,2026-10-01,2026-11-30,Overdue,SOP-MNT-004
+PMS-0036,CTN-301,Sensor and reject mechanism verification,60,2026-10-01,2026-11-30,Overdue,MAN-CTN-300
+PMS-0037,TPR-601,Punch and die inspection,30,2026-11-07,2026-12-07,Due soon,WI-TPR-001
+PMS-0038,TPR-601,Turret and cam track lubrication,30,2026-11-07,2026-12-07,Due soon,SOP-MNT-003
+PMS-0039,TPR-601,Main motor and drive belt inspection,60,2026-11-07,2027-01-06,Scheduled,MAN-TPR-600
+PMS-0040,TPR-601,Bearing inspection,60,2026-11-07,2027-01-06,Scheduled,SOP-MNT-004
+PMS-0041,TPR-601,Vibration level review,90,2026-09-10,2026-12-09,Due soon,SOP-MNT-005
+PMS-0042,TPR-601,Force transducer calibration,90,2026-11-07,2027-02-05,Scheduled,SOP-MNT-007
+PMS-0043,CPF-651,Dosing disc and tamping pin inspection,30,2026-11-27,2026-12-27,Scheduled,MAN-CPF-650
+PMS-0044,CPF-651,Vacuum system and filter check,30,2026-11-27,2026-12-27,Scheduled,MAN-CPF-650
+PMS-0045,CPF-651,Indexing gearbox lubrication,60,2026-11-27,2027-01-26,Scheduled,SOP-MNT-003
+PMS-0046,CPF-651,Bearing inspection,90,2026-09-28,2026-12-27,Scheduled,SOP-MNT-004
+PMS-0047,CMP-01,Air intake filter inspection,30,2026-11-05,2026-12-05,Due soon,MAN-UTL-CMP
+PMS-0048,CMP-01,Cooler cleaning and condensate drain check,30,2026-11-05,2026-12-05,Due soon,MAN-UTL-CMP
+PMS-0049,CMP-01,Motor bearing greasing,90,2026-09-06,2026-12-05,Due soon,SOP-MNT-003
+PMS-0050,CMP-01,Vibration level review,90,2026-09-06,2026-12-05,Due soon,SOP-MNT-005

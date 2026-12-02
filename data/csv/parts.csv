@@ -1,0 +1,49 @@
+part_no,description,category,applicable_machine_types,unit_cost_inr,typical_life_hours
+BRG-6205-2RS,Deep groove ball bearing 6205-2RS (main drive),Bearing,"FFS,CNV,BLD",850,12000
+BRG-6206-ZZ,Deep groove ball bearing 6206-ZZ,Bearing,"BLS,CTN,CPF,AHU",980,12000
+BRG-6308-C3,Deep groove ball bearing 6308-C3 (motor),Bearing,"GRN,FBD,CMP,TPR",2400,20000
+BRG-NU210,Cylindrical roller bearing NU210 (turret),Bearing,TPR,5200,18000
+HTR-FFS-250W,Sealing jaw cartridge heater 250 W,Heater,FFS,3200,6000
+HTR-BLS-1KW,Sealing roller heater 1 kW,Heater,BLS,7800,8000
+HTR-FBD-15KW,Inlet air heater bank 15 kW,Heater,FBD,42000,30000
+COIL-IND-450,Induction sealing head coil assembly,Heater,IND,68000,25000
+TC-K-150,Type-K thermocouple 150 mm,Sensor,"FFS,BLS,FBD,CTG",1450,8000
+RTD-PT100,PT100 RTD temperature probe,Sensor,"FBD,CTG,CHL",2600,15000
+JAW-FFS-H,Horizontal sealing jaw set (serrated),Sealing,FFS,24500,9000
+JAW-FFS-V,Vertical sealing jaw,Sealing,FFS,16800,9000
+PTFE-TAPE-25,PTFE coated tape 25 mm for sealing jaws,Consumable,"FFS,BLS",650,500
+BLT-HTD-8M,HTD-8M timing belt (main drive),Belt,"FFS,TPR,CTN",2100,8000
+BLT-V-B52,V-belt B52,Belt,"AHU,CNV",540,6000
+BLT-CNV-PU,PU conveyor belt 300 mm,Belt,"CNV,CKW,LBL",6800,10000
+CYL-PNU-32,Pneumatic cylinder 32 mm bore (jaw actuation),Pneumatic,"FFS,BLS,CTN",5400,15000
+VLV-SOL-5/2,5/2 solenoid valve 24 VDC,Pneumatic,"FFS,BLS,CTN,CPF,FIL",3900,15000
+FRL-UNIT-1/2,Filter regulator lubricator unit 1/2 inch,Pneumatic,"FFS,BLS,CTN,CPF",4600,20000
+SNS-PE-REG,Photo-electric registration mark sensor,Sensor,"FFS,BLS,LBL",7200,20000
+SNS-PROX-M12,Inductive proximity sensor M12,Sensor,"CTN,CPF,BLD,CNV,CKW,TPR",1800,25000
+LC-CKW-6KG,Load cell 6 kg (weigh cell),Sensor,CKW,18500,30000
+MTR-FAN-120,Panel cooling fan 120 mm,Electrical,"FFS,BLS,IND,CMP,CHL",950,15000
+MTR-AC-2.2KW,AC induction motor 2.2 kW,Electrical,"FFS,CNV,CTN,TPR",18500,40000
+VFD-2.2KW,Variable frequency drive 2.2 kW,Electrical,"CTN,FIL,GRN,CMP,AHU",26000,50000
+PLC-IO-16,PLC digital input module 16 ch,Electrical,"FFS,BLS,CTN,LBL,CKW,IND,TPR",14500,60000
+GBX-OIL-320,Gear oil ISO VG 320 (5 L),Lubricant,"BLS,CPF,FIL,GRN,BLD,CTG",2200,
+GRS-EP2-FG,Food-grade EP2 grease (400 g cartridge),Lubricant,"FFS,BLS,CTN,TPR,CPF,CNV,AHU,CMP,FBD",780,
+SEAL-MECH-45,Mechanical seal 45 mm,Sealing,"GRN,CHL",9800,12000
+ORING-VITON-K,Viton O-ring kit,Sealing,"FIL,FBD,GRN",1250,4000
+PST-SEAL-FIL,Piston seal set for filling pump,Sealing,FIL,4300,3000
+NZL-FIL-6MM,Filling nozzle 6 mm,Nozzle,FIL,3100,8000
+NZL-SPRAY-1.2,Spray gun nozzle 1.2 mm,Nozzle,CTG,5600,4000
+FLT-BAG-FBD,Finger bag filter (polyester),Filter,FBD,14500,3000
+FLT-PRE-G4,G4 pre-filter panel,Filter,"AHU,CMP",1100,2000
+FLT-FINE-F9,F9 fine filter bag,Filter,AHU,4200,4000
+FLT-VAC-CPF,Vacuum line filter element,Filter,CPF,900,2000
+PNCH-D-SET,D-tooling punch and die set (45 station),Tooling,TPR,185000,5000
+PNCH-UPPER,Upper punch D-type (single),Tooling,TPR,3800,5000
+DSC-DOSING,Dosing disc,Tooling,CPF,46000,10000
+CPL-JAW-L100,Jaw coupling L100 with spider,Coupling,"FFS,GRN,CMP,TPR",1900,15000
+CHN-ROLLER-08B,Roller chain 08B (per metre),Drive,"CTN,BLD,LBL",1300,10000
+GBX-SEAL-KIT,Gearbox oil seal kit,Sealing,"BLS,CPF,GRN,BLD,CTG,FIL",2400,10000
+REF-R407C,Refrigerant R407C (per kg),Consumable,CHL,1600,
+TUBE-PERI-SIL,Peristaltic pump silicone tube,Consumable,CTG,2900,1500
+BRUSH-FEED-BLS,Feeder brush set,Tooling,BLS,3600,3000
+PLATE-PEEL-LBL,Label peel plate,Tooling,LBL,2700,10000
+ROLLER-LBL-WIPE,Label wipe-down roller,Tooling,LBL,1850,6000

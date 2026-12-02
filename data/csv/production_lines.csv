@@ -1,0 +1,7 @@
+line_id,plant_id,line_name,area
+L-CMP-01,PLT-HYD,Compression Hall A,Manufacturing
+L-CAP-01,PLT-HYD,Capsule Filling Room,Manufacturing
+L-BLS-01,PLT-HYD,Blister Packing Line 1,Packaging
+L-UTL-01,PLT-HYD,Utilities Block,Utilities
+L-PKG-01,PLT-VZG,Sachet Packaging Line 1,Packaging
+L-PKG-02,PLT-VZG,Sachet Packaging Line 2,Packaging

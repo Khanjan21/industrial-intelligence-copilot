@@ -1,0 +1,9 @@
+machine_id,machine_name,type_code,machine_type,manufacturer,model,serial_no,line_id,install_date,criticality,status,pm_frequency_days,manual_doc_id,notes
+PKG-201,Sachet Packing Machine 1,FFS,Vertical Form-Fill-Seal Sachet Packaging Machine,SealPro Packaging Systems,VFFS-200,VFFS200-2017-1000,L-PKG-01,2017-03-14,A,Running,30,MAN-FFS-200,
+PKG-202,Sachet Packing Machine 2,FFS,Vertical Form-Fill-Seal Sachet Packaging Machine,SealPro Packaging Systems,VFFS-200,VFFS200-2017-1037,L-PKG-01,2017-03-14,A,Running,30,MAN-FFS-200,
+PKG-204,Sachet Packing Machine 4,FFS,Vertical Form-Fill-Seal Sachet Packaging Machine,SealPro Packaging Systems,VFFS-200,VFFS200-2018-1074,L-PKG-02,2018-11-21,A,Running,30,MAN-FFS-200,
+BLS-101,Blister Packing Machine 1,BLS,Blister Packing Machine (Alu-PVC / Alu-Alu),Formix Pharma Machines,BX-120,BX120-2016-1111,L-BLS-01,2016-01-20,A,Running,30,MAN-BLS-100,
+CTN-301,Cartoning Machine 1,CTN,Horizontal Cartoning Machine,Formix Pharma Machines,CX-300,CX300-2016-1148,L-BLS-01,2016-01-25,B,Running,45,MAN-CTN-300,
+TPR-601,Tablet Press 1,TPR,Rotary Tablet Compression Machine,RotaPress Technologies,RP-45D,RP45D-2015-1185,L-CMP-01,2015-10-12,A,Running,30,MAN-TPR-600,
+CPF-651,Capsule Filling Machine 1,CPF,Automatic Capsule Filling Machine,RotaPress Technologies,CF-650,CF650-2018-1222,L-CAP-01,2018-02-27,A,Running,30,MAN-CPF-650,
+CMP-01,Air Compressor 1,CMP,Oil-Free Screw Air Compressor,AeroComp Industries,OFS-75,OFS75-2015-1259,L-UTL-01,2015-08-01,A,Running,30,MAN-UTL-CMP,

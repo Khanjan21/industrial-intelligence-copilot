@@ -1,0 +1,491 @@
+machine_id,date,maintenance_type,technician_id,duration_hours,summary,observations,status,next_due_date,linked_incident_id,mr_id,work_order_no
+PKG-202,2023-12-06,Corrective,T-007,1.4,Corrective maintenance for INC-001: Seal pattern incomplete,Jaw parallelism out of tolerance; jaw spring tension uneven.,Completed,,INC-001,MR-00001,WO-23-00001
+BLS-101,2023-12-07,Preventive,T-017,1.4,Scheduled preventive maintenance - 2 task(s),All checks within limits.,Completed,2024-01-06,,MR-00002,WO-23-00002
+CPF-651,2023-12-07,Preventive,T-009,1.7,Scheduled preventive maintenance - 1 task(s),Machine handed over to production after PM.,Completed,2024-01-06,,MR-00003,WO-23-00003
+CPF-651,2023-12-17,Corrective,T-016,1.1,Corrective maintenance for INC-002: Low airflow - filter clogged,Filter torn.,Completed,,INC-002,MR-00004,WO-23-00004
+PKG-201,2023-12-18,Breakdown,T-001,4.5,Corrective maintenance for INC-003: Excessive vibration at main drive,Bearing running hot; grease contaminated with fine metal particles.,Completed,,INC-003,MR-00005,WO-23-00005
+CMP-01,2023-12-19,Preventive,T-008,1.8,Scheduled preventive maintenance - 2 task(s),Guards and interlocks verified.,Completed,2024-01-18,,MR-00006,WO-23-00006
+CTN-301,2023-12-20,Breakdown,T-005,8.5,Corrective maintenance for INC-004: HMI frozen - unexpected stop,PLC input module failed.,Completed,,INC-004,MR-00007,WO-23-00007
+PKG-202,2023-12-21,Preventive,T-002,3.7,Scheduled preventive maintenance - 6 task(s),Machine handed over to production after PM.,Completed,2024-01-20,,MR-00008,WO-23-00008
+PKG-204,2023-12-22,Preventive,T-007,3.3,Scheduled preventive maintenance - 4 task(s),Machine handed over to production after PM.,Completed,2024-01-21,,MR-00009,WO-23-00009
+TPR-601,2023-12-22,Preventive,T-018,3.3,Scheduled preventive maintenance - 4 task(s),Machine in satisfactory condition.,Completed,2024-01-21,,MR-00010,WO-23-00010
+CMP-01,2023-12-23,Corrective,T-014,0.8,Corrective maintenance for INC-006: High filter differential pressure,Filter torn.,Completed,,INC-006,MR-00011,WO-23-00011
+CPF-651,2023-12-23,Corrective,T-002,4.4,Corrective maintenance for INC-005: Product detection error,Sensor failed - no output.,Completed,,INC-005,MR-00012,WO-23-00012
+PKG-201,2023-12-23,Preventive,T-007,4.8,Scheduled preventive maintenance - 7 task(s),No abnormality observed.,Completed,2024-01-22,,MR-00013,WO-23-00013
+CPF-651,2024-01-04,Preventive,T-018,2.9,Scheduled preventive maintenance - 4 task(s),Machine handed over to production after PM.,Completed,2024-02-03,,MR-00014,WO-24-00014
+BLS-101,2024-01-07,Preventive,T-017,2.4,Scheduled preventive maintenance - 4 task(s),No abnormality observed.,Completed,2024-02-06,,MR-00015,WO-24-00015
+CTN-301,2024-01-08,Preventive,T-007,2.5,Scheduled preventive maintenance - 4 task(s),Slight oil seepage observed; monitored.,Completed,2024-02-22,,MR-00016,WO-24-00016
+CMP-01,2024-01-17,Preventive,T-005,2.8,Scheduled preventive maintenance - 3 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-02-16,,MR-00017,WO-24-00017
+CTN-301,2024-01-19,Corrective,T-012,3.5,Corrective maintenance for INC-007: Feeder jam,Feed track guide out of adjustment.,Completed,,INC-007,MR-00018,WO-24-00018
+PKG-202,2024-01-21,Preventive,T-001,3.8,Scheduled preventive maintenance - 6 task(s),Machine handed over to production after PM.,Completed,2024-02-20,,MR-00019,WO-24-00019
+PKG-204,2024-01-21,Preventive,T-007,3.3,Scheduled preventive maintenance - 6 task(s),Minor powder accumulation cleaned.,Completed,2024-02-20,,MR-00020,WO-24-00020
+TPR-601,2024-01-21,Preventive,T-009,3.3,Scheduled preventive maintenance - 4 task(s),Machine handed over to production after PM.,Completed,2024-02-20,,MR-00021,WO-24-00021
+PKG-201,2024-01-24,Preventive,T-002,3.5,Scheduled preventive maintenance - 4 task(s),Machine in satisfactory condition.,Completed,2024-02-23,,MR-00022,WO-24-00022
+TPR-601,2024-01-26,Corrective,T-013,0.9,Corrective maintenance for INC-008: High vibration alarm - drive side,Excessive radial play detected on drive end bearing. Cage damage visible.,Completed,,INC-008,MR-00023,WO-24-00023
+CPF-651,2024-02-05,Preventive,T-018,1.9,Scheduled preventive maintenance - 2 task(s),Machine in satisfactory condition.,Completed,2024-03-06,,MR-00024,WO-24-00024
+CMP-01,2024-02-07,Corrective,T-015,1.3,Corrective maintenance for INC-009: Panel overheating - cooling fan failure,Cooling water flow low due to choked strainer.,Completed,,INC-009,MR-00025,WO-24-00025
+BLS-101,2024-02-08,Preventive,T-001,2.9,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2024-03-09,,MR-00026,WO-24-00026
+CMP-01,2024-02-15,Preventive,T-014,1.4,Scheduled preventive maintenance - 2 task(s),Machine handed over to production after PM.,Completed,2024-03-16,,MR-00027,WO-24-00027
+CPF-651,2024-02-17,Corrective,T-016,1.0,Corrective maintenance for INC-010: Excessive vibration at main drive,Bearing running hot; grease contaminated with fine metal particles.,Completed,,INC-010,MR-00028,WO-24-00028
+PKG-204,2024-02-18,Preventive,T-012,3.7,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2024-03-19,,MR-00029,WO-24-00029
+TPR-601,2024-02-19,Preventive,T-013,1.9,Scheduled preventive maintenance - 3 task(s),No abnormality observed.,Completed,2024-03-20,,MR-00030,WO-24-00030
+PKG-202,2024-02-20,Preventive,T-001,2.8,Scheduled preventive maintenance - 5 task(s),Machine in satisfactory condition.,Completed,2024-03-21,,MR-00031,WO-24-00031
+CTN-301,2024-02-21,Preventive,T-017,3.1,Scheduled preventive maintenance - 4 task(s),All checks within limits.,Completed,2024-04-06,,MR-00032,WO-24-00032
+PKG-201,2024-02-21,Preventive,T-012,4.3,Scheduled preventive maintenance - 7 task(s),All checks within limits.,Completed,2024-03-22,,MR-00033,WO-24-00033
+PKG-201,2024-02-22,Corrective,T-015,3.5,Corrective maintenance for INC-011: Motor overload trip,Motor cooling fan cover clogged with dust.,Completed,,INC-011,MR-00034,WO-24-00034
+PKG-202,2024-02-23,Corrective,T-006,4.1,Corrective maintenance for INC-012: Control system error,Power supply fluctuation.,Completed,,INC-012,MR-00035,WO-24-00035
+BLS-101,2024-02-25,Corrective,T-002,4.7,Corrective maintenance for INC-013: Film tracking and registration error,Registration sensor lens dirty; sensitivity drifted.,Completed,,INC-013,MR-00036,WO-24-00036
+TPR-601,2024-03-04,Corrective,T-009,2.4,Corrective maintenance for INC-014: Punch tip wear,Punch length variation found.,Completed,,INC-014,MR-00037,WO-24-00037
+PKG-202,2024-03-05,Corrective,T-017,1.5,Corrective maintenance for INC-015: Vibration due to shaft misalignment,Shaft misalignment 0.3 mm measured with laser tool.,Completed,,INC-015,MR-00038,WO-24-00038
+CPF-651,2024-03-08,Preventive,T-009,2.4,Scheduled preventive maintenance - 3 task(s),No abnormality observed.,Completed,2024-04-07,,MR-00039,WO-24-00039
+BLS-101,2024-03-09,Preventive,T-017,3.9,Scheduled preventive maintenance - 6 task(s),No abnormality observed.,Completed,2024-04-08,,MR-00040,WO-24-00040
+PKG-201,2024-03-09,Corrective,T-012,0.9,Corrective maintenance for INC-016: Parameter setting error,Recipe parameters manually overridden.,Completed,,INC-016,MR-00041,WO-24-00041
+TPR-601,2024-03-12,Corrective,T-016,3.1,Corrective maintenance for INC-017: Tablet weight variation,Punch length variation found.,Completed,,INC-017,MR-00042,WO-24-00042
+PKG-201,2024-03-15,Corrective,T-002,0.5,Corrective maintenance for INC-018: Pneumatic leak,Solenoid valve sticking intermittently.,Completed,,INC-018,MR-00043,WO-24-00043
+PKG-204,2024-03-17,Preventive,T-017,3.9,Scheduled preventive maintenance - 7 task(s),All checks within limits.,Completed,2024-04-16,,MR-00044,WO-24-00044
+CMP-01,2024-03-18,Preventive,T-005,2.1,Scheduled preventive maintenance - 3 task(s),Guards and interlocks verified.,Completed,2024-04-17,,MR-00045,WO-24-00045
+CMP-01,2024-03-18,Corrective,T-015,1.7,Corrective maintenance for INC-019: Cooling failure alarm,Cooling water flow low due to choked strainer.,Completed,,INC-019,MR-00046,WO-24-00046
+TPR-601,2024-03-18,Preventive,T-009,3.3,Scheduled preventive maintenance - 4 task(s),All checks within limits.,Completed,2024-04-17,,MR-00047,WO-24-00047
+PKG-202,2024-03-20,Preventive,T-017,3.9,Scheduled preventive maintenance - 6 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-04-19,,MR-00048,WO-24-00048
+BLS-101,2024-03-22,Breakdown,T-007,4.6,Corrective maintenance for INC-020: Proximity sensor misaligned,Sensor cable damaged.,Completed,,INC-020,MR-00049,WO-24-00049
+PKG-201,2024-03-22,Preventive,T-001,2.8,Scheduled preventive maintenance - 5 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-04-21,,MR-00050,WO-24-00050
+BLS-101,2024-03-27,Corrective,T-002,3.2,Corrective maintenance for INC-021: Proximity sensor misaligned,Sensor cable damaged.,Completed,,INC-021,MR-00051,WO-24-00051
+PKG-201,2024-03-30,Corrective,T-003,1.0,Corrective maintenance for INC-022: Abnormal noise from drive end bearing,Bearing running hot; grease contaminated with fine metal particles.,Completed,,INC-022,MR-00052,WO-24-00052
+CPF-651,2024-04-04,Preventive,T-002,2.3,Scheduled preventive maintenance - 3 task(s),Guards and interlocks verified.,Completed,2024-05-04,,MR-00053,WO-24-00053
+BLS-101,2024-04-05,Preventive,T-002,3.1,Scheduled preventive maintenance - 5 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-05-05,,MR-00054,WO-24-00054
+CTN-301,2024-04-06,Preventive,T-017,3.0,Scheduled preventive maintenance - 4 task(s),Machine handed over to production after PM.,Completed,2024-05-21,,MR-00055,WO-24-00055
+CPF-651,2024-04-10,Corrective,T-002,2.6,Corrective maintenance for INC-023: Cylinder movement slow,Air leak at push-fit connector of jaw cylinder.,Completed,,INC-023,MR-00056,WO-24-00056
+PKG-204,2024-04-11,Corrective,T-004,2.6,Corrective maintenance for INC-024: Temperature reading inconsistent,Thermocouple reading 9 C lower than calibrated reference probe.,Completed,,INC-024,MR-00057,WO-24-00057
+TPR-601,2024-04-14,Preventive,T-009,2.8,Scheduled preventive maintenance - 4 task(s),Machine handed over to production after PM.,Completed,2024-05-14,,MR-00058,WO-24-00058
+CMP-01,2024-04-15,Preventive,T-005,2.0,Scheduled preventive maintenance - 3 task(s),All checks within limits.,Completed,2024-05-15,,MR-00059,WO-24-00059
+PKG-204,2024-04-18,Preventive,T-012,3.2,Scheduled preventive maintenance - 4 task(s),All checks within limits.,Completed,2024-05-18,,MR-00060,WO-24-00060
+PKG-202,2024-04-20,Preventive,T-003,4.1,Scheduled preventive maintenance - 6 task(s),Minor powder accumulation cleaned.,Completed,2024-05-20,,MR-00061,WO-24-00061
+PKG-201,2024-04-21,Preventive,T-001,4.4,Scheduled preventive maintenance - 6 task(s),All checks within limits.,Completed,2024-05-21,,MR-00062,WO-24-00062
+PKG-204,2024-04-23,Corrective,T-017,2.7,Corrective maintenance for INC-025: Dry running noise and temperature rise,Last scheduled lubrication was deferred due to production priority.,Completed,,INC-025,MR-00063,WO-24-00063
+CMP-01,2024-04-30,Breakdown,T-005,7.3,Corrective maintenance for INC-026: Low airflow - filter clogged,Filter torn.,Completed,,INC-026,MR-00064,WO-24-00064
+CPF-651,2024-05-01,Corrective,T-009,3.8,Corrective maintenance for INC-027: Product feed blockage,Feeder brush worn.,Completed,,INC-027,MR-00065,WO-24-00065
+BLS-101,2024-05-03,Preventive,T-007,2.8,Scheduled preventive maintenance - 4 task(s),Machine in satisfactory condition.,Completed,2024-06-02,,MR-00066,WO-24-00066
+CTN-301,2024-05-03,Corrective,T-012,1.5,Corrective maintenance for INC-028: Product feed blockage,Feeder brush worn.,Completed,,INC-028,MR-00067,WO-24-00067
+CPF-651,2024-05-04,Preventive,T-002,2.1,Scheduled preventive maintenance - 3 task(s),Slight oil seepage observed; monitored.,Completed,2024-06-03,,MR-00068,WO-24-00068
+CMP-01,2024-05-13,Preventive,T-014,2.2,Scheduled preventive maintenance - 2 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Partially Completed,2024-06-12,,MR-00069,WO-24-00069
+TPR-601,2024-05-15,Preventive,T-013,1.8,Scheduled preventive maintenance - 3 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-06-14,,MR-00070,WO-24-00070
+PKG-204,2024-05-17,Preventive,T-002,4.1,Scheduled preventive maintenance - 7 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-06-16,,MR-00071,WO-24-00071
+CTN-301,2024-05-18,Preventive,T-012,3.3,Scheduled preventive maintenance - 4 task(s),PM deferred; machine released to production without PM.,Deferred,2024-07-02,,MR-00072,WO-24-00072
+PKG-202,2024-05-18,Corrective,T-001,1.4,Corrective maintenance for INC-029: Incorrect sealing - jaw misalignment,PTFE tape on jaw face torn and burnt.,Completed,,INC-029,MR-00073,WO-24-00073
+PKG-201,2024-05-19,Preventive,T-007,3.7,Scheduled preventive maintenance - 5 task(s),Slight oil seepage observed; monitored.,Completed,2024-06-18,,MR-00074,WO-24-00074
+PKG-202,2024-05-22,Preventive,T-017,3.9,Scheduled preventive maintenance - 5 task(s),Machine in satisfactory condition.,Completed,2024-06-21,,MR-00075,WO-24-00075
+CPF-651,2024-05-29,Corrective,T-018,4.2,Corrective maintenance for INC-030: Low air pressure - inconsistent jaw pressure,Air leak at push-fit connector of jaw cylinder.,Completed,,INC-030,MR-00076,WO-24-00076
+CPF-651,2024-05-31,Preventive,T-018,2.2,Scheduled preventive maintenance - 2 task(s),Minor powder accumulation cleaned.,Completed,2024-06-30,,MR-00077,WO-24-00077
+BLS-101,2024-06-02,Preventive,T-012,4.1,Scheduled preventive maintenance - 7 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-07-02,,MR-00078,WO-24-00078
+PKG-204,2024-06-07,Corrective,T-007,2.5,Corrective maintenance for INC-031: Film tracking and registration error,Dancer arm tension inconsistent.,Completed,,INC-031,MR-00079,WO-24-00079
+PKG-201,2024-06-09,Corrective,T-005,0.7,Corrective maintenance for INC-032: Sealing heater alarm,Heater element sheath cracked; uneven heating across jaw width.,Completed,,INC-032,MR-00080,WO-24-00080
+CMP-01,2024-06-10,Preventive,T-008,2.2,Scheduled preventive maintenance - 3 task(s),Machine in satisfactory condition.,Partially Completed,2024-07-10,,MR-00081,WO-24-00081
+TPR-601,2024-06-10,Breakdown,T-013,8.6,Corrective maintenance for INC-033: Machine overheating - lubrication related,Automatic lubricator cartridge empty; low-level indication not noticed.,Completed,,INC-033,MR-00082,WO-24-00082
+TPR-601,2024-06-14,Preventive,T-002,3.4,Scheduled preventive maintenance - 4 task(s),Machine handed over to production after PM.,Completed,2024-07-14,,MR-00083,WO-24-00083
+CMP-01,2024-06-16,Corrective,T-005,1.3,Corrective maintenance for INC-034: Filter choking,Filter change overdue.,Completed,,INC-034,MR-00084,WO-24-00084
+PKG-201,2024-06-18,Preventive,T-001,4.1,Scheduled preventive maintenance - 7 task(s),Slight oil seepage observed; monitored.,Completed,2024-07-18,,MR-00085,WO-24-00085
+PKG-204,2024-06-18,Preventive,T-002,3.4,Scheduled preventive maintenance - 5 task(s),Machine handed over to production after PM.,Completed,2024-07-18,,MR-00086,WO-24-00086
+PKG-202,2024-06-22,Preventive,T-001,4.2,Scheduled preventive maintenance - 6 task(s),Minor powder accumulation cleaned.,Completed,2024-07-22,,MR-00087,WO-24-00087
+TPR-601,2024-06-25,Corrective,T-002,3.4,Corrective maintenance for INC-035: Tablet weight variation,Die bore worn on 3 stations.,Completed,,INC-035,MR-00088,WO-24-00088
+BLS-101,2024-06-29,Preventive,T-007,3.4,Scheduled preventive maintenance - 4 task(s),Guards and interlocks verified.,Completed,2024-07-29,,MR-00089,WO-24-00089
+CPF-651,2024-06-29,Preventive,T-013,2.6,Scheduled preventive maintenance - 4 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-07-29,,MR-00090,WO-24-00090
+BLS-101,2024-07-02,Corrective,T-006,1.2,Corrective maintenance for INC-036: Motor running hot,Winding insulation resistance low.,Completed,,INC-036,MR-00091,WO-24-00091
+CTN-301,2024-07-04,Preventive,T-001,3.1,Scheduled preventive maintenance - 5 task(s),All checks within limits.,Completed,2024-08-18,,MR-00092,WO-24-00092
+PKG-202,2024-07-04,Corrective,T-007,4.7,Corrective maintenance for INC-037: Product detection error,Sensor cable damaged.,Completed,,INC-037,MR-00093,WO-24-00093
+CMP-01,2024-07-08,Preventive,T-008,2.1,Scheduled preventive maintenance - 3 task(s),All checks within limits.,Completed,2024-08-07,,MR-00094,WO-24-00094
+TPR-601,2024-07-12,Preventive,T-009,3.4,Scheduled preventive maintenance - 4 task(s),Machine in satisfactory condition.,Completed,2024-08-11,,MR-00095,WO-24-00095
+PKG-201,2024-07-15,Preventive,T-002,2.5,Scheduled preventive maintenance - 4 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-08-14,,MR-00096,WO-24-00096
+TPR-601,2024-07-15,Corrective,T-009,3.8,Corrective maintenance for INC-038: Capping and sticking observed,Upper punch tips worn and pitted.,Completed,,INC-038,MR-00097,WO-24-00097
+CMP-01,2024-07-20,Corrective,T-005,3.5,Corrective maintenance for INC-039: Panel overheating - cooling fan failure,Fan filter mat completely blocked.,Completed,,INC-039,MR-00098,WO-24-00098
+PKG-204,2024-07-21,Preventive,T-001,3.2,Scheduled preventive maintenance - 6 task(s),Slight oil seepage observed; monitored.,Completed,2024-08-20,,MR-00099,WO-24-00099
+PKG-202,2024-07-22,Preventive,T-001,4.0,Scheduled preventive maintenance - 6 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-08-21,,MR-00100,WO-24-00100
+PKG-202,2024-07-24,Corrective,T-002,2.1,Corrective maintenance for INC-040: Incorrect sealing - jaw misalignment,Product powder accumulation on jaw surface; jaw cleaning not done at changeover.,Completed,,INC-040,MR-00101,WO-24-00101
+CMP-01,2024-07-26,Breakdown,T-005,3.5,Corrective maintenance for INC-041: Electrical panel temperature high,Cooling water flow low due to choked strainer.,Completed,,INC-041,MR-00102,WO-24-00102
+CPF-651,2024-07-28,Preventive,T-016,2.2,Scheduled preventive maintenance - 2 task(s),All checks within limits.,Completed,2024-08-27,,MR-00103,WO-24-00103
+BLS-101,2024-07-29,Preventive,T-002,3.0,Scheduled preventive maintenance - 5 task(s),Minor powder accumulation cleaned.,Completed,2024-08-28,,MR-00104,WO-24-00104
+TPR-601,2024-07-30,Corrective,T-009,3.6,Corrective maintenance for INC-042: Product feed blockage,Feed track guide out of adjustment.,Completed,,INC-042,MR-00105,WO-24-00105
+CMP-01,2024-07-31,Breakdown,T-015,8.3,Corrective maintenance for INC-043: Cooling failure alarm,Cooling water flow low due to choked strainer.,Completed,,INC-043,MR-00106,WO-24-00106
+CMP-01,2024-08-06,Preventive,T-008,1.4,Scheduled preventive maintenance - 2 task(s),Slight oil seepage observed; monitored.,Completed,2024-09-05,,MR-00107,WO-24-00107
+TPR-601,2024-08-11,Preventive,T-009,1.7,Scheduled preventive maintenance - 3 task(s),Slight oil seepage observed; monitored.,Partially Completed,2024-09-10,,MR-00108,WO-24-00108
+PKG-201,2024-08-15,Preventive,T-002,4.2,Scheduled preventive maintenance - 7 task(s),Minor powder accumulation cleaned.,Completed,2024-09-14,,MR-00109,WO-24-00109
+PKG-204,2024-08-17,Breakdown,T-006,5.8,Corrective maintenance for INC-044: Motor overload trip,Motor current 18% above rated value; mechanical binding in drive train found.,Completed,,INC-044,MR-00110,WO-24-00110
+CTN-301,2024-08-18,Preventive,T-003,2.5,Scheduled preventive maintenance - 3 task(s),Slight oil seepage observed; monitored.,Completed,2024-10-02,,MR-00111,WO-24-00111
+PKG-204,2024-08-18,Preventive,T-017,3.5,Scheduled preventive maintenance - 5 task(s),No abnormality observed.,Completed,2024-09-17,,MR-00112,WO-24-00112
+PKG-201,2024-08-20,Corrective,T-003,0.9,Corrective maintenance for INC-045: Abnormal noise from drive end bearing,Excessive radial play detected on drive end bearing. Cage damage visible.,Completed,,INC-045,MR-00113,WO-24-00113
+PKG-202,2024-08-24,Preventive,T-002,3.6,Scheduled preventive maintenance - 5 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-09-23,,MR-00114,WO-24-00114
+BLS-101,2024-08-25,Preventive,T-001,4.2,Scheduled preventive maintenance - 6 task(s),Machine handed over to production after PM.,Completed,2024-09-24,,MR-00115,WO-24-00115
+CPF-651,2024-08-27,Preventive,T-013,2.3,Scheduled preventive maintenance - 3 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-09-26,,MR-00116,WO-24-00116
+TPR-601,2024-08-31,Breakdown,T-013,7.3,Corrective maintenance for INC-046: Feeder jam,Feed track guide out of adjustment.,Completed,,INC-046,MR-00117,WO-24-00117
+CMP-01,2024-09-02,Preventive,T-005,1.9,Scheduled preventive maintenance - 3 task(s),PM deferred; machine released to production without PM.,Deferred,2024-10-02,,MR-00118,WO-24-00118
+BLS-101,2024-09-05,Breakdown,T-015,8.4,Corrective maintenance for INC-047: Sealing temperature not reaching setpoint,Heater terminal connection loose and discoloured due to overheating.,Completed,,INC-047,MR-00119,WO-24-00119
+CMP-01,2024-09-09,Corrective,T-005,4.3,Corrective maintenance for INC-048: Motor overload trip,Motor current 18% above rated value; mechanical binding in drive train found.,Completed,,INC-048,MR-00120,WO-24-00120
+TPR-601,2024-09-10,Corrective,T-009,3.5,Corrective maintenance for INC-049: Dry running noise and temperature rise,Cam followers dry with signs of scoring. Grease of wrong grade found in one point.,Completed,,INC-049,MR-00121,WO-24-00121
+PKG-201,2024-09-11,Preventive,T-001,3.9,Scheduled preventive maintenance - 5 task(s),Slight oil seepage observed; monitored.,Completed,2024-10-11,,MR-00122,WO-24-00122
+BLS-101,2024-09-12,Corrective,T-015,2.9,Corrective maintenance for INC-050: Motor running hot,Motor current 18% above rated value; mechanical binding in drive train found.,Completed,,INC-050,MR-00123,WO-24-00123
+TPR-601,2024-09-12,Preventive,T-009,2.4,Scheduled preventive maintenance - 4 task(s),Slight oil seepage observed; monitored.,Completed,2024-10-12,,MR-00124,WO-24-00124
+CPF-651,2024-09-13,Corrective,T-016,2.8,Corrective maintenance for INC-051: Sensor fault - false stoppages,Sensor failed - no output.,Completed,,INC-051,MR-00125,WO-24-00125
+CTN-301,2024-09-20,Corrective,T-015,0.6,Corrective maintenance for INC-052: Control system error,Loose communication cable at HMI.,Completed,,INC-052,MR-00126,WO-24-00126
+PKG-204,2024-09-20,Preventive,T-007,3.8,Scheduled preventive maintenance - 7 task(s),Guards and interlocks verified.,Partially Completed,2024-10-20,,MR-00127,WO-24-00127
+PKG-202,2024-09-25,Preventive,T-017,4.5,Scheduled preventive maintenance - 6 task(s),Minor powder accumulation cleaned.,Completed,2024-10-25,,MR-00128,WO-24-00128
+BLS-101,2024-09-27,Preventive,T-001,4.0,Scheduled preventive maintenance - 5 task(s),Machine in satisfactory condition.,Completed,2024-10-27,,MR-00129,WO-24-00129
+CPF-651,2024-09-28,Preventive,T-016,2.7,Scheduled preventive maintenance - 3 task(s),Minor powder accumulation cleaned.,Completed,2024-10-28,,MR-00130,WO-24-00130
+CTN-301,2024-10-02,Preventive,T-002,2.9,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2024-11-16,,MR-00131,WO-24-00131
+CMP-01,2024-10-04,Preventive,T-005,3.3,Scheduled preventive maintenance - 4 task(s),Machine in satisfactory condition.,Completed,2024-11-03,,MR-00132,WO-24-00132
+TPR-601,2024-10-04,Corrective,T-009,2.5,Corrective maintenance for INC-053: Tablet weight variation,Punch length variation found.,Completed,,INC-053,MR-00133,WO-24-00133
+PKG-201,2024-10-09,Preventive,T-003,3.6,Scheduled preventive maintenance - 6 task(s),Minor powder accumulation cleaned.,Completed,2024-11-08,,MR-00134,WO-24-00134
+CMP-01,2024-10-10,Breakdown,T-005,9.8,Corrective maintenance for INC-054: Cooling failure alarm,Panel cooling fan seized.,Completed,,INC-054,MR-00135,WO-24-00135
+PKG-204,2024-10-13,Corrective,T-011,3.2,Corrective maintenance for INC-055: Temperature controller deviation,Calibration of temperature loop was overdue at time of incident.,Completed,,INC-055,MR-00136,WO-24-00136
+PKG-204,2024-10-14,Breakdown,T-007,11.4,Corrective maintenance for INC-056: Sensor fault - false stoppages,Proximity sensor bracket loose; sensing gap out of range.,Completed,,INC-056,MR-00137,WO-24-00137
+TPR-601,2024-10-14,Preventive,T-016,3.0,Scheduled preventive maintenance - 4 task(s),Slight oil seepage observed; monitored.,Completed,2024-11-13,,MR-00138,WO-24-00138
+PKG-204,2024-10-22,Preventive,T-017,2.9,Scheduled preventive maintenance - 5 task(s),Machine in satisfactory condition.,Partially Completed,2024-11-21,,MR-00139,WO-24-00139
+PKG-202,2024-10-23,Preventive,T-007,3.2,Scheduled preventive maintenance - 6 task(s),PM deferred; machine released to production without PM.,Deferred,2024-11-22,,MR-00140,WO-24-00140
+BLS-101,2024-10-27,Preventive,T-017,3.4,Scheduled preventive maintenance - 4 task(s),Minor powder accumulation cleaned.,Completed,2024-11-26,,MR-00141,WO-24-00141
+CPF-651,2024-10-27,Preventive,T-018,2.4,Scheduled preventive maintenance - 3 task(s),Minor powder accumulation cleaned.,Completed,2024-11-26,,MR-00142,WO-24-00142
+CMP-01,2024-10-31,Preventive,T-014,2.1,Scheduled preventive maintenance - 2 task(s),Guards and interlocks verified.,Completed,2024-11-30,,MR-00143,WO-24-00143
+PKG-201,2024-10-31,Corrective,T-003,1.4,Corrective maintenance for INC-057: Coupling wear and vibration,Coupling spider worn.,Completed,,INC-057,MR-00144,WO-24-00144
+CMP-01,2024-11-06,Corrective,T-014,0.7,Corrective maintenance for INC-059: Bearing noise and vibration during production,Spectrum analysis showed bearing defect frequency (BPFO) peaks.,Completed,,INC-059,MR-00145,WO-24-00145
+PKG-201,2024-11-06,Preventive,T-007,3.9,Scheduled preventive maintenance - 5 task(s),Minor powder accumulation cleaned.,Completed,2024-12-06,,MR-00146,WO-24-00146
+PKG-202,2024-11-06,Corrective,T-001,2.8,Corrective maintenance for INC-058: Pack cut-off position variation,Registration sensor lens dirty; sensitivity drifted.,Completed,,INC-058,MR-00147,WO-24-00147
+PKG-204,2024-11-07,Breakdown,T-012,5.0,Corrective maintenance for INC-060: Seal pattern incomplete,PTFE tape on jaw face torn and burnt.,Completed,,INC-060,MR-00148,WO-24-00148
+CMP-01,2024-11-08,Breakdown,T-005,8.1,Corrective maintenance for INC-063: Panel overheating - cooling fan failure,Fan filter mat completely blocked.,Completed,,INC-063,MR-00149,WO-24-00149
+CTN-301,2024-11-08,Corrective,T-001,4.0,Corrective maintenance for INC-061: Parameter setting error,Recipe parameters manually overridden.,Completed,,INC-061,MR-00150,WO-24-00150
+PKG-204,2024-11-08,Breakdown,T-011,5.2,Corrective maintenance for INC-062: Packaging quality problems - inconsistent machine temperature,Horizontal jaw thermocouple read 9 C lower than the reference probe; thermocouple cable insulation damaged near the jaw pivot. Temperature loop calibration was 41 days overdue.,Completed,,INC-062,MR-00151,WO-24-00151
+TPR-601,2024-11-15,Preventive,T-009,1.8,Scheduled preventive maintenance - 3 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-12-15,,MR-00152,WO-24-00152
+CTN-301,2024-11-18,Preventive,T-002,2.8,Scheduled preventive maintenance - 3 task(s),Slight oil seepage observed; monitored.,Completed,2025-01-02,,MR-00153,WO-24-00153
+BLS-101,2024-11-20,Corrective,T-015,2.2,Corrective maintenance for INC-064: Heater failure - weak seals,Heater element sheath cracked; uneven heating across jaw width.,Completed,,INC-064,MR-00154,WO-24-00154
+PKG-204,2024-11-22,Preventive,T-017,4.6,Scheduled preventive maintenance - 8 task(s),Machine handed over to production after PM.,Completed,2024-12-22,,MR-00155,WO-24-00155
+PKG-202,2024-11-24,Preventive,T-002,4.4,Scheduled preventive maintenance - 7 task(s),Machine handed over to production after PM.,Completed,2024-12-24,,MR-00156,WO-24-00156
+PKG-202,2024-11-25,Corrective,T-003,2.4,Corrective maintenance for INC-065: Seal pattern incomplete,Jaw parallelism out of tolerance; jaw spring tension uneven.,Completed,,INC-065,MR-00157,WO-24-00157
+BLS-101,2024-11-26,Preventive,T-002,4.5,Scheduled preventive maintenance - 7 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2024-12-26,,MR-00158,WO-24-00158
+CPF-651,2024-11-29,Preventive,T-013,1.2,Scheduled preventive maintenance - 2 task(s),Machine handed over to production after PM.,Completed,2024-12-29,,MR-00159,WO-24-00159
+BLS-101,2024-11-30,Corrective,T-002,2.0,Corrective maintenance for INC-066: Parameter setting error,Changeover parts not set to correct position.,Completed,,INC-066,MR-00160,WO-24-00160
+CMP-01,2024-12-01,Preventive,T-005,1.4,Scheduled preventive maintenance - 2 task(s),Slight oil seepage observed; monitored.,Completed,2024-12-31,,MR-00161,WO-24-00161
+PKG-201,2024-12-05,Preventive,T-007,4.9,Scheduled preventive maintenance - 7 task(s),Slight oil seepage observed; monitored.,Completed,2025-01-04,,MR-00162,WO-24-00162
+CPF-651,2024-12-06,Breakdown,T-018,10.8,Corrective maintenance for INC-067: Proximity sensor misaligned,Sensor failed - no output.,Completed,,INC-067,MR-00163,WO-24-00163
+TPR-601,2024-12-15,Preventive,T-016,3.3,Scheduled preventive maintenance - 4 task(s),No abnormality observed.,Completed,2025-01-14,,MR-00164,WO-24-00164
+TPR-601,2024-12-18,Corrective,T-018,1.0,Corrective maintenance for INC-068: Vibration due to shaft misalignment,Shaft misalignment 0.3 mm measured with laser tool.,Completed,,INC-068,MR-00165,WO-24-00165
+PKG-204,2024-12-23,Preventive,T-001,2.4,Scheduled preventive maintenance - 4 task(s),Machine handed over to production after PM.,Completed,2025-01-22,,MR-00166,WO-24-00166
+PKG-202,2024-12-24,Preventive,T-001,3.4,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2025-01-23,,MR-00167,WO-24-00167
+PKG-201,2024-12-26,Corrective,T-002,3.3,Corrective maintenance for INC-069: Abnormal noise from drive end bearing,Bearing outer race found pitted; grease discoloured and dry.,Completed,,INC-069,MR-00168,WO-24-00168
+BLS-101,2024-12-27,Preventive,T-017,2.7,Scheduled preventive maintenance - 4 task(s),No abnormality observed.,Completed,2025-01-26,,MR-00169,WO-24-00169
+BLS-101,2024-12-28,Corrective,T-017,1.6,Corrective maintenance for INC-070: Product feed blockage,Feed track guide out of adjustment.,Completed,,INC-070,MR-00170,WO-24-00170
+PKG-202,2024-12-30,Corrective,T-012,2.0,Corrective maintenance for INC-071: Bearing noise and vibration during production,Excessive radial play detected on drive end bearing. Cage damage visible.,Completed,,INC-071,MR-00171,WO-24-00171
+CPF-651,2025-01-01,Preventive,T-009,3.5,Scheduled preventive maintenance - 4 task(s),All checks within limits.,Completed,2025-01-31,,MR-00172,WO-25-00172
+PKG-201,2025-01-02,Preventive,T-001,2.7,Scheduled preventive maintenance - 4 task(s),Machine handed over to production after PM.,Completed,2025-02-01,,MR-00173,WO-25-00173
+CMP-01,2025-01-03,Preventive,T-014,3.2,Scheduled preventive maintenance - 4 task(s),Machine in satisfactory condition.,Completed,2025-02-02,,MR-00174,WO-25-00174
+CTN-301,2025-01-04,Preventive,T-002,3.9,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2025-02-18,,MR-00175,WO-25-00175
+PKG-202,2025-01-12,Corrective,T-012,0.9,Corrective maintenance for INC-072: Excessive vibration at main drive,Spectrum analysis showed bearing defect frequency (BPFO) peaks.,Completed,,INC-072,MR-00176,WO-25-00176
+PKG-201,2025-01-14,Corrective,T-007,4.6,Corrective maintenance for INC-073: Film tracking and registration error,Film roll unwinding brake worn.,Completed,,INC-073,MR-00177,WO-25-00177
+PKG-201,2025-01-15,Corrective,T-015,2.2,Corrective maintenance for INC-074: HMI frozen - unexpected stop,Power supply fluctuation.,Completed,,INC-074,MR-00178,WO-25-00178
+CPF-651,2025-01-17,Corrective,T-013,0.8,Corrective maintenance for INC-076: Indexing gearbox overheating,Wrong oil grade topped up.,Completed,,INC-076,MR-00179,WO-25-00179
+TPR-601,2025-01-17,Preventive,T-018,3.2,Scheduled preventive maintenance - 4 task(s),No abnormality observed.,Completed,2025-02-16,,MR-00180,WO-25-00180
+PKG-201,2025-01-18,Corrective,T-003,1.0,Corrective maintenance for INC-075: Print registration mismatch,Dancer arm tension inconsistent.,Completed,,INC-075,MR-00181,WO-25-00181
+PKG-204,2025-01-19,Preventive,T-007,3.2,Scheduled preventive maintenance - 6 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2025-02-18,,MR-00182,WO-25-00182
+PKG-202,2025-01-20,Preventive,T-003,3.3,Scheduled preventive maintenance - 6 task(s),Machine in satisfactory condition.,Partially Completed,2025-02-19,,MR-00183,WO-25-00183
+BLS-101,2025-01-29,Preventive,T-007,3.1,Scheduled preventive maintenance - 5 task(s),Machine in satisfactory condition.,Completed,2025-02-28,,MR-00184,WO-25-00184
+PKG-201,2025-01-30,Preventive,T-012,4.7,Scheduled preventive maintenance - 7 task(s),All checks within limits.,Completed,2025-03-01,,MR-00185,WO-25-00185
+CMP-01,2025-01-31,Preventive,T-014,1.9,Scheduled preventive maintenance - 2 task(s),Minor powder accumulation cleaned.,Completed,2025-03-02,,MR-00186,WO-25-00186
+CPF-651,2025-02-01,Preventive,T-013,1.6,Scheduled preventive maintenance - 2 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2025-03-03,,MR-00187,WO-25-00187
+PKG-201,2025-02-06,Corrective,T-002,2.2,Corrective maintenance for INC-077: Film tracking and registration error,Registration sensor lens dirty; sensitivity drifted.,Completed,,INC-077,MR-00188,WO-25-00188
+PKG-202,2025-02-07,Breakdown,T-012,5.4,Corrective maintenance for INC-078: Machine overheating - lubrication related,Cam followers dry with signs of scoring. Grease of wrong grade found in one point.,Completed,,INC-078,MR-00189,WO-25-00189
+CMP-01,2025-02-14,Corrective,T-005,1.4,Corrective maintenance for INC-079: Panel overheating - cooling fan failure,Cooling water flow low due to choked strainer.,Completed,,INC-079,MR-00190,WO-25-00190
+PKG-202,2025-02-17,Preventive,T-002,3.4,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2025-03-19,,MR-00191,WO-25-00191
+PKG-204,2025-02-17,Corrective,T-012,3.2,Corrective maintenance for INC-080: Squealing noise from belt drive,Timing belt teeth worn; belt tension below specification.,Completed,,INC-080,MR-00192,WO-25-00192
+TPR-601,2025-02-19,Preventive,T-009,2.7,Scheduled preventive maintenance - 3 task(s),Machine in satisfactory condition.,Completed,2025-03-21,,MR-00193,WO-25-00193
+CTN-301,2025-02-20,Preventive,T-012,1.8,Scheduled preventive maintenance - 3 task(s),Minor powder accumulation cleaned.,Completed,2025-04-06,,MR-00194,WO-25-00194
+PKG-204,2025-02-20,Preventive,T-017,4.1,Scheduled preventive maintenance - 6 task(s),Guards and interlocks verified.,Completed,2025-03-22,,MR-00195,WO-25-00195
+TPR-601,2025-02-22,Corrective,T-002,1.5,Corrective maintenance for INC-081: Inconsistent machine speed,Timing belt teeth worn; belt tension below specification.,Completed,,INC-081,MR-00196,WO-25-00196
+PKG-202,2025-02-26,Corrective,T-012,4.4,Corrective maintenance for INC-082: Wrinkled and uneven seals,Sealing jaws misaligned by approx. 0.4 mm; serrations worn on one side.,Completed,,INC-082,MR-00197,WO-25-00197
+CMP-01,2025-03-01,Preventive,T-014,1.5,Scheduled preventive maintenance - 2 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2025-03-31,,MR-00198,WO-25-00198
+BLS-101,2025-03-02,Preventive,T-001,4.1,Scheduled preventive maintenance - 6 task(s),No abnormality observed.,Completed,2025-04-01,,MR-00199,WO-25-00199
+PKG-201,2025-03-04,Preventive,T-003,3.7,Scheduled preventive maintenance - 5 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2025-04-03,,MR-00200,WO-25-00200
+CPF-651,2025-03-05,Preventive,T-018,2.5,Scheduled preventive maintenance - 3 task(s),Machine handed over to production after PM.,Completed,2025-04-04,,MR-00201,WO-25-00201
+PKG-202,2025-03-09,Corrective,T-017,1.2,Corrective maintenance for INC-083: Air pressure drop alarm,Air leak at push-fit connector of jaw cylinder.,Completed,,INC-083,MR-00202,WO-25-00202
+PKG-204,2025-03-18,Breakdown,T-012,8.8,Corrective maintenance for INC-084: Incorrect sealing - jaw misalignment,PTFE tape on jaw face torn and burnt.,Completed,,INC-084,MR-00203,WO-25-00203
+TPR-601,2025-03-18,Preventive,T-016,3.4,Scheduled preventive maintenance - 4 task(s),Minor powder accumulation cleaned.,Completed,2025-04-17,,MR-00204,WO-25-00204
+PKG-202,2025-03-19,Preventive,T-017,3.8,Scheduled preventive maintenance - 7 task(s),Machine handed over to production after PM.,Partially Completed,2025-04-18,,MR-00205,WO-25-00205
+PKG-204,2025-03-22,Preventive,T-001,3.4,Scheduled preventive maintenance - 6 task(s),Slight oil seepage observed; monitored.,Completed,2025-04-21,,MR-00206,WO-25-00206
+BLS-101,2025-03-31,Preventive,T-007,3.1,Scheduled preventive maintenance - 5 task(s),Slight oil seepage observed; monitored.,Completed,2025-04-30,,MR-00207,WO-25-00207
+CMP-01,2025-04-02,Preventive,T-014,2.9,Scheduled preventive maintenance - 4 task(s),Guards and interlocks verified.,Completed,2025-05-02,,MR-00208,WO-25-00208
+CPF-651,2025-04-03,Preventive,T-013,2.9,Scheduled preventive maintenance - 3 task(s),Minor powder accumulation cleaned.,Completed,2025-05-03,,MR-00209,WO-25-00209
+CTN-301,2025-04-03,Preventive,T-007,3.4,Scheduled preventive maintenance - 5 task(s),Machine handed over to production after PM.,Completed,2025-05-18,,MR-00210,WO-25-00210
+PKG-201,2025-04-05,Preventive,T-003,3.7,Scheduled preventive maintenance - 6 task(s),No abnormality observed.,Completed,2025-05-05,,MR-00211,WO-25-00211
+PKG-202,2025-04-05,Corrective,T-017,1.7,Corrective maintenance for INC-085: Machine overheating - lubrication related,Automatic lubricator cartridge empty; low-level indication not noticed.,Completed,,INC-085,MR-00212,WO-25-00212
+PKG-202,2025-04-08,Corrective,T-002,2.2,Corrective maintenance for INC-086: Inconsistent machine speed,Belt cracked at multiple locations.,Completed,,INC-086,MR-00213,WO-25-00213
+PKG-204,2025-04-10,Breakdown,T-002,7.2,Corrective maintenance for INC-087: Excessive vibration - main drive bearing wear,Drive end bearing (6205-2RS) outer race spalled; radial play excessive. Grease dry and darkened. Vibration spectrum showed bearing outer-race defect frequency (BPFO) peaks.,Completed,,INC-087,MR-00214,WO-25-00214
+BLS-101,2025-04-11,Corrective,T-002,1.0,Corrective maintenance for INC-088: Air pressure drop alarm,FRL filter bowl full of water; regulator drifted.,Completed,,INC-088,MR-00215,WO-25-00215
+CPF-651,2025-04-19,Corrective,T-009,0.8,Corrective maintenance for INC-089: Indexing gearbox overheating,Oil seal worn; oil level low.,Completed,,INC-089,MR-00216,WO-25-00216
+PKG-202,2025-04-19,Preventive,T-017,2.5,Scheduled preventive maintenance - 4 task(s),Slight oil seepage observed; monitored.,Completed,2025-05-19,,MR-00217,WO-25-00217
+TPR-601,2025-04-19,Preventive,T-016,2.4,Scheduled preventive maintenance - 4 task(s),All checks within limits.,Completed,2025-05-19,,MR-00218,WO-25-00218
+PKG-204,2025-04-21,Preventive,T-017,2.9,Scheduled preventive maintenance - 4 task(s),Machine handed over to production after PM.,Completed,2025-05-21,,MR-00219,WO-25-00219
+TPR-601,2025-04-22,Corrective,T-016,2.6,Corrective maintenance for INC-090: Punch tip wear,Punch length variation found.,Completed,,INC-090,MR-00220,WO-25-00220
+BLS-101,2025-04-29,Preventive,T-012,2.6,Scheduled preventive maintenance - 4 task(s),No abnormality observed.,Completed,2025-05-29,,MR-00221,WO-25-00221
+CTN-301,2025-04-30,Corrective,T-002,1.5,Corrective maintenance for INC-092: Sensor fault - false stoppages,Sensor failed - no output.,Completed,,INC-092,MR-00222,WO-25-00222
+PKG-204,2025-04-30,Corrective,T-001,3.8,Corrective maintenance for INC-091: Pneumatic leak,FRL filter bowl full of water; regulator drifted.,Completed,,INC-091,MR-00223,WO-25-00223
+CMP-01,2025-05-01,Preventive,T-014,1.5,Scheduled preventive maintenance - 2 task(s),No abnormality observed.,Completed,2025-05-31,,MR-00224,WO-25-00224
+CPF-651,2025-05-05,Preventive,T-009,2.4,Scheduled preventive maintenance - 3 task(s),Machine in satisfactory condition.,Completed,2025-06-04,,MR-00225,WO-25-00225
+PKG-201,2025-05-06,Preventive,T-017,3.5,Scheduled preventive maintenance - 5 task(s),No abnormality observed.,Completed,2025-06-05,,MR-00226,WO-25-00226
+CTN-301,2025-05-18,Preventive,T-017,1.9,Scheduled preventive maintenance - 3 task(s),Minor powder accumulation cleaned.,Completed,2025-07-02,,MR-00227,WO-25-00227
+PKG-202,2025-05-18,Preventive,T-001,4.1,Scheduled preventive maintenance - 7 task(s),Machine in satisfactory condition.,Completed,2025-06-17,,MR-00228,WO-25-00228
+TPR-601,2025-05-19,Preventive,T-002,1.9,Scheduled preventive maintenance - 3 task(s),Slight oil seepage observed; monitored.,Completed,2025-06-18,,MR-00229,WO-25-00229
+CTN-301,2025-05-20,Corrective,T-017,1.3,Corrective maintenance for INC-093: Incorrect setup after changeover,Recipe parameters manually overridden.,Completed,,INC-093,MR-00230,WO-25-00230
+PKG-204,2025-05-20,Preventive,T-012,5.4,Scheduled preventive maintenance - 8 task(s),Guards and interlocks verified.,Completed,2025-06-19,,MR-00231,WO-25-00231
+PKG-201,2025-05-22,Corrective,T-002,3.1,Corrective maintenance for INC-094: Excessive vibration at main drive,Excessive radial play detected on drive end bearing. Cage damage visible.,Completed,,INC-094,MR-00232,WO-25-00232
+BLS-101,2025-05-28,Preventive,T-002,4.0,Scheduled preventive maintenance - 7 task(s),Machine in satisfactory condition.,Completed,2025-06-27,,MR-00233,WO-25-00233
+CMP-01,2025-05-31,Preventive,T-014,2.2,Scheduled preventive maintenance - 2 task(s),Guards and interlocks verified.,Completed,2025-06-30,,MR-00234,WO-25-00234
+PKG-201,2025-06-01,Corrective,T-001,3.5,Corrective maintenance for INC-095: Pneumatic leak,Air leak at push-fit connector of jaw cylinder.,Completed,,INC-095,MR-00235,WO-25-00235
+PKG-201,2025-06-01,Breakdown,T-007,12.0,Corrective maintenance for INC-096: Product detection error,Sensor failed - no output.,Completed,,INC-096,MR-00236,WO-25-00236
+CPF-651,2025-06-05,Preventive,T-009,2.1,Scheduled preventive maintenance - 2 task(s),PM deferred; machine released to production without PM.,Deferred,2025-07-05,,MR-00237,WO-25-00237
+PKG-201,2025-06-07,Preventive,T-012,4.8,Scheduled preventive maintenance - 7 task(s),Machine in satisfactory condition.,Completed,2025-07-07,,MR-00238,WO-25-00238
+CPF-651,2025-06-14,Corrective,T-002,3.3,Corrective maintenance for INC-097: High vibration alarm - drive side,Excessive radial play detected on drive end bearing. Cage damage visible.,Completed,,INC-097,MR-00239,WO-25-00239
+PKG-202,2025-06-15,Preventive,T-003,3.7,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2025-07-15,,MR-00240,WO-25-00240
+PKG-204,2025-06-17,Preventive,T-007,2.9,Scheduled preventive maintenance - 4 task(s),PM deferred; machine released to production without PM.,Deferred,2025-07-17,,MR-00241,WO-25-00241
+TPR-601,2025-06-17,Preventive,T-016,2.4,Scheduled preventive maintenance - 4 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2025-07-17,,MR-00242,WO-25-00242
+PKG-201,2025-06-19,Corrective,T-002,2.8,Corrective maintenance for INC-098: Excessive vibration at main drive,Bearing outer race found pitted; grease discoloured and dry.,Completed,,INC-098,MR-00243,WO-25-00243
+BLS-101,2025-06-29,Preventive,T-017,3.0,Scheduled preventive maintenance - 4 task(s),Machine handed over to production after PM.,Completed,2025-07-29,,MR-00244,WO-25-00244
+CMP-01,2025-06-29,Preventive,T-005,3.0,Scheduled preventive maintenance - 4 task(s),Slight oil seepage observed; monitored.,Completed,2025-07-29,,MR-00245,WO-25-00245
+CPF-651,2025-07-04,Preventive,T-018,3.4,Scheduled preventive maintenance - 4 task(s),Machine handed over to production after PM.,Completed,2025-08-03,,MR-00246,WO-25-00246
+CTN-301,2025-07-04,Preventive,T-001,3.0,Scheduled preventive maintenance - 5 task(s),Machine handed over to production after PM.,Completed,2025-08-18,,MR-00247,WO-25-00247
+PKG-201,2025-07-06,Preventive,T-007,2.7,Scheduled preventive maintenance - 4 task(s),Minor powder accumulation cleaned.,Completed,2025-08-05,,MR-00248,WO-25-00248
+CMP-01,2025-07-09,Breakdown,T-015,12.4,Corrective maintenance for INC-099: VFD fault trip,DC bus capacitor degraded.,Completed,,INC-099,MR-00249,WO-25-00249
+TPR-601,2025-07-09,Corrective,T-009,4.8,Corrective maintenance for INC-100: Feeder jam,Feed track guide out of adjustment.,Completed,,INC-100,MR-00250,WO-25-00250
+PKG-202,2025-07-12,Preventive,T-007,3.7,Scheduled preventive maintenance - 6 task(s),Slight oil seepage observed; monitored.,Completed,2025-08-11,,MR-00251,WO-25-00251
+PKG-202,2025-07-12,Corrective,T-001,1.4,Corrective maintenance for INC-101: Abnormal noise from drive end bearing,Bearing outer race found pitted; grease discoloured and dry.,Completed,,INC-101,MR-00252,WO-25-00252
+CPF-651,2025-07-13,Corrective,T-013,2.2,Corrective maintenance for INC-102: Frequent feeder stoppages,Feed track guide out of adjustment.,Completed,,INC-102,MR-00253,WO-25-00253
+TPR-601,2025-07-14,Corrective,T-016,2.6,Corrective maintenance for INC-103: Capping and sticking observed,Die bore worn on 3 stations.,Completed,,INC-103,MR-00254,WO-25-00254
+BLS-101,2025-07-15,Breakdown,T-007,3.4,Corrective maintenance for INC-105: Product feed blockage,Product dust accumulation in track.,Completed,,INC-105,MR-00255,WO-25-00255
+PKG-204,2025-07-16,Corrective,T-007,3.6,Corrective maintenance for INC-104: Machine overheating - lubrication-related issue,Grease lines to cam followers blocked with hardened grease; two lubrication points dry. The previous monthly lubrication task had been deferred due to production priority.,Completed,,INC-104,MR-00256,WO-25-00256
+TPR-601,2025-07-17,Preventive,T-013,3.1,Scheduled preventive maintenance - 4 task(s),Machine in satisfactory condition.,Completed,2025-08-16,,MR-00257,WO-25-00257
+CTN-301,2025-07-18,Corrective,T-007,3.2,Corrective maintenance for INC-106: Incorrect setup after changeover,Changeover parts not set to correct position.,Completed,,INC-106,MR-00258,WO-25-00258
+PKG-204,2025-07-18,Preventive,T-007,3.9,Scheduled preventive maintenance - 6 task(s),Slight oil seepage observed; monitored.,Completed,2025-08-17,,MR-00259,WO-25-00259
+CMP-01,2025-07-27,Preventive,T-008,2.1,Scheduled preventive maintenance - 2 task(s),Slight oil seepage observed; monitored.,Completed,2025-08-26,,MR-00260,WO-25-00260
+PKG-204,2025-07-29,Breakdown,T-001,11.0,Corrective maintenance for INC-107: Dry running noise and temperature rise,Cam followers dry with signs of scoring. Grease of wrong grade found in one point.,Completed,,INC-107,MR-00261,WO-25-00261
+PKG-204,2025-07-30,Breakdown,T-006,11.2,Corrective maintenance for INC-108: Cooling failure alarm,Fan filter mat completely blocked.,Completed,,INC-108,MR-00262,WO-25-00262
+BLS-101,2025-07-31,Preventive,T-007,3.9,Scheduled preventive maintenance - 5 task(s),Slight oil seepage observed; monitored.,Completed,2025-08-30,,MR-00263,WO-25-00263
+CPF-651,2025-07-31,Preventive,T-018,1.4,Scheduled preventive maintenance - 2 task(s),Slight oil seepage observed; monitored.,Completed,2025-08-30,,MR-00264,WO-25-00264
+PKG-201,2025-08-05,Preventive,T-002,4.1,Scheduled preventive maintenance - 7 task(s),Minor powder accumulation cleaned.,Completed,2025-09-04,,MR-00265,WO-25-00265
+TPR-601,2025-08-07,Corrective,T-013,1.6,Corrective maintenance for INC-109: Bearing noise and vibration during production,Spectrum analysis showed bearing defect frequency (BPFO) peaks.,Completed,,INC-109,MR-00266,WO-25-00266
+PKG-201,2025-08-09,Corrective,T-017,4.4,Corrective maintenance for INC-110: Wrinkled and uneven seals,Jaw parallelism out of tolerance; jaw spring tension uneven.,Completed,,INC-110,MR-00267,WO-25-00267
+PKG-202,2025-08-09,Preventive,T-002,3.5,Scheduled preventive maintenance - 5 task(s),Slight oil seepage observed; monitored.,Completed,2025-09-08,,MR-00268,WO-25-00268
+TPR-601,2025-08-09,Corrective,T-015,1.2,Corrective maintenance for INC-111: Control system error,Loose communication cable at HMI.,Completed,,INC-111,MR-00269,WO-25-00269
+PKG-204,2025-08-11,Corrective,T-012,1.0,Corrective maintenance for INC-112: Laminate sealing problem,Foil lot moisture high.,Completed,,INC-112,MR-00270,WO-25-00270
+TPR-601,2025-08-12,Breakdown,T-013,8.0,Corrective maintenance for INC-113: Excessive vibration at main drive,Spectrum analysis showed bearing defect frequency (BPFO) peaks.,Completed,,INC-113,MR-00271,WO-25-00271
+PKG-201,2025-08-13,Corrective,T-006,1.4,Corrective maintenance for INC-114: Main motor overheating and trip,Motor cooling fan cover clogged with dust.,Completed,,INC-114,MR-00272,WO-25-00272
+TPR-601,2025-08-13,Preventive,T-013,2.6,Scheduled preventive maintenance - 3 task(s),Minor powder accumulation cleaned.,Completed,2025-09-12,,MR-00273,WO-25-00273
+PKG-204,2025-08-14,Preventive,T-001,3.9,Scheduled preventive maintenance - 6 task(s),Machine handed over to production after PM.,Completed,2025-09-13,,MR-00274,WO-25-00274
+CTN-301,2025-08-20,Preventive,T-003,2.9,Scheduled preventive maintenance - 3 task(s),Machine in satisfactory condition.,Completed,2025-10-04,,MR-00275,WO-25-00275
+CMP-01,2025-08-25,Preventive,T-005,2.5,Scheduled preventive maintenance - 2 task(s),Slight oil seepage observed; monitored.,Completed,2025-09-24,,MR-00276,WO-25-00276
+BLS-101,2025-09-01,Preventive,T-012,4.2,Scheduled preventive maintenance - 6 task(s),Slight oil seepage observed; monitored.,Completed,2025-10-01,,MR-00277,WO-25-00277
+PKG-201,2025-09-01,Preventive,T-012,3.0,Scheduled preventive maintenance - 5 task(s),Machine handed over to production after PM.,Completed,2025-10-01,,MR-00278,WO-25-00278
+CPF-651,2025-09-02,Preventive,T-013,2.1,Scheduled preventive maintenance - 3 task(s),All checks within limits.,Partially Completed,2025-10-02,,MR-00279,WO-25-00279
+CMP-01,2025-09-04,Corrective,T-014,1.1,Corrective maintenance for INC-116: Abnormal noise from drive end bearing,Excessive radial play detected on drive end bearing. Cage damage visible.,Completed,,INC-116,MR-00280,WO-25-00280
+CPF-651,2025-09-04,Corrective,T-013,0.8,Corrective maintenance for INC-115: Indexing gearbox overheating,Gear tooth wear observed.,Completed,,INC-115,MR-00281,WO-25-00281
+PKG-201,2025-09-05,Corrective,T-007,2.4,Corrective maintenance for INC-117: Excessive vibration at main drive,Excessive radial play detected on drive end bearing. Cage damage visible.,Completed,,INC-117,MR-00282,WO-25-00282
+PKG-202,2025-09-07,Preventive,T-007,5.0,Scheduled preventive maintenance - 7 task(s),Guards and interlocks verified.,Partially Completed,2025-10-07,,MR-00283,WO-25-00283
+PKG-201,2025-09-10,Breakdown,T-007,6.7,Corrective maintenance for INC-118: Laminate sealing problem,Laminate sealant layer thickness below specification (supplier COA).,Completed,,INC-118,MR-00284,WO-25-00284
+TPR-601,2025-09-13,Preventive,T-018,3.1,Scheduled preventive maintenance - 4 task(s),Guards and interlocks verified.,Completed,2025-10-13,,MR-00285,WO-25-00285
+PKG-204,2025-09-15,Preventive,T-017,3.2,Scheduled preventive maintenance - 6 task(s),Guards and interlocks verified.,Completed,2025-10-15,,MR-00286,WO-25-00286
+CTN-301,2025-09-17,Corrective,T-001,0.6,Corrective maintenance for INC-119: Incorrect setup after changeover,Recipe parameters manually overridden.,Completed,,INC-119,MR-00287,WO-25-00287
+CTN-301,2025-09-17,Breakdown,T-017,4.6,Corrective maintenance for INC-120: Incorrect setup after changeover,Changeover parts not set to correct position.,Completed,,INC-120,MR-00288,WO-25-00288
+TPR-601,2025-09-20,Corrective,T-009,1.1,Corrective maintenance for INC-121: Tablet weight variation,Die bore worn on 3 stations.,Completed,,INC-121,MR-00289,WO-25-00289
+CMP-01,2025-09-21,Preventive,T-008,3.3,Scheduled preventive maintenance - 4 task(s),All checks within limits.,Completed,2025-10-21,,MR-00290,WO-25-00290
+PKG-201,2025-09-27,Breakdown,T-001,6.2,Corrective maintenance for INC-122: Parameter setting error,Changeover parts not set to correct position.,Completed,,INC-122,MR-00291,WO-25-00291
+PKG-202,2025-09-28,Corrective,T-002,3.7,Corrective maintenance for INC-124: Bearing noise and vibration during production,Bearing running hot; grease contaminated with fine metal particles.,Completed,,INC-124,MR-00292,WO-25-00292
+PKG-204,2025-09-28,Corrective,T-005,3.2,Corrective maintenance for INC-123: Main motor overheating and trip,Motor cooling fan cover clogged with dust.,Completed,,INC-123,MR-00293,WO-25-00293
+PKG-204,2025-09-28,Corrective,T-015,3.0,Corrective maintenance for INC-125: Sealing temperature not reaching setpoint,Cartridge heater resistance out of specification (open circuit on one element).,Completed,,INC-125,MR-00294,WO-25-00294
+CPF-651,2025-09-29,Preventive,T-018,2.4,Scheduled preventive maintenance - 3 task(s),Machine handed over to production after PM.,Partially Completed,2025-10-29,,MR-00295,WO-25-00295
+PKG-201,2025-10-01,Preventive,T-001,4.1,Scheduled preventive maintenance - 6 task(s),Slight oil seepage observed; monitored.,Completed,2025-10-31,,MR-00296,WO-25-00296
+CMP-01,2025-10-03,Breakdown,T-008,7.9,Corrective maintenance for INC-126: Excessive vibration at main drive,Spectrum analysis showed bearing defect frequency (BPFO) peaks.,Completed,,INC-126,MR-00297,WO-25-00297
+BLS-101,2025-10-04,Preventive,T-017,3.6,Scheduled preventive maintenance - 5 task(s),All checks within limits.,Completed,2025-11-03,,MR-00298,WO-25-00298
+CTN-301,2025-10-07,Preventive,T-001,3.6,Scheduled preventive maintenance - 5 task(s),Machine handed over to production after PM.,Completed,2025-11-21,,MR-00299,WO-25-00299
+PKG-202,2025-10-08,Preventive,T-001,3.8,Scheduled preventive maintenance - 5 task(s),PM deferred; machine released to production without PM.,Deferred,2025-11-07,,MR-00300,WO-25-00300
+CMP-01,2025-10-10,Breakdown,T-008,8.9,Corrective maintenance for INC-128: High vibration alarm - drive side,Bearing running hot; grease contaminated with fine metal particles.,Completed,,INC-128,MR-00301,WO-25-00301
+PKG-202,2025-10-10,Breakdown,T-001,10.4,Corrective maintenance for INC-127: Incorrect sealing - jaw misalignment,Product powder accumulation on jaw surface; jaw cleaning not done at changeover.,Completed,,INC-127,MR-00302,WO-25-00302
+CPF-651,2025-10-12,Breakdown,T-009,6.8,Corrective maintenance for INC-130: Filter choking,Filter torn.,Completed,,INC-130,MR-00303,WO-25-00303
+PKG-201,2025-10-12,Corrective,T-012,1.0,Corrective maintenance for INC-129: Packaging material quality issue,Laminate sealant layer thickness below specification (supplier COA).,Completed,,INC-129,MR-00304,WO-25-00304
+TPR-601,2025-10-12,Preventive,T-018,3.4,Scheduled preventive maintenance - 4 task(s),PM deferred; machine released to production without PM.,Deferred,2025-11-11,,MR-00305,WO-25-00305
+PKG-204,2025-10-14,Preventive,T-007,3.5,Scheduled preventive maintenance - 4 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2025-11-13,,MR-00306,WO-25-00306
+TPR-601,2025-10-14,Breakdown,T-013,7.0,Corrective maintenance for INC-131: Punch tip wear,Upper punch tips worn and pitted.,Completed,,INC-131,MR-00307,WO-25-00307
+BLS-101,2025-10-19,Corrective,T-005,2.1,Corrective maintenance for INC-132: Heater failure - weak seals,Heater element sheath cracked; uneven heating across jaw width.,Completed,,INC-132,MR-00308,WO-25-00308
+CMP-01,2025-10-19,Preventive,T-005,2.2,Scheduled preventive maintenance - 2 task(s),Machine handed over to production after PM.,Completed,2025-11-18,,MR-00309,WO-25-00309
+CMP-01,2025-10-24,Corrective,T-008,4.5,Corrective maintenance for INC-134: Excessive vibration at main drive,Excessive radial play detected on drive end bearing. Cage damage visible.,Completed,,INC-134,MR-00310,WO-25-00310
+CTN-301,2025-10-24,Breakdown,T-005,3.5,Corrective maintenance for INC-133: HMI frozen - unexpected stop,Power supply fluctuation.,Completed,,INC-133,MR-00311,WO-25-00311
+CPF-651,2025-10-27,Preventive,T-002,1.9,Scheduled preventive maintenance - 3 task(s),Machine in satisfactory condition.,Completed,2025-11-26,,MR-00312,WO-25-00312
+PKG-201,2025-10-27,Breakdown,T-015,7.4,Corrective maintenance for INC-135: HMI frozen - unexpected stop,Power supply fluctuation.,Completed,,INC-135,MR-00313,WO-25-00313
+PKG-201,2025-10-30,Preventive,T-001,2.8,Scheduled preventive maintenance - 5 task(s),Slight oil seepage observed; monitored.,Completed,2025-11-29,,MR-00314,WO-25-00314
+BLS-101,2025-11-03,Preventive,T-002,2.7,Scheduled preventive maintenance - 4 task(s),No abnormality observed.,Completed,2025-12-03,,MR-00315,WO-25-00315
+PKG-202,2025-11-04,Preventive,T-003,5.0,Scheduled preventive maintenance - 8 task(s),Machine in satisfactory condition.,Partially Completed,2025-12-04,,MR-00316,WO-25-00316
+PKG-202,2025-11-07,Corrective,T-004,3.8,Corrective maintenance for INC-136: Inconsistent machine temperature,Calibration of temperature loop was overdue at time of incident.,Completed,,INC-136,MR-00317,WO-25-00317
+TPR-601,2025-11-12,Preventive,T-018,3.9,Scheduled preventive maintenance - 5 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2025-12-12,,MR-00318,WO-25-00318
+PKG-204,2025-11-15,Preventive,T-017,4.7,Scheduled preventive maintenance - 8 task(s),Machine handed over to production after PM.,Partially Completed,2025-12-15,,MR-00319,WO-25-00319
+CMP-01,2025-11-17,Preventive,T-005,1.7,Scheduled preventive maintenance - 2 task(s),Machine handed over to production after PM.,Completed,2025-12-17,,MR-00320,WO-25-00320
+CTN-301,2025-11-20,Preventive,T-001,2.7,Scheduled preventive maintenance - 3 task(s),Slight oil seepage observed; monitored.,Completed,2026-01-04,,MR-00321,WO-25-00321
+PKG-204,2025-11-20,Corrective,T-003,1.4,Corrective maintenance for INC-137: Excessive vibration at main drive,Spectrum analysis showed bearing defect frequency (BPFO) peaks.,Completed,,INC-137,MR-00322,WO-25-00322
+CPF-651,2025-11-24,Preventive,T-018,1.4,Scheduled preventive maintenance - 2 task(s),No abnormality observed.,Completed,2025-12-24,,MR-00323,WO-25-00323
+PKG-201,2025-11-28,Preventive,T-012,4.5,Scheduled preventive maintenance - 7 task(s),Machine in satisfactory condition.,Completed,2025-12-28,,MR-00324,WO-25-00324
+BLS-101,2025-12-01,Preventive,T-001,4.1,Scheduled preventive maintenance - 7 task(s),Slight oil seepage observed; monitored.,Partially Completed,2025-12-31,,MR-00325,WO-25-00325
+PKG-202,2025-12-01,Preventive,T-017,3.7,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2025-12-31,,MR-00326,WO-25-00326
+CTN-301,2025-12-12,Corrective,T-001,2.5,Corrective maintenance for INC-138: Gearbox oil leak,Gear tooth wear observed.,Completed,,INC-138,MR-00327,WO-25-00327
+PKG-201,2025-12-12,Breakdown,T-003,4.8,Corrective maintenance for INC-139: Drive belt worn,"Belt glazing observed, pulley grooves worn.",Completed,,INC-139,MR-00328,WO-25-00328
+BLS-101,2025-12-14,Breakdown,T-006,3.9,Corrective maintenance for INC-140: Sealing heater alarm,Heater element sheath cracked; uneven heating across jaw width.,Completed,,INC-140,MR-00329,WO-25-00329
+TPR-601,2025-12-15,Preventive,T-016,2.4,Scheduled preventive maintenance - 3 task(s),Slight oil seepage observed; monitored.,Completed,2026-01-14,,MR-00330,WO-25-00330
+CMP-01,2025-12-17,Preventive,T-014,2.6,Scheduled preventive maintenance - 4 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2026-01-16,,MR-00331,WO-25-00331
+PKG-204,2025-12-17,Preventive,T-003,3.1,Scheduled preventive maintenance - 5 task(s),Machine handed over to production after PM.,Partially Completed,2026-01-16,,MR-00332,WO-25-00332
+BLS-101,2025-12-18,Corrective,T-002,1.5,Corrective maintenance for INC-141: Abnormal noise from drive end bearing,Excessive radial play detected on drive end bearing. Cage damage visible.,Completed,,INC-141,MR-00333,WO-25-00333
+PKG-204,2025-12-24,Corrective,T-011,0.9,Corrective maintenance for INC-142: Temperature controller deviation,Thermocouple cable insulation damaged near jaw movement point.,Completed,,INC-142,MR-00334,WO-25-00334
+PKG-204,2025-12-24,Corrective,T-012,1.5,Corrective maintenance for INC-143: Excessive vibration at main drive,Spectrum analysis showed bearing defect frequency (BPFO) peaks.,Completed,,INC-143,MR-00335,WO-25-00335
+CPF-651,2025-12-26,Preventive,T-009,3.0,Scheduled preventive maintenance - 4 task(s),No abnormality observed.,Partially Completed,2026-01-25,,MR-00336,WO-25-00336
+PKG-201,2025-12-29,Preventive,T-003,2.7,Scheduled preventive maintenance - 4 task(s),Minor powder accumulation cleaned.,Completed,2026-01-28,,MR-00337,WO-25-00337
+PKG-202,2025-12-30,Preventive,T-012,4.0,Scheduled preventive maintenance - 6 task(s),Minor powder accumulation cleaned.,Completed,2026-01-29,,MR-00338,WO-25-00338
+BLS-101,2026-01-03,Preventive,T-007,3.8,Scheduled preventive maintenance - 5 task(s),All checks within limits.,Partially Completed,2026-02-02,,MR-00339,WO-26-00339
+CTN-301,2026-01-03,Preventive,T-002,2.8,Scheduled preventive maintenance - 5 task(s),All checks within limits.,Completed,2026-02-17,,MR-00340,WO-26-00340
+CTN-301,2026-01-03,Corrective,T-007,4.5,Corrective maintenance for INC-144: Drive belt worn,Timing belt teeth worn; belt tension below specification.,Completed,,INC-144,MR-00341,WO-26-00341
+CPF-651,2026-01-05,Corrective,T-002,3.0,Corrective maintenance for INC-145: Filter choking,Filter heavily loaded with dust.,Completed,,INC-145,MR-00342,WO-26-00342
+TPR-601,2026-01-12,Preventive,T-002,3.0,Scheduled preventive maintenance - 4 task(s),All checks within limits.,Completed,2026-02-11,,MR-00343,WO-26-00343
+PKG-204,2026-01-14,Preventive,T-001,3.9,Scheduled preventive maintenance - 7 task(s),PM deferred; machine released to production without PM.,Deferred,2026-02-13,,MR-00344,WO-26-00344
+CMP-01,2026-01-16,Preventive,T-014,2.0,Scheduled preventive maintenance - 2 task(s),No abnormality observed.,Completed,2026-02-15,,MR-00345,WO-26-00345
+PKG-204,2026-01-21,Breakdown,T-017,11.9,Corrective maintenance for INC-146: Cylinder movement slow,Solenoid valve sticking intermittently.,Completed,,INC-146,MR-00346,WO-26-00346
+CMP-01,2026-01-25,Corrective,T-005,1.4,Corrective maintenance for INC-148: VFD fault trip,DC bus capacitor degraded.,Completed,,INC-148,MR-00347,WO-26-00347
+PKG-204,2026-01-25,Corrective,T-007,4.4,Corrective maintenance for INC-147: Sealing jaw wear causing leakage,PTFE tape on jaw face torn and burnt.,Completed,,INC-147,MR-00348,WO-26-00348
+CTN-301,2026-01-27,Breakdown,T-005,7.7,Corrective maintenance for INC-149: Control system error,Loose communication cable at HMI.,Completed,,INC-149,MR-00349,WO-26-00349
+CPF-651,2026-01-28,Preventive,T-009,1.6,Scheduled preventive maintenance - 2 task(s),Machine handed over to production after PM.,Partially Completed,2026-02-27,,MR-00350,WO-26-00350
+PKG-201,2026-01-29,Preventive,T-001,4.7,Scheduled preventive maintenance - 7 task(s),All checks within limits.,Completed,2026-02-28,,MR-00351,WO-26-00351
+BLS-101,2026-01-30,Preventive,T-001,3.5,Scheduled preventive maintenance - 6 task(s),Machine in satisfactory condition.,Partially Completed,2026-03-01,,MR-00352,WO-26-00352
+PKG-202,2026-01-31,Preventive,T-017,3.7,Scheduled preventive maintenance - 5 task(s),No abnormality observed.,Completed,2026-03-02,,MR-00353,WO-26-00353
+PKG-201,2026-02-10,Corrective,T-003,3.8,Corrective maintenance for INC-150: High vibration alarm - drive side,Bearing outer race found pitted; grease discoloured and dry.,Completed,,INC-150,MR-00354,WO-26-00354
+BLS-101,2026-02-12,Corrective,T-011,1.5,Corrective maintenance for INC-151: Thermocouple drift - temperature deviation,Thermocouple reading 9 C lower than calibrated reference probe.,Completed,,INC-151,MR-00355,WO-26-00355
+PKG-204,2026-02-12,Preventive,T-003,4.8,Scheduled preventive maintenance - 8 task(s),Slight oil seepage observed; monitored.,Completed,2026-03-14,,MR-00356,WO-26-00356
+CMP-01,2026-02-13,Preventive,T-005,2.4,Scheduled preventive maintenance - 2 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2026-03-15,,MR-00357,WO-26-00357
+TPR-601,2026-02-14,Preventive,T-018,2.0,Scheduled preventive maintenance - 3 task(s),Guards and interlocks verified.,Completed,2026-03-16,,MR-00358,WO-26-00358
+CTN-301,2026-02-15,Preventive,T-002,2.7,Scheduled preventive maintenance - 3 task(s),Slight oil seepage observed; monitored.,Completed,2026-04-01,,MR-00359,WO-26-00359
+PKG-204,2026-02-23,Corrective,T-007,1.3,Corrective maintenance for INC-152: Pack cut-off position variation,Registration sensor lens dirty; sensitivity drifted.,Completed,,INC-152,MR-00360,WO-26-00360
+CPF-651,2026-02-25,Breakdown,T-018,12.7,Corrective maintenance for INC-153: Filter choking,Filter change overdue.,Completed,,INC-153,MR-00361,WO-26-00361
+CPF-651,2026-02-27,Preventive,T-002,2.3,Scheduled preventive maintenance - 3 task(s),No abnormality observed.,Completed,2026-03-29,,MR-00362,WO-26-00362
+PKG-202,2026-03-02,Preventive,T-002,4.2,Scheduled preventive maintenance - 7 task(s),Machine in satisfactory condition.,Completed,2026-04-01,,MR-00363,WO-26-00363
+PKG-201,2026-03-03,Preventive,T-017,3.4,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2026-04-02,,MR-00364,WO-26-00364
+BLS-101,2026-03-04,Preventive,T-017,3.8,Scheduled preventive maintenance - 6 task(s),Slight oil seepage observed; monitored.,Completed,2026-04-03,,MR-00365,WO-26-00365
+TPR-601,2026-03-12,Corrective,T-018,1.8,Corrective maintenance for INC-154: Sensor fault - false stoppages,Sensor cable damaged.,Completed,,INC-154,MR-00366,WO-26-00366
+TPR-601,2026-03-13,Preventive,T-002,3.4,Scheduled preventive maintenance - 5 task(s),All checks within limits.,Completed,2026-04-12,,MR-00367,WO-26-00367
+CMP-01,2026-03-15,Preventive,T-008,2.3,Scheduled preventive maintenance - 4 task(s),Minor powder accumulation cleaned.,Completed,2026-04-14,,MR-00368,WO-26-00368
+PKG-204,2026-03-16,Preventive,T-002,3.3,Scheduled preventive maintenance - 4 task(s),Minor powder accumulation cleaned.,Completed,2026-04-15,,MR-00369,WO-26-00369
+PKG-204,2026-03-19,Corrective,T-007,1.2,Corrective maintenance for INC-155: Excessive vibration at main drive,Bearing running hot; grease contaminated with fine metal particles.,Completed,,INC-155,MR-00370,WO-26-00370
+CPF-651,2026-03-29,Preventive,T-009,2.9,Scheduled preventive maintenance - 3 task(s),All checks within limits.,Completed,2026-04-28,,MR-00371,WO-26-00371
+CPF-651,2026-03-29,Corrective,T-009,2.0,Corrective maintenance for INC-156: Indexing gearbox overheating,Gear tooth wear observed.,Completed,,INC-156,MR-00372,WO-26-00372
+PKG-202,2026-03-31,Breakdown,T-005,10.6,Corrective maintenance for INC-157: PLC communication fault,PLC input module failed.,Completed,,INC-157,MR-00373,WO-26-00373
+PKG-202,2026-04-02,Preventive,T-001,3.0,Scheduled preventive maintenance - 4 task(s),Machine in satisfactory condition.,Completed,2026-05-02,,MR-00374,WO-26-00374
+CTN-301,2026-04-03,Preventive,T-003,3.5,Scheduled preventive maintenance - 5 task(s),Machine in satisfactory condition.,Completed,2026-05-18,,MR-00375,WO-26-00375
+PKG-201,2026-04-05,Preventive,T-007,3.6,Scheduled preventive maintenance - 6 task(s),PM deferred; machine released to production without PM.,Deferred,2026-05-05,,MR-00376,WO-26-00376
+BLS-101,2026-04-06,Preventive,T-012,3.2,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2026-05-06,,MR-00377,WO-26-00377
+CMP-01,2026-04-09,Corrective,T-006,1.7,Corrective maintenance for INC-158: Cooling failure alarm,Cooling water flow low due to choked strainer.,Completed,,INC-158,MR-00378,WO-26-00378
+CMP-01,2026-04-11,Preventive,T-014,1.6,Scheduled preventive maintenance - 2 task(s),All checks within limits.,Completed,2026-05-11,,MR-00379,WO-26-00379
+TPR-601,2026-04-11,Preventive,T-009,1.9,Scheduled preventive maintenance - 2 task(s),All checks within limits.,Completed,2026-05-11,,MR-00380,WO-26-00380
+PKG-202,2026-04-12,Corrective,T-007,1.9,Corrective maintenance for INC-159: Pack cut-off position variation,Dancer arm tension inconsistent.,Completed,,INC-159,MR-00381,WO-26-00381
+PKG-204,2026-04-14,Preventive,T-001,4.0,Scheduled preventive maintenance - 6 task(s),Minor powder accumulation cleaned.,Completed,2026-05-14,,MR-00382,WO-26-00382
+BLS-101,2026-04-18,Corrective,T-007,4.2,Corrective maintenance for INC-161: Gearbox noise,Oil seal worn; oil level low.,Completed,,INC-161,MR-00383,WO-26-00383
+PKG-204,2026-04-18,Breakdown,T-007,11.4,Corrective maintenance for INC-160: Film tracking and registration error,Film roll unwinding brake worn.,Completed,,INC-160,MR-00384,WO-26-00384
+PKG-202,2026-04-21,Corrective,T-007,3.2,Corrective maintenance for INC-162: High vibration alarm - drive side,Bearing running hot; grease contaminated with fine metal particles.,Completed,,INC-162,MR-00385,WO-26-00385
+CPF-651,2026-04-26,Preventive,T-002,2.7,Scheduled preventive maintenance - 3 task(s),Guards and interlocks verified.,Completed,2026-05-26,,MR-00386,WO-26-00386
+PKG-202,2026-04-28,Breakdown,T-007,12.3,Corrective maintenance for INC-163: High vibration alarm - drive side,Bearing running hot; grease contaminated with fine metal particles.,Completed,,INC-163,MR-00387,WO-26-00387
+CMP-01,2026-05-01,Corrective,T-006,1.8,Corrective maintenance for INC-164: Electrical panel temperature high,Panel cooling fan seized.,Completed,,INC-164,MR-00388,WO-26-00388
+PKG-202,2026-05-01,Preventive,T-001,4.5,Scheduled preventive maintenance - 7 task(s),Guards and interlocks verified.,Completed,2026-05-31,,MR-00389,WO-26-00389
+PKG-201,2026-05-05,Preventive,T-003,4.9,Scheduled preventive maintenance - 7 task(s),Machine handed over to production after PM.,Completed,2026-06-04,,MR-00390,WO-26-00390
+TPR-601,2026-05-08,Preventive,T-009,2.8,Scheduled preventive maintenance - 5 task(s),No abnormality observed.,Completed,2026-06-07,,MR-00391,WO-26-00391
+BLS-101,2026-05-09,Preventive,T-001,3.1,Scheduled preventive maintenance - 4 task(s),All checks within limits.,Completed,2026-06-08,,MR-00392,WO-26-00392
+CMP-01,2026-05-10,Preventive,T-008,1.6,Scheduled preventive maintenance - 2 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2026-06-09,,MR-00393,WO-26-00393
+PKG-204,2026-05-15,Preventive,T-017,3.7,Scheduled preventive maintenance - 6 task(s),Machine handed over to production after PM.,Completed,2026-06-14,,MR-00394,WO-26-00394
+CMP-01,2026-05-16,Breakdown,T-006,10.3,Corrective maintenance for INC-165: Machine overheating - motor overload,Motor current 18% above rated value; mechanical binding in drive train found.,Completed,,INC-165,MR-00395,WO-26-00395
+CTN-301,2026-05-21,Preventive,T-003,2.1,Scheduled preventive maintenance - 3 task(s),Machine handed over to production after PM.,Completed,2026-07-05,,MR-00396,WO-26-00396
+BLS-101,2026-05-24,Corrective,T-002,0.9,Corrective maintenance for INC-166: Pack cut-off position variation,Registration sensor lens dirty; sensitivity drifted.,Completed,,INC-166,MR-00397,WO-26-00397
+PKG-204,2026-05-25,Corrective,T-012,2.3,Corrective maintenance for INC-167: Laminate sealing problem,Foil lot moisture high.,Completed,,INC-167,MR-00398,WO-26-00398
+CMP-01,2026-05-27,Corrective,T-005,0.7,Corrective maintenance for INC-168: Speed fluctuation - drive fault,VFD heat sink clogged with dust.,Completed,,INC-168,MR-00399,WO-26-00399
+CPF-651,2026-05-29,Preventive,T-013,2.3,Scheduled preventive maintenance - 2 task(s),All checks within limits.,Completed,2026-06-28,,MR-00400,WO-26-00400
+PKG-202,2026-05-31,Preventive,T-017,3.3,Scheduled preventive maintenance - 5 task(s),Machine handed over to production after PM.,Completed,2026-06-30,,MR-00401,WO-26-00401
+BLS-101,2026-06-07,Preventive,T-017,4.1,Scheduled preventive maintenance - 7 task(s),All checks within limits.,Completed,2026-07-07,,MR-00402,WO-26-00402
+PKG-201,2026-06-07,Preventive,T-017,2.8,Scheduled preventive maintenance - 5 task(s),Minor powder accumulation cleaned.,Completed,2026-07-07,,MR-00403,WO-26-00403
+TPR-601,2026-06-07,Preventive,T-002,2.4,Scheduled preventive maintenance - 3 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2026-07-07,,MR-00404,WO-26-00404
+CMP-01,2026-06-09,Preventive,T-008,2.4,Scheduled preventive maintenance - 4 task(s),All checks within limits.,Partially Completed,2026-07-09,,MR-00405,WO-26-00405
+PKG-204,2026-06-14,Preventive,T-001,3.8,Scheduled preventive maintenance - 6 task(s),Slight oil seepage observed; monitored.,Completed,2026-07-14,,MR-00406,WO-26-00406
+PKG-204,2026-06-15,Corrective,T-007,3.5,Corrective maintenance for INC-169: Proximity sensor misaligned,Sensor cable damaged.,Completed,,INC-169,MR-00407,WO-26-00407
+PKG-202,2026-06-19,Corrective,T-017,1.4,Corrective maintenance for INC-170: High vibration alarm - drive side,Bearing outer race found pitted; grease discoloured and dry.,Completed,,INC-170,MR-00408,WO-26-00408
+CMP-01,2026-06-25,Breakdown,T-014,9.6,Corrective maintenance for INC-171: High filter differential pressure,Filter change overdue.,Completed,,INC-171,MR-00409,WO-26-00409
+CPF-651,2026-06-25,Preventive,T-013,2.7,Scheduled preventive maintenance - 4 task(s),Machine in satisfactory condition.,Completed,2026-07-25,,MR-00410,WO-26-00410
+PKG-204,2026-06-25,Corrective,T-007,4.2,Corrective maintenance for INC-172: High vibration alarm - drive side,Bearing running hot; grease contaminated with fine metal particles.,Completed,,INC-172,MR-00411,WO-26-00411
+PKG-202,2026-06-27,Preventive,T-001,3.2,Scheduled preventive maintenance - 6 task(s),Minor powder accumulation cleaned.,Completed,2026-07-27,,MR-00412,WO-26-00412
+PKG-201,2026-06-29,Breakdown,T-007,8.1,Corrective maintenance for INC-173: High vibration alarm - drive side,Bearing outer race found pitted; grease discoloured and dry.,Completed,,INC-173,MR-00413,WO-26-00413
+BLS-101,2026-07-06,Preventive,T-002,3.2,Scheduled preventive maintenance - 4 task(s),Slight oil seepage observed; monitored.,Completed,2026-08-05,,MR-00414,WO-26-00414
+PKG-201,2026-07-06,Preventive,T-017,4.1,Scheduled preventive maintenance - 6 task(s),Slight oil seepage observed; monitored.,Completed,2026-08-05,,MR-00415,WO-26-00415
+TPR-601,2026-07-06,Corrective,T-016,1.0,Corrective maintenance for INC-174: Frequent feeder stoppages,Feeder brush worn.,Completed,,INC-174,MR-00416,WO-26-00416
+CTN-301,2026-07-07,Preventive,T-002,2.8,Scheduled preventive maintenance - 5 task(s),Machine handed over to production after PM.,Completed,2026-08-21,,MR-00417,WO-26-00417
+CMP-01,2026-07-08,Preventive,T-014,2.0,Scheduled preventive maintenance - 2 task(s),Machine handed over to production after PM.,Completed,2026-08-07,,MR-00418,WO-26-00418
+TPR-601,2026-07-10,Preventive,T-009,3.3,Scheduled preventive maintenance - 4 task(s),Minor powder accumulation cleaned.,Completed,2026-08-09,,MR-00419,WO-26-00419
+CPF-651,2026-07-15,Corrective,T-002,2.1,Corrective maintenance for INC-175: Proximity sensor misaligned,Proximity sensor bracket loose; sensing gap out of range.,Completed,,INC-175,MR-00420,WO-26-00420
+PKG-204,2026-07-16,Preventive,T-017,2.4,Scheduled preventive maintenance - 4 task(s),Slight oil seepage observed; monitored.,Partially Completed,2026-08-15,,MR-00421,WO-26-00421
+TPR-601,2026-07-18,Corrective,T-002,1.6,Corrective maintenance for INC-176: Tablet weight variation,Punch length variation found.,Completed,,INC-176,MR-00422,WO-26-00422
+PKG-204,2026-07-20,Corrective,T-002,1.0,Corrective maintenance for INC-177: Laminate sealing problem,Foil lot moisture high.,Completed,,INC-177,MR-00423,WO-26-00423
+PKG-202,2026-07-27,Preventive,T-003,2.9,Scheduled preventive maintenance - 5 task(s),Machine in satisfactory condition.,Completed,2026-08-26,,MR-00424,WO-26-00424
+TPR-601,2026-07-27,Breakdown,T-018,4.0,Corrective maintenance for INC-178: Capping and sticking observed,Punch length variation found.,Completed,,INC-178,MR-00425,WO-26-00425
+CPF-651,2026-07-28,Preventive,T-009,1.3,Scheduled preventive maintenance - 2 task(s),No abnormality observed.,Completed,2026-08-27,,MR-00426,WO-26-00426
+PKG-201,2026-07-28,Breakdown,T-005,9.4,Corrective maintenance for INC-179: HMI frozen - unexpected stop,PLC input module failed.,Completed,,INC-179,MR-00427,WO-26-00427
+PKG-204,2026-07-28,Corrective,T-012,1.2,Corrective maintenance for INC-180: Seal pattern incomplete,Product powder accumulation on jaw surface; jaw cleaning not done at changeover.,Completed,,INC-180,MR-00428,WO-26-00428
+CPF-651,2026-08-03,Corrective,T-016,1.6,Corrective maintenance for INC-181: Indexing gearbox overheating,Oil seal worn; oil level low.,Completed,,INC-181,MR-00429,WO-26-00429
+CPF-651,2026-08-05,Corrective,T-009,4.0,Corrective maintenance for INC-182: Frequent feeder stoppages,Product dust accumulation in track.,Completed,,INC-182,MR-00430,WO-26-00430
+PKG-201,2026-08-05,Preventive,T-012,3.9,Scheduled preventive maintenance - 5 task(s),Machine handed over to production after PM.,Completed,2026-09-04,,MR-00431,WO-26-00431
+CMP-01,2026-08-06,Preventive,T-014,1.3,Scheduled preventive maintenance - 2 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Partially Completed,2026-09-05,,MR-00432,WO-26-00432
+PKG-202,2026-08-07,Corrective,T-012,1.8,Corrective maintenance for INC-183: Abnormal noise from drive end bearing,Bearing running hot; grease contaminated with fine metal particles.,Completed,,INC-183,MR-00433,WO-26-00433
+BLS-101,2026-08-08,Preventive,T-001,3.8,Scheduled preventive maintenance - 5 task(s),Slight oil seepage observed; monitored.,Completed,2026-09-07,,MR-00434,WO-26-00434
+PKG-204,2026-08-10,Corrective,T-002,3.3,Corrective maintenance for INC-184: Film tracking and registration error,Dancer arm tension inconsistent.,Completed,,INC-184,MR-00435,WO-26-00435
+TPR-601,2026-08-10,Preventive,T-009,2.3,Scheduled preventive maintenance - 3 task(s),Minor powder accumulation cleaned.,Completed,2026-09-09,,MR-00436,WO-26-00436
+TPR-601,2026-08-10,Corrective,T-016,1.7,Corrective maintenance for INC-185: Punch tip wear,Upper punch tips worn and pitted.,Completed,,INC-185,MR-00437,WO-26-00437
+PKG-204,2026-08-12,Preventive,T-002,5.1,Scheduled preventive maintenance - 8 task(s),Machine in satisfactory condition.,Partially Completed,2026-09-11,,MR-00438,WO-26-00438
+PKG-202,2026-08-19,Corrective,T-012,2.3,Corrective maintenance for INC-186: Sealing jaw wear causing leakage,Sealing jaws misaligned by approx. 0.4 mm; serrations worn on one side.,Completed,,INC-186,MR-00439,WO-26-00439
+CTN-301,2026-08-20,Preventive,T-017,2.4,Scheduled preventive maintenance - 3 task(s),Machine in satisfactory condition.,Completed,2026-10-04,,MR-00440,WO-26-00440
+PKG-204,2026-08-20,Corrective,T-001,0.9,Corrective maintenance for INC-187: Overheating of cam and guide area,Cam followers dry with signs of scoring. Grease of wrong grade found in one point.,Completed,,INC-187,MR-00441,WO-26-00441
+TPR-601,2026-08-20,Corrective,T-016,2.2,Corrective maintenance for INC-188: Capping and sticking observed,Punch length variation found.,Completed,,INC-188,MR-00442,WO-26-00442
+PKG-204,2026-08-22,Corrective,T-002,1.3,Corrective maintenance for INC-189: Excessive vibration at main drive,Bearing outer race found pitted; grease discoloured and dry.,Completed,,INC-189,MR-00443,WO-26-00443
+CPF-651,2026-08-28,Preventive,T-009,2.2,Scheduled preventive maintenance - 3 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2026-09-27,,MR-00444,WO-26-00444
+PKG-204,2026-08-28,Corrective,T-017,3.6,Corrective maintenance for INC-190: Film tracking and registration error,Registration sensor lens dirty; sensitivity drifted.,Completed,,INC-190,MR-00445,WO-26-00445
+CPF-651,2026-08-29,Corrective,T-013,1.3,Corrective maintenance for INC-191: Low air pressure - inconsistent jaw pressure,Air leak at push-fit connector of jaw cylinder.,Completed,,INC-191,MR-00446,WO-26-00446
+PKG-202,2026-08-29,Preventive,T-001,5.0,Scheduled preventive maintenance - 7 task(s),Minor powder accumulation cleaned.,Partially Completed,2026-09-28,,MR-00447,WO-26-00447
+CMP-01,2026-08-31,Corrective,T-014,4.3,Corrective maintenance for INC-192: Filter choking,Filter torn.,Completed,,INC-192,MR-00448,WO-26-00448
+CMP-01,2026-09-05,Corrective,T-015,2.6,Corrective maintenance for INC-193: Electrical panel temperature high,Cooling water flow low due to choked strainer.,Completed,,INC-193,MR-00449,WO-26-00449
+PKG-201,2026-09-05,Preventive,T-002,4.9,Scheduled preventive maintenance - 7 task(s),PM deferred; machine released to production without PM.,Deferred,2026-10-05,,MR-00450,WO-26-00450
+CMP-01,2026-09-06,Preventive,T-014,2.7,Scheduled preventive maintenance - 4 task(s),Slight oil seepage observed; monitored.,Completed,2026-10-06,,MR-00451,WO-26-00451
+BLS-101,2026-09-08,Preventive,T-002,4.2,Scheduled preventive maintenance - 6 task(s),Minor powder accumulation cleaned.,Completed,2026-10-08,,MR-00452,WO-26-00452
+PKG-204,2026-09-08,Preventive,T-002,3.7,Scheduled preventive maintenance - 5 task(s),PM deferred; machine released to production without PM.,Deferred,2026-10-08,,MR-00453,WO-26-00453
+TPR-601,2026-09-10,Preventive,T-013,3.2,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2026-10-10,,MR-00454,WO-26-00454
+CMP-01,2026-09-12,Corrective,T-014,3.8,Corrective maintenance for INC-194: Excessive vibration at main drive,Excessive radial play detected on drive end bearing. Cage damage visible.,Completed,,INC-194,MR-00455,WO-26-00455
+TPR-601,2026-09-13,Corrective,T-009,1.0,Corrective maintenance for INC-195: Punch tip wear,Upper punch tips worn and pitted.,Completed,,INC-195,MR-00456,WO-26-00456
+BLS-101,2026-09-16,Corrective,T-017,1.2,Corrective maintenance for INC-196: Proximity sensor misaligned,Sensor cable damaged.,Completed,,INC-196,MR-00457,WO-26-00457
+CPF-651,2026-09-22,Corrective,T-016,1.6,Corrective maintenance for INC-197: Low air pressure - inconsistent jaw pressure,Solenoid valve sticking intermittently.,Completed,,INC-197,MR-00458,WO-26-00458
+CPF-651,2026-09-24,Breakdown,T-013,10.6,Corrective maintenance for INC-198: Proximity sensor misaligned,Proximity sensor bracket loose; sensing gap out of range.,Completed,,INC-198,MR-00459,WO-26-00459
+PKG-202,2026-09-27,Preventive,T-007,3.2,Scheduled preventive maintenance - 5 task(s),Minor powder accumulation cleaned.,Partially Completed,2026-10-27,,MR-00460,WO-26-00460
+CPF-651,2026-09-28,Preventive,T-018,2.5,Scheduled preventive maintenance - 3 task(s),Machine in satisfactory condition.,Completed,2026-10-28,,MR-00461,WO-26-00461
+CTN-301,2026-09-28,Corrective,T-005,1.0,Corrective maintenance for INC-199: PLC communication fault,Loose communication cable at HMI.,Completed,,INC-199,MR-00462,WO-26-00462
+CTN-301,2026-10-01,Preventive,T-003,2.8,Scheduled preventive maintenance - 5 task(s),No abnormality observed.,Completed,2026-11-15,,MR-00463,WO-26-00463
+CTN-301,2026-10-01,Corrective,T-007,3.8,Corrective maintenance for INC-200: Squealing noise from belt drive,Timing belt teeth worn; belt tension below specification.,Completed,,INC-200,MR-00464,WO-26-00464
+PKG-202,2026-10-01,Corrective,T-004,3.9,Corrective maintenance for INC-201: Temperature controller deviation,Thermocouple cable insulation damaged near jaw movement point.,Completed,,INC-201,MR-00465,WO-26-00465
+PKG-204,2026-10-02,Corrective,T-017,4.0,Corrective maintenance for INC-202: Excessive vibration reported at main drive,Drive end bearing showing early-stage wear; grease contaminated with fine powder.,Completed,,INC-202,MR-00466,WO-26-00466
+CPF-651,2026-10-03,Corrective,T-018,0.9,Corrective maintenance for INC-203: Indexing gearbox overheating,Wrong oil grade topped up.,Completed,,INC-203,MR-00467,WO-26-00467
+PKG-201,2026-10-03,Preventive,T-002,4.2,Scheduled preventive maintenance - 7 task(s),Machine in satisfactory condition.,Completed,2026-11-02,,MR-00468,WO-26-00468
+BLS-101,2026-10-05,Preventive,T-007,3.2,Scheduled preventive maintenance - 5 task(s),Guards and interlocks verified.,Completed,2026-11-04,,MR-00469,WO-26-00469
+PKG-204,2026-10-05,Preventive,T-001,4.9,Scheduled preventive maintenance - 7 task(s),All checks within limits.,Partially Completed,2026-11-04,,MR-00470,WO-26-00470
+CMP-01,2026-10-06,Preventive,T-005,2.2,Scheduled preventive maintenance - 2 task(s),Machine handed over to production after PM.,Completed,2026-11-05,,MR-00471,WO-26-00471
+BLS-101,2026-10-08,Corrective,T-006,2.2,Corrective maintenance for INC-205: Machine overheating - motor overload,Winding insulation resistance low.,Completed,,INC-205,MR-00472,WO-26-00472
+PKG-201,2026-10-08,Corrective,T-015,4.3,Corrective maintenance for INC-204: Main motor overheating and trip,Motor cooling fan cover clogged with dust.,Completed,,INC-204,MR-00473,WO-26-00473
+TPR-601,2026-10-09,Preventive,T-013,2.4,Scheduled preventive maintenance - 2 task(s),Slight oil seepage observed; monitored.,Completed,2026-11-08,,MR-00474,WO-26-00474
+PKG-202,2026-10-23,Corrective,T-001,4.2,Corrective maintenance for INC-206: Wrinkled and uneven seals,Sealing jaws misaligned by approx. 0.4 mm; serrations worn on one side.,Completed,,INC-206,MR-00475,WO-26-00475
+BLS-101,2026-10-24,Breakdown,T-003,11.7,Corrective maintenance for INC-207: Packaging material quality issue,Laminate sealant layer thickness below specification (supplier COA).,Completed,,INC-207,MR-00476,WO-26-00476
+CPF-651,2026-10-25,Preventive,T-013,2.5,Scheduled preventive maintenance - 3 task(s),PM deferred; machine released to production without PM.,Deferred,2026-11-24,,MR-00477,WO-26-00477
+PKG-202,2026-10-27,Preventive,T-017,4.7,Scheduled preventive maintenance - 8 task(s),Machine handed over to production after PM.,Completed,2026-11-26,,MR-00478,WO-26-00478
+PKG-201,2026-10-30,Preventive,T-001,3.5,Scheduled preventive maintenance - 5 task(s),Slight oil seepage observed; monitored.,Completed,2026-11-29,,MR-00479,WO-26-00479
+BLS-101,2026-11-04,Preventive,T-012,2.3,Scheduled preventive maintenance - 4 task(s),Guards and interlocks verified.,Completed,2026-12-04,,MR-00480,WO-26-00480
+CMP-01,2026-11-05,Preventive,T-008,1.5,Scheduled preventive maintenance - 2 task(s),Minor powder accumulation cleaned.,Completed,2026-12-05,,MR-00481,WO-26-00481
+TPR-601,2026-11-07,Preventive,T-009,3.4,Scheduled preventive maintenance - 5 task(s),Machine handed over to production after PM.,Completed,2026-12-07,,MR-00482,WO-26-00482
+CTN-301,2026-11-12,Preventive,T-002,2.8,Scheduled preventive maintenance - 3 task(s),Slight oil seepage observed; monitored.,Completed,2026-12-27,,MR-00483,WO-26-00483
+PKG-204,2026-11-14,Preventive,T-012,3.5,Scheduled preventive maintenance - 6 task(s),Bearing noise and elevated vibration noted at drive end; vibration re-check recommended within 2 weeks. Heater/thermocouple calibration remains overdue.,Partially Completed,2026-12-14,,MR-00484,WO-26-00484
+BLS-101,2026-11-16,Corrective,T-005,1.0,Corrective maintenance for INC-208: Heater failure - weak seals,Heater terminal connection loose and discoloured due to overheating.,In Progress,,INC-208,MR-00485,WO-26-00485
+BLS-101,2026-11-24,Corrective,T-002,3.8,Corrective maintenance for INC-209: Gearbox oil leak,Oil seal worn; oil level low.,In Progress,,INC-209,MR-00486,WO-26-00486
+CPF-651,2026-11-27,Preventive,T-016,2.0,Scheduled preventive maintenance - 3 task(s),No abnormality observed.,Completed,2026-12-27,,MR-00487,WO-26-00487
+PKG-202,2026-11-28,Preventive,T-003,3.4,Scheduled preventive maintenance - 4 task(s),Slight oil seepage observed; monitored.,Completed,2026-12-28,,MR-00488,WO-26-00488
+PKG-201,2026-12-01,Preventive,T-003,3.9,Scheduled preventive maintenance - 6 task(s),All checks within limits.,Completed,2026-12-31,,MR-00489,WO-26-00489
+BLS-101,2026-12-02,Preventive,T-012,3.8,Scheduled preventive maintenance - 7 task(s),Minor wear observed on wear parts; to be monitored at next PM.,Completed,2027-01-01,,MR-00490,WO-26-00490

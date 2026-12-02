@@ -1,0 +1,18 @@
+type_code,type_name,category,manufacturer,model,manual_doc_id
+FFS,Vertical Form-Fill-Seal Sachet Packaging Machine,Packaging,SealPro Packaging Systems,VFFS-200,MAN-FFS-200
+BLS,Blister Packing Machine (Alu-PVC / Alu-Alu),Packaging,Formix Pharma Machines,BX-120,MAN-BLS-100
+CTN,Horizontal Cartoning Machine,Packaging,Formix Pharma Machines,CX-300,MAN-CTN-300
+LBL,Self-Adhesive Labeling Machine,Packaging,LabelTech Automation,LT-400,MAN-LBL-400
+CKW,Dynamic Checkweigher,Packaging,PrecisionWeigh Instruments,DW-500,MAN-CKW-500
+IND,Induction Cap Sealing Machine,Packaging,SealPro Packaging Systems,IS-450,MAN-SEL-450
+FIL,Volumetric Oral Liquid Filling Machine,Packaging,FlowFill Engineering,VF-350,MAN-FIL-350
+TPR,Rotary Tablet Compression Machine,Manufacturing,RotaPress Technologies,RP-45D,MAN-TPR-600
+CPF,Automatic Capsule Filling Machine,Manufacturing,RotaPress Technologies,CF-650,MAN-CPF-650
+GRN,Rapid Mixer Granulator,Manufacturing,MixMaster Process Equipment,RMG-600,MAN-GRN-700
+FBD,Fluid Bed Dryer,Manufacturing,MixMaster Process Equipment,FBD-120,MAN-FBD-750
+CTG,Automatic Tablet Coating Machine,Manufacturing,MixMaster Process Equipment,AC-150,MAN-CTG-800
+BLD,Bin Blender,Manufacturing,MixMaster Process Equipment,BB-1000,MAN-BLD-850
+CNV,Packaging Line Conveyor,Packaging,ConveyCo Systems,MC-90,MAN-CNV-900
+CMP,Oil-Free Screw Air Compressor,Utilities,AeroComp Industries,OFS-75,MAN-UTL-CMP
+AHU,Air Handling Unit (HVAC),Utilities,CleanAir HVAC Systems,AHU-CR20,MAN-UTL-AHU
+CHL,Process Water Chiller,Utilities,CleanAir HVAC Systems,WC-120,MAN-UTL-CHL

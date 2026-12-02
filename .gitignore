@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Downloaded models (fetched automatically on first use)
+data/models/
+
+# Local, per-user runtime data
+data/chat_history.db
+data/reports/*
+!data/reports/.gitkeep
+data/documents/uploaded/
+
+# Editors / OS
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+.DS_Store

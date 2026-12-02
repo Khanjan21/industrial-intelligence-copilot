@@ -1,0 +1,19 @@
+technician_id,name,role,shift,specialization
+T-001,Ravi Kumar,Maintenance Engineer,General,Packaging equipment
+T-002,Suresh Reddy,Senior Technician,A,Mechanical
+T-003,Anil Sharma,Technician,B,Mechanical
+T-004,Priya Nair,Maintenance Engineer,General,Instrumentation & calibration
+T-005,Mahesh Rao,Technician,C,Electrical
+T-006,Venkatesh Babu,Senior Technician,A,Electrical & PLC
+T-007,Kiran Patil,Technician,B,Pneumatics
+T-008,Deepa Iyer,Maintenance Engineer,General,Utilities & HVAC
+T-009,Rajesh Goud,Technician,C,Mechanical
+T-010,Srinivas Murthy,Maintenance Manager,General,Reliability engineering
+T-011,Lakshmi Prasad,Technician,A,Instrumentation
+T-012,Arjun Varma,Technician,B,Packaging equipment
+T-013,Naveen Chandra,Senior Technician,C,Process equipment
+T-014,Farhan Ali,Technician,A,Utilities
+T-015,Sandeep Yadav,Technician,B,Electrical
+T-016,Kavya Menon,Maintenance Engineer,General,Process equipment
+T-017,Harish Naidu,Technician,C,Packaging equipment
+T-018,Gopal Krishna,Senior Technician,B,Mechanical
